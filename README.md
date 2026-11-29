@@ -8,15 +8,15 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1396</td><td align="center">2026-11-29</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">387</td><td align="center">2026-11-29</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">739</td><td align="center">2026-11-29</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
-<tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">78</td><td align="center">2026-11-28</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
-<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">78</td><td align="center">2026-11-29</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
-<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">84</td><td align="center">2026-11-29</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">207</td><td align="center">2026-11-29</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">798</td><td align="center">2026-11-29</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
-<tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">196</td><td align="center">2026-11-29</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1425</td><td align="center">2026-11-30</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">391</td><td align="center">2026-11-30</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">750</td><td align="center">2026-11-30</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">82</td><td align="center">2026-11-30</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
+<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">79</td><td align="center">2026-11-30</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
+<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">87</td><td align="center">2026-11-30</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">232</td><td align="center">2026-11-30</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">808</td><td align="center">2026-11-30</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">200</td><td align="center">2026-11-30</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
 ## 综合分类最新收录（前 10 个 · 完整信息）
@@ -24,294 +24,178 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 潜伏6
-[2026-11-29 21:22]
+## 让无权无势者有力齐格蒙特鲍曼谈社会学
+[2026-11-30 06:24]
 
-名称：潜伏6 Insidious：Out of the Further (2026)
+名称：《让无权无势者有力：齐格蒙特·鲍曼谈社会学》（azw3+epub+mobi+pdf)
 
-描述：一位年轻母亲带着女儿住回儿时的家中，却发现自己能够进入亡魂徘徊的“阴深暗处”。当邪恶力量盯上她，她发现自己不仅能进入其中，还能将其中的存在带回现实世界。
+描述：买不起房是我不够努力？关系失败是我不会经营？别再一个人背锅了！鲍曼晚年对谈告诉你：私人的烦恼里，藏着时代的密码。把习以为常的现实重新变成问题，让无权无势的你，重新拥有理解生活、改变生活的力量。
 
-夸克网盘：https://pan.quark.cn/s/0b87ec1b1f44
+夸克网盘：https://pan.quark.cn/s/e60588266874
 
-📁 大小：NG
+百度网盘：https://pan.baidu.com/s/1ebZrNJA-cZb3MIXO-G3biw?pwd=8888 名称：《让无权无势者有力：齐格蒙特·鲍曼谈社会学》（azw3+epub+mobi+pdf)
 
-🏷 标签：#悬疑 #惊悚 #恐怖 #潜伏6 #quark
+阿里云盘：https://www.alipan.com/s/AEocmzsZu7s 名称：《让无权无势者有力：齐格蒙特·鲍曼谈社会学》（azw3+epub+mobi+pdf)
 
+📁 大小：N
 
-## 四渡
-[2026-11-29 21:13]
+🏷 标签：#社会学 #思想对谈 #社会批判 #自我觉醒
 
-名称：四渡 (2026)
 
-描述：长征时期的红军，是绝境。 四渡赤水，是红军的绝地反击。 毛泽东带领红军，从一渡的被迫无奈，到二渡的出其不意，再到三渡的精妙一笔，最后到四渡的神操作，创造了战争史上的经典战例，游击战的传奇。
+## 漫游见闻
+[2026-11-30 06:24]
 
-夸克网盘：https://pan.quark.cn/s/d2ecbf3a8f53
+名称：《漫游见闻》（azw3+epub+mobi+pdf)
 
-阿里云盘：https://www.alipan.com/s/CfFMqBULE9o
+描述：1885年，一位日本首相以疗养之名远渡重洋，暗地里却奉命窥探中国的虚实。半年，十余城，从上海到汉口，从基隆到张家口。黑田清隆记下晚清的市井、数字与人心——翻开它，看一个王朝在他人眼中的倒影。
 
-📁 大小：NG
+夸克网盘：https://pan.quark.cn/s/b4f00dd6b6f2
 
-🏷 标签：#历史 #战争 #四渡 #quark #ali
+百度网盘：https://pan.baidu.com/s/1-91ctT4qZxwMIaXclmd3pg?pwd=8888 名称：《漫游见闻》（azw3+epub+mobi+pdf)
 
+阿里云盘：https://www.alipan.com/s/mbVZPXDRW8B 名称：《漫游见闻》（azw3+epub+mobi+pdf)
 
-## 两京十五日
-[2026-11-29 21:00]
+📁 大小：N
 
-名称：两京十五日 4K [2026][HDR][内封多国语字幕][全26集]
+🏷 标签：#游记 #历史 #晚清中国 #海外见闻
 
-描述：该剧改编自马伯庸的同名小说，讲述了大明洪熙元年，当朝太子朱瞻基必须在15天内跑完两千两百余里路，从南京赶至北京去拯救自己，拯救大明的历史传奇故事。
 
-夸克网盘：https://pan.quark.cn/s/37f7e5761290
+## 醒来的森林
+[2026-11-30 06:24]
 
-迅雷网盘：https://pan.xunlei.com/s/VP77XKcHxykw4C_rz6RUoE4hA1?pwd=b26j
+名称：《醒来的森林》（azw3+epub+mobi+pdf)
 
-夸克网盘：https://pan.quark.cn/s/a00a52bc602f 名称：两京十五日 (2026) 全26集 [4K][类型: 剧情/古装][主演: 成毅/林更新/姜珮瑶/吴幸键]
+描述：想听见森林真正醒来的声音吗？约翰·巴勒斯不做风景外的旁观者，他走进画中，观鸟、听鸟、写鸟。这部1871年的自然文学经典，把鸟鸣、晨光与荒野的呼吸送到你耳边。翻开它，让沉睡的感官一同苏醒。
 
-夸克网盘：https://pan.quark.cn/s/2266ef9b6fca 名称：两京十五日 (2026) 4K HDR DV杜比视界 高码率 DDP5.1 中字 全26集 完结，成毅/林更新/姜珮瑶
+夸克网盘：https://pan.quark.cn/s/a596c384e559
 
-阿里云盘：https://www.alipan.com/s/f5u6Xfc1rcG 名称：两京十五日(2026) 4K 更新至26集完结
+百度网盘：https://pan.baidu.com/s/1mWQ2jBD_VMbfKWS3bjHzYA?pwd=8888 名称：《醒来的森林》（azw3+epub+mobi+pdf)
 
-夸克网盘：https://pan.quark.cn/s/07da6e1079f8 名称：两京十五日 (2026) 4K SDR 高码率 更26集 完结
+阿里云盘：https://www.alipan.com/s/UGvmGxYPhGD 名称：《醒来的森林》（azw3+epub+mobi+pdf)
 
-光鸭云盘：https://www.guangyapan.com/s/1974000223289049123_ad5KFI8EdLN_2Dyr 名称：两京十五日 (2026) 4K SDR 更至EP26
+📁 大小：N
 
-夸克网盘：https://pan.quark.cn/s/0302376c6f16 名称：两京十五日 (2026) 4K HDR DV杜比视界 高码率 DDP5.1 中字 全26集 完结，成毅/林更新/姜珮瑶
+🏷 标签：#自然文学 #散文随笔 #外国文学 #观鸟
 
-夸克网盘：https://pan.quark.cn/s/f58959bcb724 名称：两京十五日 (2026) 4K.全26集
 
-百度网盘：https://pan.baidu.com/s/1grCTq9dcoPSB5zLPXaivVQ?pwd=2y5j 名称：两京十五日（2026）4K 60FPS S01 杜比音效
+## 人类物种简史
+[2026-11-30 06:24]
 
-夸克网盘：https://pan.quark.cn/s/d19ce961a90f 名称：两京十五日（2026）4K 60FPS S01 杜比音效
+名称：《人类物种简史》（azw3+epub+mobi+pdf)
 
-百度网盘：https://pan.baidu.com/s/1rRCYHPbNOMlh2pXaPH2OEg?pwd=1ZWB 名称：两京十五日（2026） 更新至26集完结
+描述：我们造出了电话、相机和发动机，却始终管不住自己的焦虑与幻想。《人类物种简史》带你穿越百万年演化长河，与全球顶尖学者一同追问：我们从哪里来，又将变成什么？一场关于"人"的探险，等你出发！
 
-百度网盘：https://pan.baidu.com/s/1ycDh2hVRHqrvP-6zSOI1LA?pwd=6666 名称：两京十五日 (2026)剧情 古装 姜珮瑶 4KHDR 超前更新26集完结
+夸克网盘：https://pan.quark.cn/s/2130f5de7964
 
-夸克网盘：https://pan.quark.cn/s/778d08a72f9b 名称：两京十五日 (2026)剧情 古装 姜珮瑶 4KHDR 超前更新26集完结
+百度网盘：https://pan.baidu.com/s/1lYmZjIqK9ES1JeZMcVfo0g?pwd=8888 名称：《人类物种简史》（azw3+epub+mobi+pdf)
 
-光鸭云盘：https://www.guangyapan.com/s/1973689151713656887_aeWnPia0Twth-NLu 名称：两京十五日 (2026)剧情 古装 姜珮瑶 4KHDR 超前更新26集完结
+阿里云盘：https://www.alipan.com/s/dn2GZFSMiCP 名称：《人类物种简史》（azw3+epub+mobi+pdf)
 
-百度网盘：https://pan.baidu.com/s/1NVSbOdcl2aAImcBzhY_1Nw?pwd=Qiye 名称：两京十五日(2026)4k iQIYI WEB-DL DoVi 杜比视界 简体字幕 完结26集
+📁 大小：N
 
-夸克网盘：https://pan.quark.cn/s/68f4f163f0e0 名称：两京十五日(2026)4k iQIYI WEB-DL DoVi 杜比视界 简体字幕 完结26集
+🏷 标签：#科普 #人类演化 #历史 #科学人文
 
-光鸭云盘：https://www.guangyapan.com/s/1970852156599242764_aeWYeSwV3ZOZlzEy 名称：两京十五日(2026)4k iQIYI WEB-DL DoVi 杜比视界 简体字幕 完结26集
 
-百度网盘：https://pan.baidu.com/s/1ahRwYTdO8RfU_jh1YpeVoQ?pwd=1111 名称：两京十五日 (2026) [WEB-4K] [国语中字] [全26集]
+## 公共舆论
+[2026-11-30 06:23]
 
-夸克网盘：https://pan.quark.cn/s/32011b323603 名称：两京十五日 (2026) [WEB-4K] [国语中字] [全26集]
+名称：《公共舆论》（azw3+epub+mobi+pdf)
 
-迅雷网盘：https://pan.xunlei.com/s/VP7UsUm7A4GgH7rUhviRUevXA1?pwd=ttbt 名称：两京十五日 (2026) [WEB-4K] [国语中字] [全26集]
+描述：你以为的真相，也许只是媒体递给你的影子。普利策奖得主、"现代新闻学之父"李普曼，在《公共舆论》中撕开"拟态环境"的面纱，直击刻板印象如何悄悄操纵你的判断。读懂它，你才算真正开始清醒地看世界。
 
-光鸭云盘：https://www.guangyapan.com/s/1973991169934172252_aeWiyJwocgzRgCVm 名称：两京十五日 (2026) [WEB-4K] [国语中字] [全26集]
+夸克网盘：https://pan.quark.cn/s/9ac2286fd259
 
-📁 大小：1.7 G
+百度网盘：https://pan.baidu.com/s/1oqXOIFlbp3wPyTWihn_oqA?pwd=8888 名称：《公共舆论》（azw3+epub+mobi+pdf)
 
-🏷 标签：#盘酱酱 #PanWEB #国产剧 #两京十五日 #4K #HDR #内封多国语字幕 #quark #xunlei
+阿里云盘：https://www.alipan.com/s/yaFYQxY63Kt 名称：《公共舆论》（azw3+epub+mobi+pdf)
 
+📁 大小：N
 
-## 庶女
-[2026-11-29 20:58]
+🏷 标签：#传播学 #新闻学 #社会心理 #经典社科
 
-名称：庶女（2026）4K S01E01 - E15
 
-描述：深宅冷院,她是任人践踏的庶女,权谋暗涌,她是步步为营的棋手,从尘埃里挣扎,向荣耀处登顶
+## 误杀瞒天记3
+[2026-11-30 05:32]
 
-百度网盘：https://pan.baidu.com/s/1GB7RRuRs-FAte3gcZyREsQ?pwd=5c2g
+名称：误杀瞒天记3/误杀瞒天记 (2026)【NF.4K.高码率】【内封简繁英】【惊悚/犯罪】
 
-夸克网盘：https://pan.quark.cn/s/cf793baecfc5 名称：庶女（2026）4K S01E01 - E15
+描述：多年过去，维杰一家安稳度日，当年的秘密却始终悬在头顶。心思缜密的新任警司盯上了他，不放过任何蛛丝马迹，誓要揭开尘封的命案。案件进入法庭博弈，双方围绕证据链层层攻防，反转接连袭来。维杰为守护家人，再度用智慧周旋，谎言的代价慢慢浮出水面。他不再只是单纯布局脱罪，直面长久以来的愧疚，在法律、执念与亲情之间，迎来这场漫长博弈的最终结局。
 
-百度网盘：https://pan.baidu.com/s/1QQouTuaLrwaV27Q3koNcEQ?pwd=v3gs 名称：庶女 /千面庶女(2026)【更15集】【4K.SDR】【内封简中】【爱情/古装】
+夸克网盘：https://pan.quark.cn/s/b280766f6783
 
-夸克网盘：https://pan.quark.cn/s/0ba03e9f14bc 名称：庶女 /千面庶女(2026)【更15集】【4K.SDR】【内封简中】【爱情/古装】
+百度网盘：https://pan.baidu.com/s/1U6KUnxszsIZT_5-4NdnEwg?pwd=Yu88
 
-迅雷网盘：https://pan.xunlei.com/s/VP7V3TuljHCGceL4zKFZH3d1A1?pwd=cerh 名称：庶女 /千面庶女(2026)【更15集】【4K.SDR】【内封简中】【爱情/古装】
+迅雷网盘：https://pan.xunlei.com/s/VP7dCXP9IAIX8Qh2oj3OUevVA1?pwd=qt64
 
-📁 大小：2.6GB
+光鸭云盘：https://www.guangyapan.com/s/1974251160964378713_aeWw8Ru726g3wcPx
 
-🏷 标签：#剧情 #庶女
+📁 大小：13.1GB
 
+🏷 标签：#误杀瞒天记3 #NF #4K #高码率 #内封简繁英 #惊悚 #quark #baidu #xunlei #guangyapan
 
-## 黑境
-[2026-11-29 20:57]
 
-名称：黑境（2026）4K S01E01 - E12
+## 某暗部的少女共栖
+[2026-11-30 05:08]
 
-描述：工程师林彦晖遭黑帮构陷入狱。腹黑少爷顾景琛暗中布局，将他“养成”一把复仇之刀。出狱后两人假意决裂，林彦晖潜入黑帮卧底，揭开身世谜团与黑恶交易。最终兄弟并肩，在火凤凰母亲协助下，绝地反杀，洗清冤屈。
+名称：某暗部的少女共栖(2026)【更08集】【1080p】【内嵌繁中】【喜剧/科幻】
 
-百度网盘：https://pan.baidu.com/s/1m9He-oKfGfhO2kqWEk-AfQ?pwd=jts8
+描述：位于东京西部的巨大的“学园都市”，这座总人口达230万的城市中，学生比例约占八成。为了开发学生的超能力，这里实施着特殊的课程体系能力，从“无能力(Level 0)”到“超能力(Level 5)”，共分为六个等级进行评定。这是一所拥有远超世间常识的科学技术，让每个人都能获得科学能力、安全生活的梦幻般教育机构——在这份和平的表象之下，存在着名为“暗部”的组织，他们专门接手那些永远无法见光的“脏活”。
 
-夸克网盘：https://pan.quark.cn/s/bb34b1b8f403 名称：黑境（2026）4K S01E01 - E12
+夸克网盘：https://pan.quark.cn/s/55521af9a83c
 
-📁 大小：6GB
+百度网盘：https://pan.baidu.com/s/1mPUVMiN09e0_B82bgCTK4g?pwd=Yu88
 
-🏷 标签：#剧情 #黑境
+📁 大小：0.3GB/集
 
+🏷 标签：#某暗部的少女共栖 #1080p #内嵌繁中 #喜剧 #科幻 #quark #baidu
 
-## 风起微月
-[2026-11-29 20:57]
 
-名称：风起微月（2026）4K S01E01 - E24
+## 豆与麦
+[2026-11-30 05:05]
 
-描述：现代空间科研组长凤微月在空间实验中遭遇意外，与同事叶长久、上司君清夜一同穿越到胤北王朝。凤微月成为太傅府嫡女，醒来便身处容王墨玉琊卧房，还顶着“花痴王妃”的糟糕人设。此时，墨玉琊正被星照阁阁主顾南柯频繁刺杀，而凤微月意外发现自己与顾南柯有着千丝万缕的联系，手腕上穿越而来的空间手链也成了她的“金手指”。
+名称：豆与麦 (2026)【更09集】【1080p】【内嵌简中】【剧情/治愈】
 
-百度网盘：https://pan.baidu.com/s/1yFhxe6r20cC2DwcBVY4EJw?pwd=vrbm
+描述：本剧是以《那你来做做看啊》闻名的谷口菜津子漫画《豆与麦》改编的电视剧，以一家客人寥寥的发酵料理居酒屋为舞台，讲述性格截然相反的两人重整店铺与人生的“重启人性剧”。 故事始于失去事业、梦想与爱情的前时尚杂志编辑、30岁的清水麦，与继承祖父母留下的居酒屋“大豆堂”却苦于客源的23岁店主米田麻美的相遇。麦活用编辑经验，麻美发挥料理手艺，两人为改造店铺共同努力。通过美味的发酵料理以及与到访客人们的交流，她们逐渐找到了属于自己的人生方式。
 
-夸克网盘：https://pan.quark.cn/s/52d38c937f75 名称：风起微月（2026）4K S01E01 - E24
+夸克网盘：https://pan.quark.cn/s/50fe811f5ed6
 
-📁 大小：5GB
+百度网盘：https://pan.baidu.com/s/1l-8PKS8LcVjE939wSgcKhw?pwd=Yu88
 
-🏷 标签：#剧情 #风起微月
+📁 大小：0.7GB/集
 
+🏷 标签：#豆与麦 #1080p #内嵌简中 #剧情 #治愈 #quark #baidu
 
-## 骨鉴卿心
-[2026-11-29 20:55]
 
-名称：骨鉴卿心（2026）4K 60FPS S01E01 - E20 杜比音效
+## 晚酌的流派5秋冬篇
+[2026-11-30 05:04]
 
-描述：改编自八寻的小说《少帅每天都在吃醋2：夫人又去命案现场了》。
+名称：晚酌的流派5：秋·冬篇/晚酌的流派(2026)【更09集】【1080p】【内嵌繁中】【栗山千明/武田航平】
 
-百度网盘：https://pan.baidu.com/s/1RXFz95kqIuKDBlBqqxZcaw?pwd=j6hp
+描述：本剧讲述的是不动产公司营业员伊泽美幸(栗山千明 饰)围绕“如何在一天结束时把酒喝得最美味”这一人生信条，展开的日常奋斗。她将工作以外的所有时间都献给了追求“美酒时刻”，坚信“酒的美味取决于一天自己的表现”。为了让一杯酒更加香醇，她不断挑战步行、泡澡、运动等各种活动——这是一部描绘一位女性为了喝好一杯酒而不断努力的疗愈系生活剧。
 
-夸克网盘：https://pan.quark.cn/s/9c71ea919dbb 名称：骨鉴卿心（2026）4K 60FPS S01E01 - E20 杜比音效
+夸克网盘：https://pan.quark.cn/s/a8c508b9e9fa
 
-百度网盘：https://pan.baidu.com/s/1Z8jii-6kyQ6Pp45iSyyLUQ?pwd=56pq 名称：骨鉴卿心 (2026) 4K内嵌中字至20
+百度网盘：https://pan.baidu.com/s/19eEy6YDhO-uKZnir9hWe6w?pwd=Yu88
 
-夸克网盘：https://pan.quark.cn/s/882993859c65 名称：骨鉴卿心 (2026) 4K内嵌中字至20
+📁 大小：0.7GB/集
 
-📁 大小：11GB
+🏷 标签：#晚酌的流派5 #晚酌的流派 #秋·冬篇 #1080p #内嵌繁中 #栗山千明 #武田航平 #quark #baidu
 
-🏷 标签：#剧情 #骨鉴卿心
 
+## 人生交换
+[2026-11-30 05:03]
 
-## 繁华落尽
-[2026-11-29 20:55]
+名称：人生交换 (2026)【更08集】【1080p】【内嵌繁中】【真木阳子/马场富美加】
 
-名称：繁华落尽 第二季（2026）4K S01E01 - E20
+描述：故事讲述因屡次与客人发生纠纷而被解雇、流落街头的陪酒女杏子，与身处富裕家庭却长期饱受丈夫精神控制及叛逆期女儿冷眼的全职主妇玲，在一个雷雨夜遭遇雷击后互换灵魂。两人在暗中维系对方身份的同时，意外使各自跌入谷底的生活迎来转机，进而展开一段交织着秘密、困境与彼此扶持的奇幻人生互换之旅。
 
-描述：图嘉盛被判终身监禁，入狱寻找关键神秘人老鬼。六弟赵陆劫囚被他拦下，繁花内部遭四哥聂峰和心腹白茹雪搅乱几乎瓦解，苏雨念、白曼妮暗中坚守。海风监狱里，图嘉盛与狱警夏雨嫣结盟，拉拢狱内势力取得老鬼信任。聂锋为竞选议长大肆作恶，策划灭口繁花少女。图嘉盛假意归顺，于关键时刻曝光聂家全部罪案。最终老鬼遗物揭露，幕后主使暴露，新的对决已经开始。
+夸克网盘：https://pan.quark.cn/s/7d8f0caf85c4
 
-百度网盘：https://pan.baidu.com/s/1UCAMr1WKRLK4uBtiLVMjYw?pwd=hggm
+百度网盘：https://pan.baidu.com/s/1sXzwnV-sOw0K18PEZQQJRA?pwd=Yu88
 
-夸克网盘：https://pan.quark.cn/s/1626eec440ea 名称：繁华落尽 第二季（2026）4K S01E01 - E20
+📁 大小：0.7GB/集
 
-📁 大小：2.2GB
-
-🏷 标签：#剧情 #繁华落尽
-
-
-## 不为人知的故事
-[2026-11-29 20:53]
-
-名称：不为人知的故事 4K [60fps][内封简繁字幕][更新至09集]
-
-描述：文物修复师杨昭因自小的经历内心留下创伤，她本以为这样的创伤终其一生都无法修复，直到遇到了一名卧底于白吉贩毒集团的缉毒警陈铭生。两人的相遇在彼此内心都掀起了波澜，但因任务折戟，陈铭生不得不从杨昭生活中消失，这段戛然而止的情感在杨昭心里留下难以磨灭的印记。一年后，另一个城市中，杨昭偶然重逢了陈铭生，他失去了一条腿，成为一名不起眼的出租车司机。杨昭再也没有放开陈铭生，在他面前打开了真正的自己，让陈铭生走进了她的世界。然而一次旅行，陈铭生暴露了自己的身份，他重返缉毒前线，并约定完成任务后两人再也不会分开。然而，当杨昭再次得到陈铭生的消息，她赶到医院，亲眼看着挣扎在生死线上的陈铭生，不知等待他们的到底是怎样的结局……
-
-夸克网盘：https://pan.quark.cn/s/78b0eb9a29db
-
-迅雷网盘：https://pan.xunlei.com/s/VP7MsrD73SJKLNbxTrmD1LPxA1?pwd=niba
-
-UC网盘：https://drive.uc.cn/s/4381032960ae4 名称：不为人知的故事 (2026) 更至09集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
-
-百度网盘：https://pan.baidu.com/s/1yrdMBfb7UdijG0eWwvOAxA?pwd=1126 名称：不为人知的故事 (2026) 更至09集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
-
-夸克网盘：https://pan.quark.cn/s/a6bfc6105cd1 名称：不为人知的故事 (2026) 更至09集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
-
-迅雷网盘：https://pan.xunlei.com/s/VP7M1jVSmTUU4A30hnwUvxwRA1?pwd=ts8k 名称：不为人知的故事 (2026) 更至09集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
-
-光鸭云盘：https://www.guangyapan.com/s/1972973086079569985_ao--TrOR7sKiY7EK 名称：不为人知的故事 (2026) 更至09集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
-
-夸克网盘：https://pan.quark.cn/s/3233371c061d 名称：不为人知的故事 (2026) 4K SDR HDR DV杜比视界 高码率 AAC 中字 更09集，黄轩/金晨/余文乐
-
-阿里云盘：https://www.alipan.com/s/ykZi8dEQzxF 名称：不为人知的故事(2026) 4K 更新至09集
-
-百度网盘：https://pan.baidu.com/s/1V-IYbp9gZv6uQWKeTbf92w?pwd=6nj5 名称：不为人知的故事（2026） 4K 10bit 60FPS 内封简中 更至EP09
-
-夸克网盘：https://pan.quark.cn/s/7ed249630c30 名称：不为人知的故事(2026) 4K 10bit 60FPS 内封简中 更至EP09
-
-夸克网盘：https://pan.quark.cn/s/6f813a4c47ec 名称：不为人知的故事 (2026) 4K SDR HDR DV杜比视界 高码率 AAC 中字 更09集，黄轩/金晨/余文乐
-
-百度网盘：https://pan.baidu.com/s/1UILHB8C0Twn84SiUU71FXw?pwd=45f3 名称：不为人知的故事（2026）4K 60FPS S01E01 - E09
-
-夸克网盘：https://pan.quark.cn/s/13a21adce7a0 名称：不为人知的故事（2026）4K 60FPS S01E01 - E09
-
-百度网盘：https://pan.baidu.com/s/127IbEM3s8kkO0ZHOKiBs5w?pwd=Qiye 名称：不为人知的故事(2026)4k Youku HQ WEB-DL 60Fps DoVi 杜比视界 简体字幕 第9集
-
-夸克网盘：https://pan.quark.cn/s/119f5a766db6 名称：不为人知的故事(2026)4k Youku HQ WEB-DL 60Fps DoVi 杜比视界 简体字幕 第9集
-
-光鸭云盘：https://www.guangyapan.com/s/1973334209022767184_aeWYeSwV3ZOZlzEy 名称：不为人知的故事(2026)4k Youku HQ WEB-DL 60Fps DoVi 杜比视界 简体字幕 第9集
-
-百度网盘：https://pan.baidu.com/s/1R1sVK28IgxsEEzI-akdboQ?pwd=6666 名称：不为人知的故事 (2026)剧情 犯罪 4KHQHDR60FPS 更新09集
-
-夸克网盘：https://pan.quark.cn/s/4dad2e419ee5 名称：不为人知的故事 (2026)剧情 犯罪 4KHQHDR60FPS 更新09集
-
-光鸭云盘：https://www.guangyapan.com/s/1972896569798537241_aeWnPia0Twth-NLu 名称：不为人知的故事 (2026)剧情 犯罪 4KHQHDR60FPS 更新09集
-
-百度网盘：https://pan.baidu.com/s/1ttWxQOM7FDVPe03nEK7dzg?pwd=1111 名称：不为人知的故事 (2026) [WEB-4K] [国语中字] [更至9集]
-
-夸克网盘：https://pan.quark.cn/s/8a03a18e3687 名称：不为人知的故事 (2026) [WEB-4K] [国语中字] [更至9集]
-
-迅雷网盘：https://pan.xunlei.com/s/VP7L6tD4kj6g5jilCiZlFHaiA1?pwd=mzmg 名称：不为人知的故事 (2026) [WEB-4K] [国语中字] [更至9集]
-
-光鸭云盘：https://www.guangyapan.com/s/1972907972987052077_aeWiyJwocgzRgCVm 名称：不为人知的故事 (2026) [WEB-4K] [国语中字] [更至9集]
-
-📁 大小：1 G
-
-🏷 标签：#盘酱酱 #PanWEB #国产剧 #不为人知的故事 #4K #60fps #内封简繁字幕 #quark #xunlei
-
-
-## 多喜一家人
-[2026-11-29 20:52]
-
-名称：多喜一家人 (2026) 4K HDR 内封字幕至21
-
-描述： 2008年中国经济腾飞的时代，生活在胶东半岛的赛多喜一家迎来了生活剧变，一笔不菲的拆迁款将赛家原本的沉疴旧疾放到了台面上：跋扈专制的父亲赛多喜为维护自己的家庭统治地位搅得儿女鸡飞狗跳，赛家的五对儿女又是五幅众生相，而突如其来的变故让赛多喜“一家之主”的统治地位被动摇。
-
-百度网盘：https://pan.baidu.com/s/1A9ptBSSGAYKz0oA5rUdqhQ?pwd=cpbq
-
-夸克网盘：https://pan.quark.cn/s/faf49070f352
-
-夸克网盘：https://pan.quark.cn/s/7cfaa899c1aa 名称：多喜一家人 (2026) 更至21集 [4K][类型: 家庭][主演: 梁冠华/蒋欣/李光洁/杨采钰]
-
-阿里云盘：https://www.alipan.com/s/uAQxuCt8X34 名称：多喜一家人(2026) 4K 更新至21集
-
-夸克网盘：https://pan.quark.cn/s/58bf79715d15 名称：多喜一家人 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字 更21集，梁冠华/蒋欣
-
-百度网盘：https://pan.baidu.com/s/1jO64K2b0iIGnHh6C2XOunA?pwd=22x3 名称：多喜一家人（2026） 更新至21集
-
-百度网盘：https://pan.baidu.com/s/1wXN4B_YZTucy9_clKod_sg?pwd=6btb 名称：多喜一家人（2026）4K 60FPS S01E01 - E21
-
-夸克网盘：https://pan.quark.cn/s/297e3007672a 名称：多喜一家人（2026）4K 60FPS S01E01 - E21
-
-百度网盘：https://pan.baidu.com/s/1d4ftBv06n85K5dU8IkwbXg?pwd=1111 名称：多喜一家人 (2026) [WEB-4K] [国语中字] [更至21集]
-
-夸克网盘：https://pan.quark.cn/s/8bc7136d53f6 名称：多喜一家人 (2026) [WEB-4K] [国语中字] [更至21集]
-
-迅雷网盘：https://pan.xunlei.com/s/VP7Ur4OcGxp9CdoWSaZd4ZLqA1?pwd=z4a8 名称：多喜一家人 (2026) [WEB-4K] [国语中字] [更至21集]
-
-光鸭云盘：https://www.guangyapan.com/s/1969406158730866760_aeWiyJwocgzRgCVm 名称：多喜一家人 (2026) [WEB-4K] [国语中字] [更至21集]
-
-百度网盘：https://pan.baidu.com/s/1-pK6CKs2DjDjy6Zn2xsDFg?pwd=6666 名称：多喜一家人 (2026)家庭 4KHDR60FPS 更新21集
-
-夸克网盘：https://pan.quark.cn/s/440e2d8e4a77 名称：多喜一家人 (2026)家庭 4KHDR60FPS 更新21集
-
-光鸭云盘：https://www.guangyapan.com/s/1969406051553804288_aeWnPia0Twth-NLu 名称：多喜一家人 (2026)家庭 4KHDR60FPS 更新21集
-
-百度网盘：https://pan.baidu.com/s/1HZmPdAPrXaZHkybJC3sspg?pwd=Yu88 名称：多喜一家人(2026)【更20集】【4K.SDR】【内嵌简中】【喜剧/家庭】【梁冠华/蒋欣】
-
-夸克网盘：https://pan.quark.cn/s/86db3f533604 名称：多喜一家人(2026)【更20集】【4K.SDR】【内嵌简中】【喜剧/家庭】【梁冠华/蒋欣】
-
-迅雷网盘：https://pan.xunlei.com/s/VP7YS5ipcpXrLQRx_pMBYZ38A1?pwd=nf9w 名称：多喜一家人(2026)【更20集】【4K.SDR】【内嵌简中】【喜剧/家庭】【梁冠华/蒋欣】
-
-光鸭云盘：https://www.guangyapan.com/s/1972392172001624067_aeWw8Ru726g3wcPx 名称：多喜一家人(2026)【更20集】【4K.SDR】【内嵌简中】【喜剧/家庭】【梁冠华/蒋欣】
-
-百度网盘：https://pan.baidu.com/s/1cKlsV-Pbq8foxjE6w8rwuw?pwd=3dVd 名称：多喜一家人(2026)4K 10bit 60FPS 杜比环绕声 更至EP20
-
-夸克网盘：https://pan.quark.cn/s/19f346991c4a 名称：多喜一家人(2026)4K 10bit 60FPS 杜比环绕声 更至EP20
-
-📁 大小：5G＼集
-
-🏷 标签：#剧情 #多喜一家人 #4K #HDR #内封字幕至21 #baidu #quark
+🏷 标签：#人生交换 #1080p #内嵌繁中 #真木阳子 #马场富美加 #quark #baidu
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
