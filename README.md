@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">2069</td><td align="center">2026-12-07</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">582</td><td align="center">2026-12-07</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">1075</td><td align="center">2026-12-07</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">2109</td><td align="center">2026-12-07</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">603</td><td align="center">2026-12-07</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">1085</td><td align="center">2026-12-07</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">82</td><td align="center">2026-11-30</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
-<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">119</td><td align="center">2026-12-06</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
-<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">121</td><td align="center">2026-12-06</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">344</td><td align="center">2026-12-07</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">1196</td><td align="center">2026-12-07</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">120</td><td align="center">2026-12-07</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
+<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">122</td><td align="center">2026-12-07</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">346</td><td align="center">2026-12-07</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">1204</td><td align="center">2026-12-07</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">225</td><td align="center">2026-12-06</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,244 +24,236 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 异能研究所
-[2026-12-07 06:18]
-
-名称：异能研究所 4K [2026][Stan][内封简英双语字幕][更新至05集]
-
-描述：Luke Ellis的父母某天突然被杀，而他则被拐走并被关在一处叫「The Institute」的地方，他的新房间与老家一样，但是没有窗，及门外尽是其他房间的门。这儿关着的孩子都有特殊能力，例如念力﹑心灵感应等。这个地方会无情地榨取孩子们的超能力，不接受的话会受到各种惩罚；主角Luke渴望能逃出「The Institute」，不过过去从没有人成功过。
-
-夸克网盘：https://pan.quark.cn/s/e37f157c5ed9
-
-迅雷网盘：https://pan.xunlei.com/s/VP64fjgmP31QpPlYEtlnmRSsA1?pwd=qefy
-
-📁 大小：5 G
-
-🏷 标签：#盘酱酱 #PanWEB #欧美 #异能研究所 #4K #内封简英双语字幕 #quark #xunlei
-
-
-## 文武
-[2026-12-07 05:18]
-
-名称：文武 [2026][NF][1080p][内封多国语字幕][更新至08集]
-
-描述：一部宏大的历史剧，着重讲述了超越高句丽和百济，击败唐朝，完成三国统一的伟大胜利的历史。
-
-夸克网盘：https://pan.quark.cn/s/367033c9d779
-
-迅雷网盘：https://pan.xunlei.com/s/VP6ULFF7vCxIoq4dyn7Rl82-A1?pwd=x76e
-
-百度网盘：https://pan.baidu.com/s/1DoZALyfwmgkI_DJtmstCMw?pwd=j36b 名称：文武(2026)NF 1080p 内封简中 S01E01-E08
-
-夸克网盘：https://pan.quark.cn/s/6466709ca092 名称：文武(2026)NF 1080p 内封简中 S01E01-E08
-
-百度网盘：https://pan.baidu.com/s/16SMSDpJE7Tu8KaYw7dAq8A?pwd=8S6p 名称：文武 (2026) S01E01-E08 1080P SDR 内封简繁韩字幕
-
-夸克网盘：https://pan.quark.cn/s/1f4a8c740d9f 名称：文武 (2026) S01E01-E08 1080P SDR 内封简繁韩字幕
-
-📁 大小：2 G
-
-🏷 标签：#盘酱酱 #PanWEB #韩剧 #文武 #NF #1080p #内封多国语字幕 #quark #xunlei
-
-
-## 神之珠
-[2026-12-07 05:16]
-
-名称：神之珠 [2026][AMZN][1080p][内封多国语字幕][更新至02集]
-
-描述：本剧以1258年的高丽王朝为背景，在与蒙古长达30年的惨烈战争中，高丽气数将尽，国家命运危在旦夕。故事围绕着传说中的护国圣物——“神之珠”观音宝珠展开。为了寻找并守护这颗关乎国家存亡的宝珠，一支护送队毅然踏入硝烟弥漫的战场；与此同时，一位高丽皇女也挺身而出，踏上了营救护送队的艰难险阻之路。在战火纷飞的绝境中，两股力量交织，谱写出一场关乎信仰与拯救的史诗壮举。
-
-夸克网盘：https://pan.quark.cn/s/d4f583c0e37d
-
-迅雷网盘：https://pan.xunlei.com/s/VP86pqEzofXQG5THFUVBFTBMA1?pwd=xwwf
-
-百度网盘：https://pan.baidu.com/s/1Qzofz5oCgJAmCxGCe0um3A?pwd=qh92 名称：神之珠（2026）AMZN 1080p 内封简中 S01E01-E02
-
-夸克网盘：https://pan.quark.cn/s/229dd06cf905 名称：神之珠(2026)AMZN 1080p 内封简中 S01E01-E02
-
-百度网盘：https://pan.baidu.com/s/1tYNEGCp1tkRWtPFOwjQ_Mg?pwd=4J93 名称：神之珠 (2026) S01E01-E02 1080P SDR高码率 内封简繁韩字幕
-
-夸克网盘：https://pan.quark.cn/s/859a8fe7a9fe 名称：神之珠 (2026) S01E01-E02 1080P SDR高码率 内封简繁韩字幕
-
-📁 大小：4 G
-
-🏷 标签：#盘酱酱 #PanWEB #韩剧 #神之珠 #1080p #内封多国语字幕 #quark #xunlei
-
-
-## 不着边际的你
-[2026-12-07 05:12]
-
-名称：不着边际的你 [2026][1080p][friDay][内封简繁英字幕][更新至14集]
-
-描述：吴海拉在一场意外中醒来，深信自己进入了她最喜爱的韩剧世界，并决定要保护剧中的男主角严泰峰。泰峰是一位顶尖的爱情剧演员，但他隐瞒了一个致命的弱点：只要接吻就会昏倒。因此，他一直避开现实中的感情关系——直到海拉以「自荐保镖」的身份闯入并打乱了他的生活。随着虚构与现实的界线开始模糊，两人建立了意想不到的羁绊。透过彼此，他们开始以从未想像过的方式面对爱情。
-
-夸克网盘：https://pan.quark.cn/s/83713a62519b
-
-迅雷网盘：https://pan.xunlei.com/s/VP4jbqrgsoDgJzTi54F85ejWA1?pwd=fyci
-
-百度网盘：https://pan.baidu.com/s/15E0bOCiU_INVW8LmgbFFvg?pwd=6u4t 名称：不着边际的你（2026）FriDay 1080p 内封简中 S01E01-E14
-
-夸克网盘：https://pan.quark.cn/s/a298336ebe6d 名称：不着边际的你(2026)FriDay 1080p 内封简中 S01E01-E14
-
-百度网盘：https://pan.baidu.com/s/1dNEDKrqFfXjyQqV7t6i4DA?pwd=1314 名称：不着边际的你 (2026) S01E01-E14 1080P SDR高码率 内封简中字幕
-
-夸克网盘：https://pan.quark.cn/s/f05b8f121b8d 名称：不着边际的你 (2026) S01E01-E14 1080P SDR高码率 内封简中字幕
-
-📁 大小：4 G
-
-🏷 标签：#盘酱酱 #PanWEB #韩剧 #不着边际的你 #1080p #内封简繁英字幕 #quark #xunlei
-
-
-## 天赋
-[2026-12-07 05:07]
-
-名称：天赋 [2026][NF][1080p][内封多国语字幕][更新至02集]
-
-描述：陷入低潮的教练意外获得特殊能力，能够精准预测棒球天赋，于是他接下重任，要率领一支战绩惨淡的高中球队逆袭夺胜。
-
-夸克网盘：https://pan.quark.cn/s/dfddd1b0a06f
-
-迅雷网盘：https://pan.xunlei.com/s/VP86r4JHm5-sWak7iAanPb9jA1?pwd=8yrz
-
-百度网盘：https://pan.baidu.com/s/13sJ2uCLkzlUmdEbhxEQjTg?pwd=g4xa 名称：天赋（2026）NF 1080p 内封简中 S01E01-E02
-
-夸克网盘：https://pan.quark.cn/s/25e486421b2a 名称：天赋(2026)NF 1080p 内封简中 S01E01-E02
-
-百度网盘：https://pan.baidu.com/s/1bKkz2VG5NC6pRbsAE547kQ?pwd=9M5n 名称：天赋 (2026) S01E01-E02 1080P SDR 内封简繁韩字幕
-
-夸克网盘：https://pan.quark.cn/s/aaa77c83e2b7 名称：天赋 (2026) S01E01-E02 1080P SDR 内封简繁韩字幕
-
-📁 大小：2 G
-
-🏷 标签：#盘酱酱 #PanWEB #韩剧 #天赋 #NF #1080p #内封多国语字幕 #quark #xunlei
-
-
-## 此刻的生活
-[2026-12-07 04:59]
-
-名称：此刻的生活 4K臻彩MAX [2026][HDR][60fps][内封简繁字幕][更新至10集]
-
-描述：陈岩和宋河是一对北京普通中产家庭的夫妻，在陈岩的主导下，夫妻二人决定赌上未来二十年的收入，贷款买下一套别墅，提升全家的生活品质。券商出身的陈岩深谙投资之道，这不仅是一笔有形的房产投资，对于拓展圈子、打开事业瓶颈乃至女儿的教育资源都有巨大的无形价值。 新宅宛如上流社交圈的金牌背书，陈岩靠聪颖智慧，很快将人际关系经营得风生水起，与太太们打成一片。熟稔的同时，陈岩也窥视到这些全职太太光鲜亮丽的生活不过是一场伪饰，遮羞布一扯，满地荒唐。好友们相继出事，新房有可能无法如期交付，陈岩与宋河也随之爆发感情危机，昔日镶着金边的生活蒙上了重重阴云。陈岩终于意识到孤注一掷追求财富的不可取，她退掉房子，重归平淡幸福的平凡生活。
-
-夸克网盘：https://pan.quark.cn/s/f809bd00f9a2
-
-迅雷网盘：https://pan.xunlei.com/s/VP86hVVnanbOppyoL6fNDOngA1?pwd=amzx
-
-UC网盘：https://drive.uc.cn/s/034dedec0a5d4 名称：此刻的生活 (2026) 更至10集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
-
-百度网盘：https://pan.baidu.com/s/1b6yzOrumkLT8VFP0Q8-7yA?pwd=1207 名称：此刻的生活 (2026) 更至10集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
-
-夸克网盘：https://pan.quark.cn/s/daddecdd5165 名称：此刻的生活 (2026) 更至10集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
-
-迅雷网盘：https://pan.xunlei.com/s/VP85zg1ZBNzWoVPnDvzFmgz7A1?pwd=rtqm 名称：此刻的生活 (2026) 更至10集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
-
-光鸭云盘：https://www.guangyapan.com/s/1975549509663887402_ao--TrOR7sKiY7EK 名称：此刻的生活 (2026) 更至10集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
-
-夸克网盘：https://pan.quark.cn/s/2ab779a6e850 名称：此刻的生活 (2026) 【唐嫣 /俞飞鸿 /古力娜扎 /朱珠】【4K SDR 】【国语中字】【更新EP10】
-
-光鸭云盘：https://www.guangyapan.com/s/1975965872861892707_adyPbY8EdLN_2AZv 名称：此刻的生活 (2026)
-
-夸克网盘：https://pan.quark.cn/s/927352785973 名称：此刻的生活 4K臻彩MAX [2026][HDR][60fps][内封简繁字幕][更新至09集]
-
-📁 大小：1.5 G
-
-🏷 标签：#盘酱酱 #PanWEB #国产剧 #此刻的生活 #4K臻彩MAX #HDR #60fps #内封简繁字幕 #quark #xunlei
-
-
-## 多喜一家人
-[2026-12-07 04:58]
-
-名称：多喜一家人 4K臻彩MAX [2026][HDR][60fps][内封简繁字幕][更新至28集]
-
-描述：2008年中国经济腾飞的时代，生活在胶东半岛的赛多喜一家迎来了生活剧变，一笔不菲的拆迁款将赛家原本的沉疴旧疾放到了台面上：跋扈专制的父亲赛多喜为维护自己的家庭统治地位搅得儿女鸡飞狗跳，赛家的五对儿女又是五幅众生相，而突如其来的变故让赛多喜“一家之主”的统治地位被动摇，同时五对子女也开始审视赛家的代际关系，各自直面自己的人生困境。最终，赛家人逐渐懂得，有平等尊严的地方才是家，家人之间的相聚团圆才叫爱。
-
-夸克网盘：https://pan.quark.cn/s/dad267d30867
-
-迅雷网盘：https://pan.xunlei.com/s/VP6yZz3qkiS5LdtfBQetBnj7A1?pwd=yt5q
-
-光鸭云盘：https://www.guangyapan.com/s/1969473767451021338_adyPbY8EdLN_2AZv 名称：多喜一家人 (2026)
-
-UC网盘：https://drive.uc.cn/s/777f685bdeab4 名称：多喜一家人 (2026) 更至28集 [4K][剧情/家庭][梁冠华/蒋欣/李光洁/杨采钰/任重]
-
-百度网盘：https://pan.baidu.com/s/1fkCcQjLXRzAmk1sSHp70wg?pwd=1207 名称：多喜一家人 (2026) 更至28集 [4K][剧情/家庭][梁冠华/蒋欣/李光洁/杨采钰/任重]
-
-夸克网盘：https://pan.quark.cn/s/053bc8e18446 名称：多喜一家人 (2026) 更至28集 [4K][剧情/家庭][梁冠华/蒋欣/李光洁/杨采钰/任重]
-
-迅雷网盘：https://pan.xunlei.com/s/VP6yUgROX-iMMJYZ0Vv0_R3hA1?pwd=n27a 名称：多喜一家人 (2026) 更至28集 [4K][剧情/家庭][梁冠华/蒋欣/李光洁/杨采钰/任重]
-
-光鸭云盘：https://www.guangyapan.com/s/1969388673105293384_ao--TrOR7sKiY7EK?code=1116 名称：多喜一家人 (2026) 更至28集 [4K][剧情/家庭][梁冠华/蒋欣/李光洁/杨采钰/任重]
-
-夸克网盘：https://pan.quark.cn/s/1fca611032cc 名称：多喜一家人/荷风吹 (2026)【梁冠华/蒋欣】【4K SDR】   【更新EP28】
-
-📁 大小：2 G
-
-🏷 标签：#盘酱酱 #PanWEB #国产剧 #多喜一家人 #4K臻彩MAX #HDR #60fps #内封简繁字幕 #quark #xunlei
-
-
-## 爱情来了
-[2026-12-07 04:06]
-
-名称：爱情来了(2026)1080P 简中字幕 更新37集
-
-描述：该剧讲述收集破碎的家庭碎片，准备世界上最温暖的人生一桌的两位男女的家庭剧。
-
-夸克网盘：https://pan.quark.cn/s/5888b5d316a3
-
-UC网盘：https://drive.uc.cn/s/04e8f5774a9a4
-
-📁 大小：1.6GB
-
-🏷 标签：#韩剧 #爱情来了 #1080P #简中字幕 #quark #uc
-
-
 ## 不为人知的故事
-[2026-12-07 02:32]
+[2026-12-07 16:07]
 
-名称：不为人知的故事 (2026)
+名称：不为人知的故事 (2026) 4K SDR HDR DV杜比视界 高码率 AAC 中字 更17集，黄轩/金晨/余文乐
+
+描述： 该剧根据Twentine的同名小说改编。文物修复师杨昭因自小的经历内心留下创伤，她本以为这样的创伤一生都无法修复，直到遇到了一名卧底于白吉贩毒集团的缉毒警陈铭生。两人的相遇在彼此内心都掀起了波澜，但因任务折戟，陈铭生不得不从杨昭的生命里消失，这段尚未开始的情感也戛然而止。半年后，另一个城市中，杨昭意外的重遇了 陈铭生，他失去了一条腿，成为一名不起眼的出租车司机。杨昭在陈铭生面前彻底的打开了真正的自己，让陈铭生走进了她的世界。然而一次旅行，让陈铭生暴露了自己的身份，他不得不重返缉毒前线，并最终剿灭了贩毒集团。可陈铭生却没能熬过重伤，猝然死于心脏衰竭，但这段不为人知的爱情却让杨昭获得了成长，变得...又名： 那个不为人知的故事(剧版)
+
+夸克网盘：https://pan.quark.cn/s/609cef073f55
+
+百度网盘：https://pan.baidu.com/s/1zgPHiYOVyryOI9WcLBzjXw?pwd=yptv 名称：不为人知的故事 那个不为人知的故事(剧版)(2026)【4K.HDR.60fps】【内封简中】【更17集】【剧情/犯罪】【黄轩/金晨】
+
+夸克网盘：https://pan.quark.cn/s/ea3d68dc6af1 名称：不为人知的故事 那个不为人知的故事(剧版)(2026)【4K.HDR.60fps】【内封简中】【更17集】【剧情/犯罪】【黄轩/金晨】
+
+迅雷网盘：https://pan.xunlei.com/s/VP7LrfJwnycOXBsBRaM6ul7nA1?pwd=u9np 名称：不为人知的故事 那个不为人知的故事(剧版)(2026)【4K.HDR.60fps】【内封简中】【更17集】【剧情/犯罪】【黄轩/金晨】
+
+百度网盘：https://pan.baidu.com/s/1R1sVK28IgxsEEzI-akdboQ?pwd=6666 名称：不为人知的故事 (2026)剧情 犯罪 4KHQHDR60FPS 更新17集
+
+夸克网盘：https://pan.quark.cn/s/4b79f107862b 名称：不为人知的故事 (2026)剧情 犯罪 4KHQHDR60FPS 更新17集
+
+光鸭云盘：https://www.guangyapan.com/s/1972896569798537241_aeWnPia0Twth-NLu 名称：不为人知的故事 (2026)剧情 犯罪 4KHQHDR60FPS 更新17集
+
+百度网盘：https://pan.baidu.com/s/1ffwD-7jEOJvrvB_mSb7wvw?pwd=4ok1 名称：不为人知的故事(2026)【更16集】【4K.HQ】【高码率】【内封简中】【剧情/犯罪】【黄轩/金晨】
+
+夸克网盘：https://pan.quark.cn/s/34f1c97fae0c 名称：不为人知的故事(2026)【更16集】【4K.HQ】【高码率】【内封简中】【剧情/犯罪】【黄轩/金晨】
+
+迅雷网盘：https://pan.xunlei.com/s/VP7MRjmZ9AOLsxd2VRTyxSaPA1?pwd=c2ty 名称：不为人知的故事(2026)【更16集】【4K.HQ】【高码率】【内封简中】【剧情/犯罪】【黄轩/金晨】
+
+百度网盘：https://pan.baidu.com/s/1ttWxQOM7FDVPe03nEK7dzg?pwd=1111 名称：不为人知的故事 (2026) [WEB-4K] [国语中字] [更至17集]
+
+夸克网盘：https://pan.quark.cn/s/03020b9d77ea 名称：不为人知的故事 (2026) [WEB-4K] [国语中字] [更至17集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP7L6tD4kj6g5jilCiZlFHaiA1?pwd=mzmg 名称：不为人知的故事 (2026) [WEB-4K] [国语中字] [更至17集]
+
+光鸭云盘：https://www.guangyapan.com/s/1972907972987052077_aeWiyJwocgzRgCVm 名称：不为人知的故事 (2026) [WEB-4K] [国语中字] [更至17集]
+
+📁 大小：6.1GB/集
+
+🏷 标签：#不为人知的故事 #剧情 #犯罪 #4K #SDR #HDR #DV杜比视界 #高码率 #quark
+
+
+## 十万狂花入梦来
+[2026-12-07 16:03]
+
+名称：十万狂花入梦来 (2026)
 
 📁 类型：国产剧集
 
 🖥️ 画质：2160p
 
-🎥 视频：WEB-DL.HDR.H.265
+🎥 视频：WEB-DL.H.265
 
 🔊 音频：AAC
 
-📦 大小：71.9 GB
+📦 大小：161.2 GB
 
-📼 集数：E01-E16
+📼 集数：E01-E30
 
-🔄 状态：更新中
+✅ 状态：完结
 
 🔗 链接：
 
-光鸭云盘：https://www.guangyapan.com/s/1973609507811446793_adyPbY8EdLN_2AZv
+光鸭云盘：https://www.guangyapan.com/s/1970922802238799941_adyPbY8EdLN_2AZv
 
-UC网盘：https://drive.uc.cn/s/4381032960ae4 名称：不为人知的故事 (2026) 更至16集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
+百度网盘：https://pan.baidu.com/s/1Zy4Z22LFsSXWjKrzKGW2pA?pwd=Qiye 名称：十万狂花入梦来(2026)4k YOUKU WEB-DL HQ 2160p 简体字幕  完结30集
 
-百度网盘：https://pan.baidu.com/s/1yrdMBfb7UdijG0eWwvOAxA?pwd=1126 名称：不为人知的故事 (2026) 更至16集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
+夸克网盘：https://pan.quark.cn/s/c2eb0f322198 名称：十万狂花入梦来(2026)4k YOUKU WEB-DL HQ 2160p 简体字幕  完结30集
 
-夸克网盘：https://pan.quark.cn/s/dbe52784798e 名称：不为人知的故事 (2026) 更至16集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
-
-迅雷网盘：https://pan.xunlei.com/s/VP7M1jVSmTUU4A30hnwUvxwRA1?pwd=ts8k 名称：不为人知的故事 (2026) 更至16集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
-
-光鸭云盘：https://www.guangyapan.com/s/1972973086079569985_ao--TrOR7sKiY7EK 名称：不为人知的故事 (2026) 更至16集 [4K][缉毒/剧情][黄轩/金晨/余文乐]
-
-夸克网盘：https://pan.quark.cn/s/48a2ad78c6a8 名称：不为人知的故事 (2026)【黄轩/金晨 /剧情/犯罪】【4K SDR】【 更新EP16】
+光鸭云盘：https://www.guangyapan.com/s/1969064371336142922_aeWYeSwV3ZOZlzEy 名称：十万狂花入梦来(2026)4k YOUKU WEB-DL HQ 2160p 简体字幕  完结30集
 
 
-## 泥面人
-[2026-12-07 01:56]
+## JOJO的奇妙冒险
+[2026-12-07 15:36]
 
-名称：泥面人（2026）iT 4K DV&HDR 内封官译简英双语字幕
+名称：JOJO的奇妙冒险 飙马野郎（2026）1080p NF S01E01 - E12 内封简繁
 
-描述：马特·哈根出身哥谭普通家庭，凭不懈打拼跻身好莱坞巨星行列。然而当地黑帮头目的残忍报复令他毁容，演艺事业瞬间崩塌，团队也纷纷离他而去。一无所有之际，一项前沿实验性疗法让他重获容貌，但重生的背后似乎暗藏更大的代价与阴影。
+描述：1890年，一场世纪大赛“SBR”于美国举开。全长共6000公里，是人类史上第一场骑乘马匹横越北美大陆的比赛！为了拿下高达5千万美元（60亿日元）的冠军奖金，一群强悍的冒险家们正式展开了他们的争战！
 
-百度网盘：https://pan.baidu.com/s/1d1HK3HR0AT2hCfgL1D4viw?pwd=wbs9
+百度网盘：https://pan.baidu.com/s/1rRRVVy6DSeC8sFCJF1yyRw?pwd=wid2
 
-📁 大小：18.6G
+📁 大小：2.4GB
 
-🏷 标签：#泥面人 #恐怖 #惊悚 #科幻 #iTunes
+🏷 标签：#剧情 #JOJO的奇妙冒险
+
+
+## 拔刺
+[2026-12-07 15:30]
+
+名称：拔刺(2026)【4K.HDR.60fps】【更14集】【剧情】
+
+描述：李彻与谢寒自幼相识，因不法分子东哥等人的迫害而家破人亡。两人原本约定一同成为警察，却因种种变故走上截然不同的道路。
+
+夸克网盘：https://pan.quark.cn/s/0f6a675f4559
+
+百度网盘：https://pan.baidu.com/s/154NDH9qYIh1MrPoKhDRwRA?pwd=yptv
+
+迅雷网盘：https://pan.xunlei.com/s/VP8EPAf1pXjHDhvLYbzY5rt7A1?pwd=v66g
+
+📁 大小：7.44 GB
+
+🏷 标签：#微短剧 #剧情 #拔刺 #4K #HDR #60fps #quark #baidu #xunlei
+
+
+## 第五名发家
+[2026-12-07 15:30]
+
+名称：第五名发家（2026）4K S01E01 - E15
+
+描述：剧集以青年返乡创业为切入点，讲述了第五名（贺鹏 饰）从城市职场失意者成长为乡村创业带头人的经历。因替老板承担责任而失去工作、背负债务的第五名，回到家乡伍家沟后，凭借农科专业知识和敏锐的商业头脑，从当地资源中寻找创业机会，并与锦鲤专家孙婷（荣梓希 饰）、富二代铁马（高瀚宇 饰）组成创业团队，在一次次挑战与磨合中探索乡村发展的新路径。从个人寻找出路到带动乡亲共同发展。
+
+该剧改编自《第五名发家》。
+
+百度网盘：https://pan.baidu.com/s/1KzsY_bd1NUXB_tjJiYfzQg?pwd=77vv
+
+夸克网盘：https://pan.quark.cn/s/b0a00774cebf 名称：第五名发家（2026）4K S01E01 - E15
+
+夸克网盘：https://pan.quark.cn/s/64ac04b29df4 名称：第五名发家 (2026) 4K SDR 高码率 AAC 中字 更16集，贺鹏/荣梓希
+
+百度网盘：https://pan.baidu.com/s/1ZJ1_kIwVAvoePGHoAfdFMA?pwd=yptv 名称：第五名发家(2026)【4K.SDR】【内封简中】【更16集】【剧情/喜剧】【荣梓希/贺鹏】
+
+夸克网盘：https://pan.quark.cn/s/d6d5cbc5a980 名称：第五名发家(2026)【4K.SDR】【内封简中】【更16集】【剧情/喜剧】【荣梓希/贺鹏】
+
+迅雷网盘：https://pan.xunlei.com/s/VP7qxqihchVRsEnmUiEHj-SxA1?pwd=k2cw 名称：第五名发家(2026)【4K.SDR】【内封简中】【更16集】【剧情/喜剧】【荣梓希/贺鹏】
+
+📁 大小：9GB
+
+🏷 标签：#剧情 #第五名发家
+
+
+## 多喜一家人
+[2026-12-07 15:08]
+
+名称：多喜一家人/荷风吹 (2026)【梁冠华/蒋欣】【4K SDR】   【更新EP28】
+
+描述：2008年中国经济腾飞的时代，生活在胶东半岛的赛多喜一家迎来了生活剧变，一笔不菲的拆迁款将赛家原本的沉疴旧疾放到了台面上：跋扈专制的父亲赛多喜为维护自己的家庭统治地位搅得儿女鸡飞狗跳，赛家的五对儿女又是五幅众生相，而突如其来的变故让赛多喜“一家之主”的统治地位被动摇，同时五对子女也开始审视赛家的代际关系，各自直面自己的人生困境。最终，赛家人逐渐懂得，有平等尊严的地方才是家，家人之间的相聚团圆才叫爱。
+
+夸克网盘：https://pan.quark.cn/s/1fca611032cc
+
+夸克网盘：https://pan.quark.cn/s/b86837621134 名称：多喜一家人 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字 更28集，梁冠华/蒋欣
+
+光鸭云盘：https://www.guangyapan.com/s/1969431274835566686_ad5KFI8EdLN_2Dyr 名称：多喜一家人 (2026) 4K SDR 更至EP28
+
+
+## 此刻的生活
+[2026-12-07 15:07]
+
+名称：此刻的生活 (2026) 【唐嫣 /俞飞鸿 /古力娜扎 /朱珠】【4K SDR 】【国语中字】【更新EP10】
+
+描述：根据王欣作品《不理想的妻子》改编。
+
+陈岩和宋河是一对在北京工作生活的夫妻，二人决定贷款买下一套远高于收入的新房，提升全家的生活品质。陈岩坚信人生不能一劳永逸，她要不断努力奋斗挣来更好的生活。她的女性朋友有的遭遇婚姻变故，有的面临新的人生选择，有的事业出现危机，看上去光鲜亮丽的生活其实各有隐情。当新房有可能无法如期交付时，陈岩与宋河也爆发感情危机，昔日美满的生活蒙上了一层阴云。陈岩如梦初醒，她意识到家庭幸福才是人生的真谛。
+
+夸克网盘：https://pan.quark.cn/s/2ab779a6e850
+
+百度网盘：https://pan.baidu.com/s/1QKiUX1vYNtkSCk_-2MhBIg?pwd=yptv 名称：此刻的生活 不理想的妻子(2026)【4K.HDR.60fps】【内封简中】【更10集】【剧情】【唐嫣/俞飞鸿】
+
+夸克网盘：https://pan.quark.cn/s/6b56df611c45 名称：此刻的生活 不理想的妻子(2026)【4K.HDR.60fps】【内封简中】【更10集】【剧情】【唐嫣/俞飞鸿】
+
+迅雷网盘：https://pan.xunlei.com/s/VP89JMo3lz3_PAy6bjf4GzqyA1?pwd=d4uy 名称：此刻的生活 不理想的妻子(2026)【4K.HDR.60fps】【内封简中】【更10集】【剧情】【唐嫣/俞飞鸿】
+
+百度网盘：https://pan.baidu.com/s/1bSSxESGne_FVb_5RJmHRqg?pwd=3pa6 名称：此刻的生活(2026)【更10集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】
+
+夸克网盘：https://pan.quark.cn/s/77c207548387 名称：此刻的生活(2026)【更10集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】
+
+迅雷网盘：https://pan.xunlei.com/s/VP852MaoofXQG5THFUV9IGA5A1?pwd=t3km 名称：此刻的生活(2026)【更10集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】
+
+光鸭云盘：https://www.guangyapan.com/s/1975622174202302563_ad5KFI8EdLN_2Dyr 名称：此刻的生活 (2026) 4K SDR 更至EP10
+
+夸克网盘：https://pan.quark.cn/s/a4ca74f2b392 名称：此刻的生活 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字 更10集，唐嫣/俞飞鸿/古力娜扎
+
+📁 大小：1.3G/集
+
+🏷 标签：#唐嫣 #俞飞鸿 #古力娜扎 #朱珠 #张歆艺 #剧情 #此刻的生活
+
+
+## 兰香如故
+[2026-12-07 15:02]
+
+名称：兰香如故 (2026) 【谭松韵/刘学义  /爱情/古装】4K  S01 47集全
+
+描述：
+
+该剧根据禾晏山小说《兰香缘》改编。
+
+大学士府长孙女沈嘉兰与吏部尚书林家的长孙林锦楼订下婚约，然而朝堂风云突变，祖父沈大学士被判谋逆之罪，沈家惨遭灭门。林家为了自保，与沈家退婚，另与御前新贵赵家结亲。沈嘉兰母亲崔氏曾接济过的林家家奴许万全夫妇用刚病亡的女儿许兰香替下嘉兰。嘉兰从此顶着许 兰香的身份，成为林府的一名三等丫鬟。在艰难的境遇中，兰香没有向命运低头，始终为自己和家人的幸福生活努力着，反抗一切不公与压迫。最终，兰香凭借自己的善良与聪慧，突破阶级身份的束缚，赢得林锦楼倾心的同时也获得了林家上下的信服与尊重，成为林家的当家人，将命运牢牢掌控在自己的手中，为沈家洗刷冤屈讨回公道。
+
+链接：
+
+百度网盘：https://pan.baidu.com/s/1242qIj66etQh0K6LyPSl_g?pwd=a390
+
+📁 大小：77.41G
+
+🏷 标签：#谭松韵 #刘学义 #李梦 #郑合惠子 #郭柯宇 #更 #剧情 #爱情 #古装 #兰香如故 #4K #baidu
+
+
+## 镀金时代
+[2026-12-07 14:48]
+
+名称：镀金时代 第4季  (2026) 4K内嵌双语至06
+
+描述： Bertha Russell改变了上流社会的格局，但也付出了代价。如今，她的家庭必须承受后果。与此同时，Agnes van Rhijn抓住了一个机会，试图恢复自己的地位。Marian为自己开辟了一条新道路，Peggy则努力争取未婚夫家人的接纳。在这个新时代，你必须谨慎许愿。
+
+百度网盘：https://pan.baidu.com/s/1li1k30X28NkS1EIHmoZ8sA?pwd=e32c
+
+夸克网盘：https://pan.quark.cn/s/f9278e9fcd79
+
+迅雷网盘：https://pan.xunlei.com/s/VP75jnmymoaEWfQxl5bOxnyhA1?pwd=qza5
+
+百度网盘：https://pan.baidu.com/s/1TkmgM10i_v_tcrGrRW-o0g?pwd=f1as 名称：镀金时代 第四季(2026)4K DV&HDR 内封官中 S04E01-E06
+
+夸克网盘：https://pan.quark.cn/s/7c91f676ebd4 名称：镀金时代 第四季(2026)4K DV&HDR 内封官中 S04E01-E06
+
+📁 大小：4G＼集
+
+🏷 标签：#美剧 #镀金时代 #4K内嵌双语至06 #baidu #quark #xunlei
+
+
+## 飞常日志2
+[2026-12-07 14:46]
+
+名称：飞常日志2（2026）4K S02E01 - E04
+
+描述：香港国际机场繁忙运转，突遇全球系统故障而出现混乱，客运大楼及旅客体验总经理杨尚伟与伙伴吕芷珊、陈杰、李胜祥，率各部门迅速应变。港湾航空机长郭启光因飞行争议，面临停飞处分，新任驻机场主管高雅雯的一票影响大局……机师方可儿出现状况，翱翔天际或受阻碍。尚伟徒弟程日飞参与统筹跨境项目，也遇波折。空服员张颖从蓝天落地、前偶像车成轩转型机场保安，转换跑道下命运交织……众人于难关中砥砺前行，同迎机场发展新篇章！
+
+百度网盘：https://pan.baidu.com/s/1hTegE8cobN2pahtlnhLnxQ?pwd=jkpa
+
+夸克网盘：https://pan.quark.cn/s/0c845f25b6db 名称：飞常日志2（2026）4K S02E01 - E04
+
+📁 大小：6GB
+
+🏷 标签：#剧情 #飞常日志2
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
