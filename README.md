@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">2402</td><td align="center">2026-12-10</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">673</td><td align="center">2026-12-10</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">1229</td><td align="center">2026-12-10</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">2477</td><td align="center">2026-12-11</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">689</td><td align="center">2026-12-11</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">1276</td><td align="center">2026-12-11</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">82</td><td align="center">2026-11-30</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
-<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">137</td><td align="center">2026-12-10</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
-<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">134</td><td align="center">2026-12-09</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">391</td><td align="center">2026-12-10</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">1344</td><td align="center">2026-12-10</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">147</td><td align="center">2026-12-11</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
+<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">137</td><td align="center">2026-12-10</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">399</td><td align="center">2026-12-11</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">1391</td><td align="center">2026-12-11</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">241</td><td align="center">2026-12-09</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,272 +24,296 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 疾风劲草
-[2026-12-10 16:37]
+## 拔刺
+[2026-12-11 13:54]
 
-名称：疾风劲草(2026)【更09集】【4K.60fps】【内嵌简中】【悬疑/犯罪】【郭京飞/宋茜】
+名称：拔刺（2026）4K S01
 
-描述：该剧以国安战线的运筹帷幄为主线，讲述了平凡的通讯销售员沈放(郭京飞 饰)，曾因为父亲治病误入境外安保机构，假死脱身后隐匿市井生活十余年，最终在国家安全机关引导下配合侦破“青芜计划”，守护国家机密、重归安稳生活的故事。
+描述：李彻与谢寒是从小一起长大的挚友，在东哥等不法分子的迫害下家破人亡。二人相约一起当警察，可阴差阳错之下，本该携手保卫兰卡安宁的二人却各自走上截然相反的道路。
 
-夸克网盘：https://pan.quark.cn/s/bbbfbf4852db
+百度网盘：https://pan.baidu.com/s/1N_gp6y90_vZ6SaomM9I5DQ?pwd=6t7v
 
-百度网盘：https://pan.baidu.com/s/1NizYNJHTh58KD9oquVykzg?pwd=Yu88
+夸克网盘：https://pan.quark.cn/s/27da1b8769fe 名称：拔刺（2026）4K S01
 
-迅雷网盘：https://pan.xunlei.com/s/VP8R7ANUaxgvkkr-_-ugh9x8A1?pwd=n978
+百度网盘：https://pan.baidu.com/s/154NDH9qYIh1MrPoKhDRwRA?pwd=yptv 名称：拔刺 (2026)
 
-光鸭云盘：https://www.guangyapan.com/s/1977834232504102986_aeWw8Ru726g3wcPx
+夸克网盘：https://pan.quark.cn/s/0f6a675f4559 名称：拔刺 (2026)
 
-百度网盘：https://pan.baidu.com/s/1gx2hkeP6ehDm3mPpQk9pow?pwd=kj5g 名称：疾风劲草(2026)【更09集】【4K.HDR】【高码率】【内封简中】【犯罪/悬疑】【郭京飞/宋茜】
+迅雷网盘：https://pan.xunlei.com/s/VP8EPAf1pXjHDhvLYbzY5rt7A1?pwd=v66g 名称：拔刺 (2026)
 
-夸克网盘：https://pan.quark.cn/s/854a2d05062a 名称：疾风劲草(2026)【更09集】【4K.HDR】【高码率】【内封简中】【犯罪/悬疑】【郭京飞/宋茜】
+📁 大小：8GB
 
-迅雷网盘：https://pan.xunlei.com/s/VP803h0v9fgCFMMs55OcMNi6A1?pwd=ikyf 名称：疾风劲草(2026)【更09集】【4K.HDR】【高码率】【内封简中】【犯罪/悬疑】【郭京飞/宋茜】
+🏷 标签：#剧情 #拔刺
 
-百度网盘：https://pan.baidu.com/s/1v1lhDJ9DNZI9L1dRtJpegQ?pwd=Qiye 名称：疾风劲草(2026)4k YOUKU HQ WEB-DL DoVi 60Fps杜比视界 简体字幕 第9集
 
-夸克网盘：https://pan.quark.cn/s/ac12752b725d 名称：疾风劲草(2026)4k YOUKU HQ WEB-DL DoVi 60Fps杜比视界 简体字幕 第9集
+## 对不起宝贝
+[2026-12-11 13:41]
 
-光鸭云盘：https://www.guangyapan.com/s/1975980446726131747_aeWYeSwV3ZOZlzEy 名称：疾风劲草(2026)4k YOUKU HQ WEB-DL DoVi 60Fps杜比视界 简体字幕 第9集
+名称：对不起，宝贝 Sorry, Baby (2025)
 
-百度网盘：https://pan.baidu.com/s/1jqpEwhR-Gd1BSwEhn4wcDw?pwd=wavr 名称：疾风劲草（2026）4K 10bit 60FPS 内封简中 更至EP09
+描述：久别重聚，友情依旧。同窗好友大步向前，结婚、怀孕、诞儿，艾丽丝只能踽踽独行，寻索自己的人生路。校园性侵事件发生后，生活如是继续：在母校教学升迁、与旧同学饭聚、被召任陪审员、与邻居展开恋情……一切仿佛如常，看不见的伤口却依然隐隐作痛，只怕惊恐攸然来袭，把人杀个措手不及。五个章节不按时序，任错落情绪在回忆的倒带和快进中跌宕。没有暴力的视觉冲击，
 
-夸克网盘：https://pan.quark.cn/s/b661f1ba8376 名称：疾风劲草(2026)4K 10bit 60FPS 内封简中 更至EP09
+夸克网盘：https://pan.quark.cn/s/ff01832b5dcc
 
-光鸭云盘：https://www.guangyapan.com/s/1976189669137350746_ad5KFI8EdLN_2Dyr 名称：疾风劲草 (2026) 4K SDR 更至EP09
+📁 大小：AA
 
-夸克网盘：https://pan.quark.cn/s/337c60b17366 名称：疾风劲草 (2026) 4K HDR DV杜比视界 高码率 中字 更09集，郭京飞/宋茜/曹骏
+🏷 标签：#剧情 #对不起 #宝贝 #quark
 
-阿里云盘：https://www.alipan.com/s/daaTBNYDCV6 名称：疾风劲草(2026) 4K 更新至09集
 
-百度网盘：https://pan.baidu.com/s/160okh9nU1CV1P_DNj3MO7Q?pwd=6pr4 名称：疾风劲草（2026）4K 60FPS S01E01 - E09
+## 命运航班
+[2026-12-11 13:18]
 
-夸克网盘：https://pan.quark.cn/s/f9ec4e735aed 名称：疾风劲草（2026）4K 60FPS S01E01 - E09
+名称：命运航班 合集
 
-夸克网盘：https://pan.quark.cn/s/6c3f502cb37c 名称：《疾风劲草 》2026 更新至 - 第 09 集 - [4K HDR] [AAC] [郭京飞 宋茜 曹骏] [剧情  犯罪  悬疑]
+描述：Jeff Rake执笔﹑David Frankel导演的《命运航班 Manifest》讲述一架飞机「蒙特哥航空828号」在5年前消失得无影无踪，但这被众人以为已坠海的飞机突然再次出现；然而问题是，在旁人眼中这事件已经过了5年，但机上所有人都没察觉此事，犹如穿越了时间一样。
 
-百度网盘：https://pan.baidu.com/s/1W0WQ-NmAOTmwA_OPzwSLTQ?pwd=1111 名称：疾风劲草 (2026) [WEB-4K] [国语中字] [更至9集]
+Melissa Roxburgh饰演Michaela Stone，事发前她因为一宗意外而苦恼自己是否适合当警察及未婚妻，而神秘失踪后回来的她对生活有了新目标﹑Josh Dallas饰演情报分析员Ben Stone，典型A型人的他正努力处理两个问题 - 儿子的罕见癌症，以及出现在他脑中的神秘声音。J.R. Ramirez饰演警探Jared Williams，尽管他深爱着失踪飞机上的未婚妻，但多年过去后他还是放下了，然而此时未婚妻回归令他陷入两难。
 
-夸克网盘：https://pan.quark.cn/s/6a9b0fba4330 名称：疾风劲草 (2026) [WEB-4K] [国语中字] [更至9集]
+夸克网盘：https://pan.quark.cn/s/a3f74a828bc7
 
-迅雷网盘：https://pan.xunlei.com/s/VP88ZV0nGVsTdLkJKFPbDRGZA1?pwd=hbdb 名称：疾风劲草 (2026) [WEB-4K] [国语中字] [更至9集]
+📁 大小：AA
 
-光鸭云盘：https://www.guangyapan.com/s/1975898916486008836_aeWiyJwocgzRgCVm 名称：疾风劲草 (2026) [WEB-4K] [国语中字] [更至9集]
+🏷 标签：#剧情 #命运航班 #合集 #quark
 
-夸克网盘：https://pan.quark.cn/s/fa060ac0bcd6 名称：疾风劲草 4K高码率 [2026][HDR][60fps][更新至08集]
 
-迅雷网盘：https://pan.xunlei.com/s/VP80BReD3pO3o5o2aCb7Ur9LA1?pwd=puuc 名称：疾风劲草 4K高码率 [2026][HDR][60fps][更新至08集]
+## 此刻的生活
+[2026-12-11 13:16]
 
-📁 大小：0.7GB/集
+名称：此刻的生活(2026)【更18集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】
 
-🏷 标签：#疾风劲草 #内嵌简中 #悬疑 #犯罪 #郭京飞 #宋茜 #quark #baidu #xunlei #guangyapan
+描述：根据王欣作品《不理想的妻子》改编。
 
+陈岩和宋河是一对在北京工作生活的夫妻，二人决定贷款买下一套远高于收入的新房，提升全家的生活品质。陈岩坚信人生不能一劳永逸，她要不断努力奋斗挣来更好的生活。她的女性朋友有的遭遇婚姻变故，有的面临新的人生选择，有的事业出现危机，看上去光鲜亮丽的生活其实各有隐情。当新房有可能无法如期交付时，陈岩与宋河也爆发感情危机，昔日美满的生活蒙上了一层阴云。陈岩如梦初醒，她意识到家庭幸福才是人生的真谛。
 
-## 不为人知的故事
-[2026-12-10 16:34]
+迅雷网盘：https://pan.xunlei.com/s/VP8NXOfm-VcimapwyRGkGoq4A1?pwd=6n8u
 
-名称：不为人知的故事 (2026)
+夸克网盘：https://pan.quark.cn/s/a56ccdf6a34a
 
-📁 类型：国产剧集
+百度网盘：https://pan.baidu.com/s/1HOuD_n3ZrK560lvKo0aFWw?pwd=wazf
 
-🖥️ 画质：2160p
+夸克网盘：https://pan.quark.cn/s/3863f07665dc 名称：此刻的生活 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字 更18集，唐嫣/俞飞鸿/古力娜扎
 
-🎥 视频：WEB-DL.HDR.H.265
+光鸭云盘：https://www.guangyapan.com/s/1975622174202302563_ad5KFI8EdLN_2Dyr 名称：此刻的生活 (2026) 4K SDR 更至EP18
 
-🔊 音频：AAC
+夸克网盘：https://pan.quark.cn/s/88ef50a62eb3 名称：此刻的生活 4K臻彩MAX [2026][HDR][60fps][内封简繁字幕][更新至18集]
 
-📦 大小：81.2 GB
+迅雷网盘：https://pan.xunlei.com/s/VP8WMgsvRs2CuHQFO4Iw-3huA1?pwd=gxqr 名称：此刻的生活 4K臻彩MAX [2026][HDR][60fps][内封简繁字幕][更新至18集]
 
-📼 集数：E01-E18
+百度网盘：https://pan.baidu.com/s/1MWhGJOfpFXcEX5P6oRUy9Q?pwd=Yu88 名称：此刻的生活(2026)】【更18集】【4K.DV】【内嵌简中】【唐嫣/俞飞鸿】
 
-🔄 状态：更新中
+夸克网盘：https://pan.quark.cn/s/2eb83eb9eb24 名称：此刻的生活(2026)】【更18集】【4K.DV】【内嵌简中】【唐嫣/俞飞鸿】
 
-🔗 链接：
+迅雷网盘：https://pan.xunlei.com/s/VP8T7qob1aoUJe_0jbiWUzW8A1?pwd=n6wt 名称：此刻的生活(2026)】【更18集】【4K.DV】【内嵌简中】【唐嫣/俞飞鸿】
 
-光鸭云盘：https://www.guangyapan.com/s/1973609507811446793_adyPbY8EdLN_2AZv
+光鸭云盘：https://www.guangyapan.com/s/1977832899151638587_aeWw8Ru726g3wcPx 名称：此刻的生活(2026)】【更18集】【4K.DV】【内嵌简中】【唐嫣/俞飞鸿】
 
-夸克网盘：https://pan.quark.cn/s/6cbedc7d93f1 名称：不为人知的故事（2026） 4K 10bit 60FPS 内封简中 全21集
+百度网盘：https://pan.baidu.com/s/1Ehz3F96DqqnJp5EhrHyHWg?pwd=Qiye 名称：此刻的生活(2026)4k Tencent HDR WEB-DL DoVi 60Fps杜比视界 简体字幕 第18集
 
-百度网盘：https://pan.baidu.com/s/1V-IYbp9gZv6uQWKeTbf92w?pwd=6nj5 名称：不为人知的故事（2026） 4K 10bit 60FPS 内封简中 全21集
+夸克网盘：https://pan.quark.cn/s/8dd0f5dedc21 名称：此刻的生活(2026)4k Tencent HDR WEB-DL DoVi 60Fps杜比视界 简体字幕 第18集
 
-百度网盘：https://pan.baidu.com/s/1nI2vdccIbjzOSZEolPSu9g?pwd=Yu88 名称：不为人知的故事(2026)【21集全】【4K.60fps】【内嵌简中】【剧情/犯罪】【黄轩/金晨】
+光鸭云盘：https://www.guangyapan.com/s/1975575845384126519_aeWYeSwV3ZOZlzEy 名称：此刻的生活(2026)4k Tencent HDR WEB-DL DoVi 60Fps杜比视界 简体字幕 第18集
 
-夸克网盘：https://pan.quark.cn/s/610c5a5dbddb 名称：不为人知的故事(2026)【21集全】【4K.60fps】【内嵌简中】【剧情/犯罪】【黄轩/金晨】
+UC网盘：https://drive.uc.cn/s/2b74396b77524 名称：此刻的生活 (2026) 更至18集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
 
-迅雷网盘：https://pan.xunlei.com/s/VP7MXjhWrLDExBpEz1GkJsv3A1?pwd=7cbh 名称：不为人知的故事(2026)【21集全】【4K.60fps】【内嵌简中】【剧情/犯罪】【黄轩/金晨】
+百度网盘：https://pan.baidu.com/s/1kZ66B8-gxoOzxDaRKQOCYA?pwd=1211 名称：此刻的生活 (2026) 更至18集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
 
-光鸭云盘：https://www.guangyapan.com/s/1973008033301520441_aeWw8Ru726g3wcPx 名称：不为人知的故事(2026)【21集全】【4K.60fps】【内嵌简中】【剧情/犯罪】【黄轩/金晨】
+夸克网盘：https://pan.quark.cn/s/aabac8b2e925 名称：此刻的生活 (2026) 更至18集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
 
+迅雷网盘：https://pan.xunlei.com/s/VP8LatbEsbBh_xCWmzWJLiGeA1?pwd=x5he 名称：此刻的生活 (2026) 更至18集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
 
-## 云初令
-[2026-12-10 16:07]
+光鸭云盘：https://www.guangyapan.com/s/1975549509663887402_ao--TrOR7sKiY7EK 名称：此刻的生活 (2026) 更至18集 [4K][都市生活][唐嫣/俞飞鸿/娜扎/朱珠/张歆艺]
 
-名称：云初令 (2026) 4K HDR SDR 高码率 DDP5.1+AAC5.1 中字 更05集，虞书欣/张云龙
+百度网盘：https://pan.baidu.com/s/1X1zE0XfBCE7UyYJbUj0v4w?pwd=0865 名称：此刻的生活(2026)【更17集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】
 
-描述： 改编自番茄小说作者朝云紫的作品《云初令》。 前世，勋贵之女云初下嫁寒门，为夫君筹谋、为夫家遮风挡雨，却换来背叛毒杀与满门血祭。她发誓，若有来生，必让背叛者尝尽百倍之苦。 她拼尽全力挣脱无限命运循环，重生归来，她以温婉为刃、冷意为盾，步步为营，暗中搅动朝局风云。她要让欺她之人血债血偿，也要在这乱世之中，为自己而活。 宿命与谋局，情深与复仇，一场命定的相逢，成就她的天下。 她翻云覆雨，他逆天改命，天下风起，云初一令定乾坤。
+夸克网盘：https://pan.quark.cn/s/684927ccc2c6 名称：此刻的生活(2026)【更17集】【4K.HDR】【高码率】【内封简中】【唐嫣/俞飞鸿】【剧情/都市】
 
-夸克网盘：https://pan.quark.cn/s/c3e079651283
+夸克网盘：https://pan.quark.cn/s/9efc8fbb96bb 名称：此刻的生活 (2026) 更至18集 [4K][类型: 剧情][主演: 唐嫣/俞飞鸿/古力娜扎/朱珠]
 
-百度网盘：https://pan.baidu.com/s/1Bt6V0MfdB-M8I48_43egFw?pwd=bsjz 名称：云初令 (2026)
+阿里云盘：https://www.alipan.com/s/wq9d8dzLTtg 名称：此刻的生活(2026) 4K 更新至18集
 
-夸克网盘：https://pan.quark.cn/s/5ae73c2f41b2 名称：云初令 (2026)
+百度网盘：https://pan.baidu.com/s/1eDfDcQfEBkUTzwh1MRbncg?pwd=1111 名称：此刻的生活 (2026) [WEB-4K] [国语中字] [更至18集]
 
-迅雷网盘：https://pan.xunlei.com/s/VP8PWPXO0ESTSnCimt8JVRr4A1?pwd=f54e 名称：云初令 (2026)
+夸克网盘：https://pan.quark.cn/s/234eccb3ea51 名称：此刻的生活 (2026) [WEB-4K] [国语中字] [更至18集]
 
-百度网盘：https://pan.baidu.com/s/1cPmiohW2I_dVTh4uBhiRmg?pwd=Qiye 名称：云初令 (2026)4k WEB-DL 60Fps 简体字幕 第5集
+迅雷网盘：https://pan.xunlei.com/s/VP8PUvGr3_5pQlH4JRm-Ef_RA1?pwd=9qnx 名称：此刻的生活 (2026) [WEB-4K] [国语中字] [更至18集]
 
-夸克网盘：https://pan.quark.cn/s/40eb14a208fc 名称：云初令 (2026)4k WEB-DL 60Fps 简体字幕 第5集
+光鸭云盘：https://www.guangyapan.com/s/1975553005163294755_aeWiyJwocgzRgCVm 名称：此刻的生活 (2026) [WEB-4K] [国语中字] [更至18集]
 
-光鸭云盘：https://www.guangyapan.com/s/1978016933077114899_aeWYeSwV3ZOZlzEy 名称：云初令 (2026)4k WEB-DL 60Fps 简体字幕 第5集
+光鸭云盘：https://www.guangyapan.com/s/1976261694077960253_aeWyYGMH80b6bD4M 名称：此刻的生活（2026）4K 60FPS S01E01 - E18
 
-夸克网盘：https://pan.quark.cn/s/33aaa47df2c0 名称：云初令 (2026) 4K HDR SDR 高码率 DDP5.1+AAC5.1 中字【4.9GB/集】更05集，虞书欣/张云龙
+百度网盘：https://pan.baidu.com/s/1ibN0LGdUMBUEKmfqsp9bFA?pwd=yptv 名称：此刻的生活 不理想的妻子(2026)【4K.HDR.60fps】【内封简中】【更18集】【剧情】【唐嫣/俞飞鸿】
 
-百度网盘：https://pan.baidu.com/s/1DgdjrxiK6dKoYZCoWFp3Zg?pwd=Yu88 名称：云初令(2026)【更05集】【4K.60fps】【内嵌简中】【古装/爱情】【虞书欣/张云龙】
+夸克网盘：https://pan.quark.cn/s/feeea0d634c9 名称：此刻的生活 不理想的妻子(2026)【4K.HDR.60fps】【内封简中】【更18集】【剧情】【唐嫣/俞飞鸿】
 
-夸克网盘：https://pan.quark.cn/s/d51a6c253e59 名称：云初令(2026)【更05集】【4K.60fps】【内嵌简中】【古装/爱情】【虞书欣/张云龙】
+迅雷网盘：https://pan.xunlei.com/s/VP89JMo3lz3_PAy6bjf4GzqyA1?pwd=d4uy 名称：此刻的生活 不理想的妻子(2026)【4K.HDR.60fps】【内封简中】【更18集】【剧情】【唐嫣/俞飞鸿】
 
-迅雷网盘：https://pan.xunlei.com/s/VP8R9fkT_C7XQ8LQGGDUNndkA1?pwd=y7bb 名称：云初令(2026)【更05集】【4K.60fps】【内嵌简中】【古装/爱情】【虞书欣/张云龙】
+百度网盘：https://pan.baidu.com/s/1wyAzv0Z8H0cpAAtZ4kP3LA?pwd=3CUS 名称：此刻的生活(2026)4K 10bit 60FPS 杜比环绕声 更至EP18
 
-光鸭云盘：https://www.guangyapan.com/s/1977836825645154397_aeWw8Ru726g3wcPx 名称：云初令(2026)【更05集】【4K.60fps】【内嵌简中】【古装/爱情】【虞书欣/张云龙】
+夸克网盘：https://pan.quark.cn/s/1bb1deb9761e 名称：此刻的生活(2026)4K 10bit 60FPS 杜比环绕声 更至EP18
 
-📁 大小：4.9GB/集
+百度网盘：https://pan.baidu.com/s/1loTAXhNxsDs94zBYP3d1IA?pwd=z7ex 名称：此刻的生活（2026）4K 60FPS S01E01 - E18
 
-🏷 标签：#云初令 #古装 #高码率 #中字 #虞书欣 #张云龙 #quark
+夸克网盘：https://pan.quark.cn/s/6c0154a96f80 名称：此刻的生活（2026）4K 60FPS S01E01 - E18
 
+夸克网盘：https://pan.quark.cn/s/055aec588456 名称：此刻的生活(2026)】【更17集】【4K.DV】【内嵌简中】【唐嫣/俞飞鸿】
 
-## 猎毒风暴2
-[2026-12-10 16:06]
+夸克网盘：https://pan.quark.cn/s/a191655a6613 名称：此刻的生活 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字 更18集，唐嫣/俞飞鸿/古力娜扎
 
-名称：猎毒风暴2​ (2026) 4K SDR HDR 高码率 DDP2.0+HiFi 中字【13GB】罗立群/于荣光
+📁 大小：5G
 
-描述：两代卧底以身饲毒，父子接力铸无名丰碑。父亲初潜伏殉职，埋名十八载；儿子张云天承父志，化名再入毒窟，直面毒枭魏国坤与养女修罗。黑白交锋、亲情煎熬，香港谜案、宁州决战，险遭背叛身陷绝境。最终能否终沉冤得雪？
+🏷 标签：#此刻的生活 #高码率 #内封简中 #唐嫣 #俞飞鸿 #剧情 #xunlei #quark #baidu
 
-夸克网盘：https://pan.quark.cn/s/e557a6e5db3e
 
-📁 大小：13GB
+## 闲来笔潭
+[2026-12-11 13:03]
 
-🏷 标签：#猎毒风暴2
+名称：《闲来笔潭》
 
+描述：《闲来笔潭》，2013年出版，作者为原中央政治局常委、中国共产党中央纪律检查委员会书记吴官正。该书分5部分，收录了作者在离开领导岗位后所撰写的随笔、散文、小说等类文章119篇(含随附1篇)，是作者所见所闻、所忆所思、所感所悟的自我记录，全书贯穿着作者对人生哲理和为政之道的理解，以及质朴情感和精神追求。书中还穿插有作者创作的45幅画作，图文并茂。
 
-## 镀金时代
-[2026-12-10 16:01]
+夸克网盘：https://pan.quark.cn/s/7a2f92f71ec5
 
-名称：镀金时代 1-4季(2026)【更06集】【4K.DV.HDR】【高码率】【内封简繁英】【杜比全景声】
+📁 大小：AA
 
-描述：豆瓣8.7高分
+🏷 标签：#电子书 #闲来笔潭 #quark
 
-Bertha Russell改变了上流社会的格局，但也付出了代价。如今，她的家庭必须承受后果。与此同时，Agnes van Rhijn抓住了一个机会，试图恢复自己的地位。Marian为自己开辟了一条新道路，Peggy则努力争取未婚夫家人的接纳。在这个新时代，你必须谨慎许愿。
 
-夸克网盘：https://pan.quark.cn/s/ce1f300d42c2
+## 火场追凶
+[2026-12-11 13:02]
 
-百度网盘：https://pan.baidu.com/s/1qjVW8ACo5eb3hpSjx1kVpQ?pwd=Yu88
+名称：火场追凶（2026）4K 60FPS S01E01 - E04
 
-迅雷网盘：https://pan.xunlei.com/s/VP5avb0VfjTfYgB93kS-zmkEA1?pwd=jqtr
+描述：消防支队的火灾调查员俞瞳（许凯 饰），初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的社牛刑警林耀耀（刘奕铁 饰）。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案，在自我成长的同时，变得惺惺相惜，但彼此表象之下的另一面也开始浮现，深埋俞瞳心底的一桩陈年旧案被再度挖出，令人惊愕的真相逐渐浮出水面。
 
-光鸭云盘：https://www.guangyapan.com/s/1966625055514677304_aeWw8Ru726g3wcPx
+百度网盘：https://pan.baidu.com/s/1swk6-VvICA4mgHWZTSWEqQ?pwd=g3hr
 
-📁 大小：237GB
+夸克网盘：https://pan.quark.cn/s/655faec30e88 名称：火场追凶 4K高码率 [2026][HDR][60fps][DTS音轨][更新至04集]
 
-🏷 标签：#镀金时代 #高码率 #内封简繁英 #杜比全景声 #quark #baidu #xunlei #guangyapan
+迅雷网盘：https://pan.xunlei.com/s/VP8YR_TMFip0Rzzqt0-7phaVA1?pwd=ubcd 名称：火场追凶 4K高码率 [2026][HDR][60fps][DTS音轨][更新至04集]
 
+夸克网盘：https://pan.quark.cn/s/bf03b7830d84 名称：火场追凶（2026）4K 60FPS S01E01 - E04  DTS
 
-## 反诈对决
-[2026-12-10 15:54]
+百度网盘：https://pan.baidu.com/s/1Zp8xkQi07l7zkVuHGH76ww?pwd=1111 名称：火场追凶 (2026)  [WEB-4K] [国语中字] [更至4集]
 
-名称：反诈对决（2026）4K S01E01 - E25
+夸克网盘：https://pan.quark.cn/s/919659b826c6 名称：火场追凶 (2026)  [WEB-4K] [国语中字] [更至4集]
 
-描述：天才青年罗轩因得罪诈骗集团痛失亲人，化身卧底潜入犯罪集团，凭借技术与意志捣毁诈骗网络，探讨仇恨与正义、私刑与法理的抉择。
+迅雷网盘：https://pan.xunlei.com/s/VP8YH_p7zo0F8OeVRuxQmOrmA1?pwd=rk4v 名称：火场追凶 (2026)  [WEB-4K] [国语中字] [更至4集]
 
-百度网盘：https://pan.baidu.com/s/1FjwpiuLYLnbb_ww3jkCVLA?pwd=7xyy
+光鸭云盘：https://www.guangyapan.com/s/1978338129887084549_aeWiyJwocgzRgCVm 名称：火场追凶 (2026)  [WEB-4K] [国语中字] [更至4集]
 
-夸克网盘：https://pan.quark.cn/s/3d91c774b0ba 名称：反诈对决（2026）4K S01E01 - E25
+夸克网盘：https://pan.quark.cn/s/bc3c5895e0ef 名称：火场追凶 (2026) 4K HDR DV杜比视界 高码率 DTS5.1+DDP5.1 中字 更04集，许凯/刘奕铁
 
-夸克网盘：https://pan.quark.cn/s/99dd93537288 名称：反诈对决 4K [2026][HDR][全30集]
+📁 大小：5GB
 
-迅雷网盘：https://pan.xunlei.com/s/VP7ihrN_CCoFoHSXEj2T8VcQA1?pwd=6msu 名称：反诈对决 4K [2026][HDR][全30集]
+🏷 标签：#剧情 #火场追凶
 
-📁 大小：4.3GB
 
-🏷 标签：#剧情 #反诈对决
+## 飞常日志
+[2026-12-11 12:50]
 
+名称：飞常日志 第二季 4K臻彩MAX [2026][HDR][60fps][更新至08集]
 
-## 她似巫山
-[2026-12-10 15:54]
+描述：香港國際機場繁忙運轉，突遇全球系統故障而出現混亂，客運大樓及旅客體驗總經理楊尚偉與夥伴呂芷珊、陳杰、李勝祥，率各部門迅速應變。港灣航空機長郭啟光因飛行爭議，面臨停飛處分，新任駐機場主管高雅雯的一票影響大局……機師方可兒出現狀況，翱翔天際或受阻礙。尚偉徒弟程日飛參與統籌跨境項目，也遇波折。空服員張穎從藍天落地、前偶像車成軒轉型機場保安，轉換跑道下命運交織……眾人於難關中砥礪前行，同迎機場發展新篇章！
 
-名称：她似巫山（2026）4K S01E01 - E19
+夸克网盘：https://pan.quark.cn/s/58a1d6757ce9
 
-描述：萧云漪（吉舒亦 饰）是侯府萧家最卑贱的养女，及笄之日被嫡长兄萧景行（赵振栋 饰）许配了一桩极其糟糕的婚事——嫁给臭名昭著的屠户为妾。为了改写下嫁的悲惨命运，云漪决心铤而走险，撩动清冷君子萧景行的情念。白天她是做小伏低的纯洁小白兔，夜里却与养兄罔顾廉耻，势必要在成婚前的七日里诱他沦陷……
+迅雷网盘：https://pan.xunlei.com/s/VP8WRkz3Wumly3FE0jdql3mzA1?pwd=s6ew
 
-百度网盘：https://pan.baidu.com/s/1sU_2I3JFFpoD13qFQBlXHw?pwd=9juk
+📁 大小：2 G
 
-夸克网盘：https://pan.quark.cn/s/32bd4635c117 名称：她似巫山（2026）4K S01E01 - E19
-
-夸克网盘：https://pan.quark.cn/s/609faaf8f758 名称：她似巫山 4K臻彩MAX [2026][HDR][60fps][全24集]
-
-迅雷网盘：https://pan.xunlei.com/s/VP8QuNXEJ_Q8N2mJbR2zaad0A1?pwd=xuth 名称：她似巫山 4K臻彩MAX [2026][HDR][60fps][全24集]
-
-📁 大小：4GB
-
-🏷 标签：#剧情 #她似巫山
+🏷 标签：#盘酱酱 #PanWEB #国产剧 #飞常日志 #4K臻彩MAX #quark #xunlei
 
 
 ## 天命在我手
-[2026-12-10 15:53]
+[2026-12-11 12:48]
 
-名称：天命在我手（2026）4K S01E01 - E14
+名称：天命在我手 4K [2026][HDR][60fps][更新至15集]
 
-描述：镇魔天尊陈长生，为了却三桩婚约，入凡历练，却发现隐藏的巨大危机。他隐匿身份入赘林家，并凭借通天修为化解危局。他一路打脸逆袭，揭开天道杀局真相，以一人之躯逆天改命，终灭天道，护得红颜相守。
+描述：镇魔天尊陈长生，为了却三桩婚约，入凡历练，却发现隐藏的巨大危机。他隐匿身份入赘林家，并凭借通天修为化解危局。
 
-百度网盘：https://pan.baidu.com/s/14TDv5DK4ppQb8ONOkzPtqw?pwd=cgge
+夸克网盘：https://pan.quark.cn/s/6a1b17fb5a75
 
-夸克网盘：https://pan.quark.cn/s/208744bc7a83 名称：天命在我手（2026）4K S01E01 - E14
+迅雷网盘：https://pan.xunlei.com/s/VP8L3U3VbAMdiZ8EaStLJX4AA1?pwd=m8jf
 
-夸克网盘：https://pan.quark.cn/s/6a1b17fb5a75 名称：天命在我手 4K [2026][HDR][60fps][更新至13集]
+📁 大小：0.3 G
 
-迅雷网盘：https://pan.xunlei.com/s/VP8L3U3VbAMdiZ8EaStLJX4AA1?pwd=m8jf 名称：天命在我手 4K [2026][HDR][60fps][更新至13集]
-
-📁 大小：4GB
-
-🏷 标签：#剧情 #天命在我手
+🏷 标签：#盘酱酱 #PanWEB #国产剧 #天命在我手 #quark #xunlei
 
 
-## 月隐传说
-[2026-12-10 15:44]
+## 第五名发家
+[2026-12-11 12:47]
 
-名称：月隐传说（2026）4K S01
+名称：第五名发家 4K [2026][更新至24集]
 
-描述：靠骗术谋生的白洛（杨馥羽 饰），被血契逼入月尊宫盗逆鳞。传闻月尊（文渊 饰）吸少女精血，是恶魔，可相处后她只看见他的孤独与温柔。幻忆丸令她误认他是杀亲仇人，大婚夜她伸手取鳞，他明知仍护她。太岁破封，真相揭开：两人纠缠千年，他默默守护，她世世误解。月尊拖太岁入虚空，留她在月城种花等待。铃铛再响，白衣人撑伞而来——这一次，她奔向千年等待的答案。
+描述：考进省城大学的山里青年第五名虽然在省城落脚，但依然惦记着刚刚脱贫的家乡伍家村，寻找各种方式希望带领村民一起致富，谁知先后遭遇黄芪危机、森林虫灾，导致刚刚脱贫的村子险些返贫。在走投无路之时，第五名运用所学知识以及对相关市场的熟悉，联合锦鲤养殖大户孙婷、“富二代”铁马规划观赏鱼锦鲤养殖方案，建设饲料生产工厂，成功养殖出优质赛级锦鲤，在市场中独占鳌头，声名远播，锦鲤饲料也远销海外，逐渐带动周边乡村发展，建立完整产业链，第五名顺势在村里举行锦鲤大赛，吸引资本注入，不但自己创业成功，也推动了家乡发展。
 
-百度网盘：https://pan.baidu.com/s/1Zb4ZSRSrte8g69a8sBz-KA?pwd=kc38
+夸克网盘：https://pan.quark.cn/s/a660eb25b336
 
-夸克网盘：https://pan.quark.cn/s/a5398b1e6c44 名称：月隐传说（2026）4K S01
+迅雷网盘：https://pan.xunlei.com/s/VP7qdL_bchVRsEnmUiEHPvwVA1?pwd=w9av
 
-📁 大小：15GB
+夸克网盘：https://pan.quark.cn/s/64ac04b29df4 名称：第五名发家 (2026) 4K SDR 高码率 AAC 中字 更24集，贺鹏/荣梓希
 
-🏷 标签：#剧情 #月隐传说
+UC网盘：https://drive.uc.cn/s/fb35afe7fba04 名称：第五名发家 (2026) 更至22集 [4K][乡村喜剧][荣梓希/贺鹏]
+
+百度网盘：https://pan.baidu.com/s/1vhrnwChwH1661F-Vc7tyFw?pwd=1202 名称：第五名发家 (2026) 更至22集 [4K][乡村喜剧][荣梓希/贺鹏]
+
+夸克网盘：https://pan.quark.cn/s/baf0caf1232f 名称：第五名发家 (2026) 更至22集 [4K][乡村喜剧][荣梓希/贺鹏]
+
+迅雷网盘：https://pan.xunlei.com/s/VP7q1Gy10EnUhyrlt8WK155oA1?pwd=fiy9 名称：第五名发家 (2026) 更至22集 [4K][乡村喜剧][荣梓希/贺鹏]
+
+光鸭云盘：https://www.guangyapan.com/s/1975153623129464915_ao--TrOR7sKiY7EK 名称：第五名发家 (2026) 更至22集 [4K][乡村喜剧][荣梓希/贺鹏]
+
+百度网盘：https://pan.baidu.com/s/1xHWpElsqpyHGkgciXl5GEA?pwd=mwma 名称：第五名发家 (2026) 4K 至22
+
+夸克网盘：https://pan.quark.cn/s/62b2c7061103 名称：第五名发家 (2026) 4K 至22
+
+夸克网盘：https://pan.quark.cn/s/0dde3e5a3ed6 名称：第五名发家 (2026) 更至22集 [4K][类型: 剧情/喜剧][主演: 贺鹏/荣梓希/林永健/高瀚宇]
+
+光鸭云盘：https://www.guangyapan.com/s/1975060618108133429_aeWyYGMH80b6bD4M 名称：第五名发家 (2026) 4K 至22
+
+百度网盘：https://pan.baidu.com/s/1ZJ1_kIwVAvoePGHoAfdFMA?pwd=yptv 名称：第五名发家(2026)【4K.SDR】【内封简中】【更22集】【剧情/喜剧】【荣梓希/贺鹏】
+
+夸克网盘：https://pan.quark.cn/s/d6d5cbc5a980 名称：第五名发家(2026)【4K.SDR】【内封简中】【更22集】【剧情/喜剧】【荣梓希/贺鹏】
+
+迅雷网盘：https://pan.xunlei.com/s/VP7qxqihchVRsEnmUiEHj-SxA1?pwd=k2cw 名称：第五名发家(2026)【4K.SDR】【内封简中】【更22集】【剧情/喜剧】【荣梓希/贺鹏】
+
+📁 大小：1 G
+
+🏷 标签：#盘酱酱 #PanWEB #国产剧 #第五名发家 #quark #xunlei
 
 
-## 你好我是警察
-[2026-12-10 15:39]
+## 什么意思夫妇
+[2026-12-11 12:42]
 
-名称：你好，我是警察(2026)【更14集】【4K.SDR】【内嵌简中】【剧情/喜剧】
+名称：什么意思夫妇 (2026) 4K HQ 高码率 60FPS [DV&HDR] [DTS环绕声] [内嵌中英]
 
-描述：平安派出所里的一对 “热血搭档” 展开 —— 刚从警校毕业的民警，与历经五年仍未能转正的辅警。两人性格迥异却灵魂相投，共同处理层出不穷的民事纠纷与日常案件，在激动与沮丧间摇摆，在徒劳与感动中成长，最终领悟了 “世上无小案，事事总关情” 的平凡真谛。
+描述：沈默和天意是一对中年夫妻，正在经历婚姻的第三个七年之痒，锅碗瓢盆的碰撞，终于让积压许久的烦躁、嫌弃和失望彻底爆发，三十天的离婚冷静期，即将奏响他们婚姻的终曲。
 
-链接：
+夸克网盘：https://pan.quark.cn/s/331b340d4ca1
 
-百度网盘：https://pan.baidu.com/s/1zLJ_VazYfQsQGqn-njQxMQ?pwd=2396
+百度网盘：https://pan.baidu.com/s/1hPu1NtLqbF9rs-RE41oVCQ?pwd=6666
 
-夸克网盘：https://pan.quark.cn/s/a5a65c604f39
+阿里云盘：https://www.alipan.com/s/aHHrSYEKACc
 
-迅雷网盘：https://pan.xunlei.com/s/VP8LS4ZY_UCuP0sR7cCcI6raA1?pwd=dnth
+百度网盘：https://pan.baidu.com/s/1eBswfAE1L4Rp-sPf17hPvw?pwd=4jer 名称：什么意思夫妇（2026）4K
 
-百度网盘：https://pan.baidu.com/s/1GE__QW72O3Bf5RKfO_iGTw?pwd=i1st 名称：你好，我是警察（2026）4K S01E01 - E14
+百度网盘：https://pan.baidu.com/s/1BJXLPeC0_C65wHN2BMIZug?pwd=6666 名称：什么意思夫妇 (2026)喜剧 家庭 小沈阳 4KHQHDR60FPS 杜比视界 全音轨
 
-夸克网盘：https://pan.quark.cn/s/5cd67c0e8bb3 名称：你好，我是警察（2026）4K S01E01 - E14
+夸克网盘：https://pan.quark.cn/s/5e5b6c9d72bb 名称：什么意思夫妇 (2026)喜剧 家庭 小沈阳 4KHQHDR60FPS 杜比视界 全音轨
 
-📁 大小：1.6G
+光鸭云盘：https://www.guangyapan.com/s/1978313356758937679_aeWnPia0Twth-NLu 名称：什么意思夫妇 (2026)喜剧 家庭 小沈阳 4KHQHDR60FPS 杜比视界 全音轨
 
-🏷 标签：#你好 #我是警察 #内嵌简中 #剧情 #喜剧 #baidu #quark #xunlei
+夸克网盘：https://pan.quark.cn/s/fbdca78e87da 名称：什么意思夫妇（2026）4K HQ 60FPS
+
+百度网盘：https://pan.baidu.com/s/14hYboCKr2RcBHFukgmiedg?pwd=ak1g 名称：什么意思夫妇（2026）4K HQ 60FPS 高码率 DTS环绕声 内嵌简英
+
+夸克网盘：https://pan.quark.cn/s/fed982aa9ec7 名称：什么意思夫妇(2026)4K HQ 60FPS 高码率 DTS环绕声 内嵌简英
+
+夸克网盘：https://pan.quark.cn/s/a94b2cf7a5ff 名称：什么意思夫妇 (2026) 4K HDR SDR DV杜比视界 高码率 DTS5.1+DDP5.1+HiFi 中字 小沈阳/魏翔
+
+📁 大小：42.48 GB
+
+🏷 标签：#什么意思夫妇 #剧情 #喜剧 #爱情 #高码率 #DTS环绕声 #内嵌中英 #quark #baidu #ali
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
