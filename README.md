@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">555</td><td align="center">2026-12-20</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">559</td><td align="center">2026-12-20</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
 <tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">89</td><td align="center">2026-12-19</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">223</td><td align="center">2026-12-20</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">224</td><td align="center">2026-12-20</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">5</td><td align="center">2026-12-17</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
 <tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">34</td><td align="center">2026-12-20</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">4</td><td align="center">2026-12-19</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">93</td><td align="center">2026-12-20</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">315</td><td align="center">2026-12-20</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">97</td><td align="center">2026-12-20</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">316</td><td align="center">2026-12-20</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">6</td><td align="center">2026-12-19</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,8 +24,48 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
+## 心迷宫之三重罪
+[2026-12-20 04:33]
+
+名称：心迷宫之三重罪/心迷宫(2026)【4K.HQ.高码率】【DV&HDR】【内嵌简英】【悬疑/犯罪】
+
+描述：无名焦尸惊现偏僻山村，竟被村民争相认尸？小小山村人人心怀鬼胎。德高望重的村长肖卫国，与儿子肖宗耀反目成仇；寡言老实的大壮心底暗藏不可告人的隐秘；常年困在婚姻炼狱的丽琴忍耐已至极限；孕期偷腥的王宝山卷入不伦纠葛；未婚先孕的少女黄欢突然人间蒸发……无名焦尸现身，牵出隐秘山村不堪的秘辛，全村陷入疯狂：抢尸、焚尸、埋尸接连上演！甩锅脱罪、暗中设局、背刺算计……人人都想自保脱身，阴差阳错间笑料不断，一村熟人相互捅刀，你永远都猜不到，哪张乡邻笑脸下暗藏着致命杀机！
+
+夸克网盘：https://pan.quark.cn/s/364640865a64
+
+百度网盘：https://pan.baidu.com/s/1zbi5WmVhpeZ7rPl2gZIuIw?pwd=Yu88
+
+迅雷网盘：https://pan.xunlei.com/s/VP9EzMvQi0ti8cQ5xG8YI1ocA1?pwd=tykk
+
+光鸭云盘：https://www.guangyapan.com/s/1981484735348715541_aeWw8Ru726g3wcPx
+
+📁 大小：34.5GB
+
+🏷 标签：#心迷宫之三重罪 #高码率 #内嵌简英 #悬疑 #犯罪 #quark #baidu #xunlei #guangyapan
+
+
+## 幸存者与我同在
+[2026-12-20 04:16]
+
+名称：幸存者与我同在(2026)【7集全】【4K.高码率】【内封简繁英】【剧情/爱情】
+
+描述：横跨巴基斯坦、意大利与英国，贯穿三代人的爱情故事。哈佛法学院学生Sikandar因过往创伤封闭内心，在罗马邂逅了有着复杂经历的艺术家Liza，两人在相互靠近的过程中尝试治愈伤痛、重新建立信任。与此同时，两个家庭中的其他成员也各自经历爱情、婚姻、背叛与家庭纷争。随着尘封的秘密逐渐揭开，过去的选择开始影响下一代的命运，他们能否放下伤痛，重新拥抱幸福？
+
+夸克网盘：https://pan.quark.cn/s/b5c98bfd96da
+
+百度网盘：https://pan.baidu.com/s/1eLyWCjuIH_FHuRXVqCRW7g?pwd=Yu88
+
+迅雷网盘：https://pan.xunlei.com/s/VP95E-WvsIDt5YDtll0HRnUUA1?pwd=6zdw
+
+光鸭云盘：https://www.guangyapan.com/s/1981478091143381063_aeWw8Ru726g3wcPx
+
+📁 大小：31.6GB
+
+🏷 标签：#幸存者与我同在
+
+
 ## 古乐风华录
-[2026-12-20 03:45]
+[2026-12-20 04:15]
 
 名称：古乐风华录 (2026)
 
@@ -37,15 +77,35 @@
 
 🔊 音频：DDP 5.1
 
-📦 大小：143.9 GB
+📦 大小：156.5 GB
 
-📼 集数：E01-E39
+📼 集数：E01-E40
 
-🔄 状态：更新中
+✅ 状态：完结
 
 🔗 链接：
 
 光鸭云盘：https://www.guangyapan.com/s/1974544164795367424_adyPbY8EdLN_2AZv
+
+
+## 幸运者与我同在
+[2026-12-20 04:10]
+
+名称：幸运者与我同在(2026)【7集全】【4K.高码率】【内封简繁英】【剧情/爱情】
+
+描述：横跨巴基斯坦、意大利与英国，贯穿三代人的爱情故事。哈佛法学院学生Sikandar因过往创伤封闭内心，在罗马邂逅了有着复杂经历的艺术家Liza，两人在相互靠近的过程中尝试治愈伤痛、重新建立信任。与此同时，两个家庭中的其他成员也各自经历爱情、婚姻、背叛与家庭纷争。随着尘封的秘密逐渐揭开，过去的选择开始影响下一代的命运，他们能否放下伤痛，重新拥抱幸福？
+
+夸克网盘：https://pan.quark.cn/s/b5c98bfd96da
+
+百度网盘：https://pan.baidu.com/s/1eLyWCjuIH_FHuRXVqCRW7g?pwd=Yu88
+
+迅雷网盘：https://pan.xunlei.com/s/VP95E-WvsIDt5YDtll0HRnUUA1?pwd=6zdw
+
+光鸭云盘：https://www.guangyapan.com/s/1981478091143381063_aeWw8Ru726g3wcPx
+
+📁 大小：31.6GB
+
+🏷 标签：#幸存者与我同在
 
 
 ## 爱情来了
@@ -170,78 +230,6 @@ UC网盘：https://drive.uc.cn/s/c5ce72b2aa824 名称：广州风云 (2026) 更�
 📁 大小：360GB
 
 🏷 标签：#剧情 #凡人修仙传
-
-
-## 速度与激情
-[2026-12-20 01:13]
-
-名称：速度与激情 1-10部+特别行动 1080P 国英双语
-
-描述：
-
-【合集】速度与激情 1-10部+特别行动
-
-【部数】11部：正传1-10 + 外传《特别行动》
-
-【画质】1080P 为主（特别行动为4K 120帧）
-
-【音轨/字幕】国英双语 中英字幕
-
-【简介】《速度与激情》系列1-10部加外传《特别行动》，共11部；1080P 国英双语中英字幕，特别行动为4K 120帧版本。
-
-夸克网盘：https://pan.quark.cn/s/b5ad2acb2227
-
-📦 大小：68.87 GB（整个合集文件夹）
-
-🏷️ 标签：#电影 #合集 #速度与激情 #动作 #飙车 #赛车
-
-
-## 沙丘
-[2026-12-20 01:13]
-
-名称：沙丘 1-2部 双语 中字
-
-描述：
-
-【合集】沙丘 1-2部
-
-【部数】2部：沙丘（2021）、沙丘2（2024）
-
-【画质】第二部文件名标注4K WEB，第一部未标注
-
-【音轨/字幕】双语 中字
-
-【简介】《沙丘》两部：2021年第一部与2024年第二部，双语中字；第二部文件名标注4K WEB，第一部未标注画质。
-
-夸克网盘：https://pan.quark.cn/s/2e34ee1246eb
-
-📦 大小：8.60 GB（整个合集文件夹）
-
-🏷️ 标签：#电影 #合集 #沙丘 #科幻 #史诗
-
-
-## DC电影合集
-[2026-12-20 01:12]
-
-名称：DC电影合集 50部 DCU+拓展宇宙+独立电影
-
-描述：
-
-【合集】DC电影合集 50部
-
-【部数】50部：DC独立电影15 + DC异世界17 + DC拓展宇宙16 + DCU新宇宙2
-
-【画质】未标注（以文件实际为准）
-
-【音轨/字幕】以文件为准
-
-【简介】DC电影合集50部，分四组：DC独立电影15部（超人、蝙蝠侠经典系列等）、DC异世界17部（小丑、V字仇杀队、守望者、康斯坦丁等）、DC拓展宇宙16部（钢铁之躯至海王2）、DCU新宇宙2部。
-
-夸克网盘：https://pan.quark.cn/s/1f0d0b0aee58
-
-📦 大小：234.07 GB（整个合集文件夹）
-
-🏷️ 标签：#电影 #合集 #DC #超级英雄 #蝙蝠侠 #超人
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
