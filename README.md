@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">3529</td><td align="center">2026-12-19</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">888</td><td align="center">2026-12-19</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">1705</td><td align="center">2026-12-19</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">3579</td><td align="center">2026-12-19</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">911</td><td align="center">2026-12-19</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">1730</td><td align="center">2026-12-19</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">88</td><td align="center">2026-12-17</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
 <tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">202</td><td align="center">2026-12-18</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">148</td><td align="center">2026-12-17</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">495</td><td align="center">2026-12-19</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">1816</td><td align="center">2026-12-18</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">500</td><td align="center">2026-12-19</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">1834</td><td align="center">2026-12-19</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">250</td><td align="center">2026-12-18</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,232 +24,242 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 国民Quiz
-[2026-12-19 02:02]
+## 火场追凶
+[2026-12-19 13:05]
 
-名称：国民Quiz (2026) NF 1080P & 4K SDR S01全 内封简中
+名称：火场追凶  (2026) 4K内嵌中字至13
 
-描述：在平行世界的日本，政府特许的问答节目《国民Quiz》已成为至高无上的权威。凡是在节目中获胜的参赛者，政府都必须实现他们的任何愿望，不论要求多么荒诞。落败者则面临罚款、强制劳动或征兵等严厉后果。
+描述： 消防支队的火灾调查员俞瞳(许凯 饰)，初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的社牛刑警林耀耀(刘奕铁 饰。
 
-夸克网盘：https://pan.quark.cn/s/a0482278002c
+百度网盘：https://pan.baidu.com/s/1W5lOfJUU9ydrt0xpNa1I6w?pwd=hv2h
 
-光鸭云盘：https://www.guangyapan.com/s/1981000404226396209_ad5KFI8EdLN_2Dyr
+夸克网盘：https://pan.quark.cn/s/c8e0b3fb4088 名称：火场追凶 (2026) 4K SDR 更至EP13
 
-📁 大小：
+光鸭云盘：https://www.guangyapan.com/s/1978791832628809814_ad5KFI8EdLN_2Dyr 名称：火场追凶 (2026) 4K SDR 更至EP13
 
-🏷 标签：#国民Quiz #剧情 #内封简中 #quark #guangyapan
+百度网盘：https://pan.baidu.com/s/1cH5HZBsUszsyQ13cfF6dIw?pwd=yptv 名称：火场追凶(2026)【4K.HDR.60fps】【DTS环绕声】【内封简中】【更13集】【犯罪/悬疑】【许凯/刘奕铁】
 
+夸克网盘：https://pan.quark.cn/s/59cacb1dc5e5 名称：火场追凶(2026)【4K.HDR.60fps】【DTS环绕声】【内封简中】【更13集】【犯罪/悬疑】【许凯/刘奕铁】
 
-## 警是个大佬
-[2026-12-19 01:06]
+迅雷网盘：https://pan.xunlei.com/s/VP8Zm4hWsq3643JmYULk238OA1?pwd=j8pu 名称：火场追凶(2026)【4K.HDR.60fps】【DTS环绕声】【内封简中】【更13集】【犯罪/悬疑】【许凯/刘奕铁】
 
-名称：警是个大佬 (2026) 更至05集 [港剧][罗子溢/林盛斌/王敏奕][奇幻/ 喜剧]
+百度网盘：https://pan.baidu.com/s/1Zp8xkQi07l7zkVuHGH76ww?pwd=1111 名称：火场追凶 (2026)  [WEB-4K] [国语中字] [更至13集]
 
-描述：该剧讲述江湖大佬“天爷”遇交通意外成植物人后灵魂附身警察，正邪碰撞引出秘密；林盛斌、罗子溢、王敏奕、赖慰玲等关系错综复杂，大玩黑色幽默。
+夸克网盘：https://pan.quark.cn/s/cb6dcbc6144f 名称：火场追凶 (2026)  [WEB-4K] [国语中字] [更至13集]
 
-夸克网盘：https://pan.quark.cn/s/b48724977f65
+迅雷网盘：https://pan.xunlei.com/s/VP8YH_p7zo0F8OeVRuxQmOrmA1?pwd=rk4v 名称：火场追凶 (2026)  [WEB-4K] [国语中字] [更至13集]
 
-百度网盘：https://pan.baidu.com/s/1EiVdGjDq4mX5DMYIZFveBA?pwd=1217
+光鸭云盘：https://www.guangyapan.com/s/1978338129887084549_aeWiyJwocgzRgCVm 名称：火场追凶 (2026)  [WEB-4K] [国语中字] [更至13集]
 
-迅雷网盘：https://pan.xunlei.com/s/VP8znltuC7kI2GkOWKN_dw96A1?pwd=njyk
+夸克网盘：https://pan.quark.cn/s/0fc5a2aa61b4 名称：火场追凶 (2026) 4K HDR DV杜比视界 高码率 DTS5.1+DDP5.1 中字 更13集，许凯/刘奕铁
 
-光鸭云盘：https://www.guangyapan.com/s/1980344982653743192_ao--TrOR7sKiY7EK
+夸克网盘：https://pan.quark.cn/s/a60cf350f30c 名称：火场追凶 4K高码率 [2026][HDR][60fps][DTS音轨][更新至12集]
 
-UC网盘：https://drive.uc.cn/s/016777bd7ea04
+迅雷网盘：https://pan.xunlei.com/s/VP8YR_TMFip0Rzzqt0-7phaVA1?pwd=ubcd 名称：火场追凶 4K高码率 [2026][HDR][60fps][DTS音轨][更新至12集]
 
-百度网盘：https://pan.baidu.com/s/176q8Tyx98H-qBieUBnGGhA?pwd=7k6w 名称：警是个大佬 警是個大佬(2026)【更05集】【1080p.SDR】【喜剧/奇幻】【罗子溢/林盛斌】
+📁 大小：4G＼集
 
-夸克网盘：https://pan.quark.cn/s/a65e0a5e9255 名称：警是个大佬 警是個大佬(2026)【更05集】【1080p.SDR】【喜剧/奇幻】【罗子溢/林盛斌】
+🏷 标签：#剧情 #火场追凶 #4K内嵌中字至13 #baidu
 
-迅雷网盘：https://pan.xunlei.com/s/VP98i6zpXcDi1fxK2Sg-IZQAA1?pwd=zy4r 名称：警是个大佬 警是個大佬(2026)【更05集】【1080p.SDR】【喜剧/奇幻】【罗子溢/林盛斌】
 
-📁 大小：NG
+## 梦响年代
+[2026-12-19 12:39]
 
-🏷 标签：#警是个大佬 #港剧 #罗子溢 #林盛斌 #王敏奕 #奇幻 #喜剧 #quark #baidu #xunlei #guangyapan #uc
+名称：梦响年代 4K [2026][NF][内封多国语字幕][更新至15集]
 
+描述：几个出身平凡的好友抓住机会，闯荡 20 世纪 70 年代韩国光鲜亮丽的演艺圈，凭借一股不服输的韧劲，力争闯出一番名堂。
 
-## 此刻的生活
-[2026-12-19 01:06]
+夸克网盘：https://pan.quark.cn/s/bbfc2dae7d8b
 
-名称：此刻的生活 (2026)
+迅雷网盘：https://pan.xunlei.com/s/VP8atQCX1RVCJFYoaenghEgLA1?pwd=2zbu
 
-📁 类型：国产剧集
+百度网盘：https://pan.baidu.com/s/1Ig_BkQeXiG1u31jdoPenIg?pwd=zjwq 名称：梦响年代 (2026) 4K SDR 内嵌中字至15
 
-🖥️ 画质：2160p
+夸克网盘：https://pan.quark.cn/s/26c910e757e0 名称：梦响年代 (2026) 4K SDR 内嵌中字至15
 
-🎥 视频：WEB-DL.HDR.H.265
+百度网盘：https://pan.baidu.com/s/1W2d-3L6KyxHuGH_hM52MKA?pwd=4gjx 名称：梦响年代（2026）1080p NF S01E01 - E15 杜比全景声 内封简繁
 
-🔊 音频：AAC
+📁 大小：8 G
 
-📦 大小：129.1 GB
+🏷 标签：#盘酱酱 #PanWEB #韩剧 #梦响年代 #内封多国语字幕 #quark #xunlei
 
-📼 集数：E01-E27
 
-🔄 状态：更新中
+## 择日飞升
+[2026-12-19 12:31]
 
-🔗 链接：
+名称：择日飞升 (2026) 4K.更新至25集
 
-光鸭云盘：https://www.guangyapan.com/s/1975965872861892707_adyPbY8EdLN_2AZv
+描述：乱世之下，妖崇横生，奸佞当道。又值幽界入侵，人、幽两界势力荼毒人间，捕蛇者许应因看不惯为幽界卖命的草头神欺压百姓，反抗犯下弑神之罪，又出手打死了不作为的朝廷官员，遭两界势力追杀，开启了逃亡的生涯…
 
+夸克网盘：https://pan.quark.cn/s/04cbfea69d1d
 
-## 广州风云
-[2026-12-19 01:01]
+百度网盘：https://pan.baidu.com/s/1HGwCKlhWWo5CNsUN3-RE3A?pwd=Qiye 名称：择日飞升 (2026) 4K WEB-DL 2160p HDR 第25集
 
-名称：广州风云 (2026) 更至08集 [4K][清代/剧情][朱亚文/俞灏明]/ 广州十三行
+夸克网盘：https://pan.quark.cn/s/184e4fc7ddcf 名称：择日飞升 (2026) 4K WEB-DL 2160p HDR 第25集
 
-描述：该剧以行商郑仕承的视角展开，立足乾隆末年的广州通商口岸，透过行商众生命运起落讲述岭南风云传奇故事；粤商依托广州口岸开展海外贸易、扭转贸易逆差，赈灾济民并与粤海关贪官斗智斗勇，在风雨中坚守自我、救世济民。剧集还原了码头船坞、商行会馆、岭南街巷、十三行街市等标志性场景。
+光鸭云盘：https://www.guangyapan.com/s/1946155150916444257_aeWYeSwV3ZOZlzEy 名称：择日飞升 (2026) 4K WEB-DL 2160p HDR 第25集
 
-夸克网盘：https://pan.quark.cn/s/ae2cdaf64282
+夸克网盘：https://pan.quark.cn/s/9b630b874942 名称：择日飞升(2026)4K HDR S01E01 - E25 杜比音效
 
-百度网盘：https://pan.baidu.com/s/1Yx5BCbBD99mJBbxKxFMuLg?pwd=1217
+📁 大小：n
 
-迅雷网盘：https://pan.xunlei.com/s/VP8zmnjGr1DJMTLn5DNSO4ibA1?pwd=2mh7
-
-光鸭云盘：https://www.guangyapan.com/s/1980343888917659721_ao--TrOR7sKiY7EK
-
-UC网盘：https://drive.uc.cn/s/c5ce72b2aa824
-
-📁 大小：NG
-
-🏷 标签：#广州风云 #剧集 #清代 #剧情 #朱亚文 #俞灏明 #广州十三行 #quark #baidu #xunlei #guangyapan #uc
-
-
-## 心诉
-[2026-12-19 00:59]
-
-名称：心诉 (2026)  更至04集 [4K][刑侦/司法][王阳/孙千/涂松岩/谢可寅]
-
-描述：检察官徐如林在一次庭审中重逢了昔日徒弟罗迅，三年前因一桩旧案，罗迅离开检察院.随着再遇与对垒，罗迅逐渐意识到徐如林的良苦用心，二人对峙的尖刺被软化，误会逐渐消融。徐如林看到了罗迅的成长，也被她的光芒温暖，二人互相治愈，彼此改变，共同守护了内心的正义。
-
-夸克网盘：https://pan.quark.cn/s/750aee3b642e
-
-百度网盘：https://pan.baidu.com/s/1YEwzqnu5Vxz5xPg9VZu1_A?pwd=1218
-
-迅雷网盘：https://pan.xunlei.com/s/VP98Y6NLhaGjnN-i9jlTlLjEA1?pwd=qsc9
-
-光鸭云盘：https://www.guangyapan.com/s/1981030764255490099_ao--TrOR7sKiY7EK
-
-UC网盘：https://drive.uc.cn/s/524901a23f584
-
-阿里云盘：https://www.alipan.com/s/ELiXbYe25Zh 名称：心诉(2026) 4K 更新至04集
-
-📁 大小：NG
-
-🏷 标签：#心诉 #剧集 #刑侦 #司法 #王阳 #孙千 #涂松岩 #quark #baidu #xunlei #guangyapan #uc
-
-
-## 古乐风华录
-[2026-12-19 00:49]
-
-名称：古乐风华录 (2026) 更至40集完结 [4K][古装奇幻爱情][李一桐/陈鑫海]
-
-描述：架空乐灵世界中，羽商国的乐师与可化形乐器的乐灵共处，叛逆乐灵出逃建立司幽国，两国因上古神谱《风华录》对立百年。最强乐师越央央与失忆古琴乐灵少熠从宿敌结为同盟，踏上集齐八大圣乐灵的旅程，最终携手化解天下纷争。
-
-夸克网盘：https://pan.quark.cn/s/5c943f6a9b0a
-
-百度网盘：https://pan.baidu.com/s/1Fr5K3YPIA5w7_ubODMPrXg?pwd=1130
-
-迅雷网盘：https://pan.xunlei.com/s/VP8L_pq2XqKXr9r7s4g133BnA1?pwd=9gtm
-
-光鸭云盘：https://www.guangyapan.com/s/1974511716296478749_ao--TrOR7sKiY7EK?code=1130
-
-UC网盘：https://drive.uc.cn/s/55066925f5464
-
-百度网盘：https://pan.baidu.com/s/1xofBN60QiNBb6snM7BdY0Q?pwd=mj5l 名称：古乐风华录 (2026)【更36集】【4K.HDR】【高码率】【内嵌简中】【剧情/古装】【李一桐/陈鑫海】
-
-夸克网盘：https://pan.quark.cn/s/9498e04da345 名称：古乐风华录 (2026)【更36集】【4K.HDR】【高码率】【内嵌简中】【剧情/古装】【李一桐/陈鑫海】
-
-迅雷网盘：https://pan.xunlei.com/s/VP8ylQiuhIqUcu9OHo1B1ZYLA1?pwd=kusu 名称：古乐风华录 (2026)【更36集】【4K.HDR】【高码率】【内嵌简中】【剧情/古装】【李一桐/陈鑫海】
-
-📁 大小：NG
-
-🏷 标签：#古乐风华录 #剧集 #古装奇幻爱情 #李一桐 #陈鑫海 #quark #baidu #xunlei #guangyapan #uc
-
-
-## 新聊斋
-[2026-12-19 00:46]
-
-名称：新聊斋 (2026) 更至10集 [4K][志怪/奇幻][林允/叶祖新]
-
-描述：市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《新聊斋》，断阴阳善恶，绘世间百态。
-
-夸克网盘：https://pan.quark.cn/s/34a4688aae6f
-
-百度网盘：https://pan.baidu.com/s/1oPRzvLztqBENl2Pf1Innzw?pwd=1219
-
-迅雷网盘：https://pan.xunlei.com/s/VP8zEG8x0Tvlr6GZ0n1NmOJoA1?pwd=q8mz
-
-光鸭云盘：https://www.guangyapan.com/s/1980304806250373188_ao--TrOR7sKiY7EK
-
-UC网盘：https://drive.uc.cn/s/401b0e6c91cf4
-
-百度网盘：https://pan.baidu.com/s/1GkV4FEDtpqSgEpxkHUXpBA?pwd=pnbs 名称：新聊斋 (2026) 1080P内嵌中字至10
-
-夸克网盘：https://pan.quark.cn/s/3164d3c4bb71 名称：新聊斋 (2026) 1080P内嵌中字至10
-
-📁 大小：NG
-
-🏷 标签：#新聊斋 #剧集 #志怪 #奇幻 #林允 #叶祖新 #quark #baidu #xunlei #guangyapan #uc
+🏷 标签：#冒险 #August #择日飞升 #quark
 
 
 ## 隐瞒之事
-[2026-12-19 00:43]
+[2026-12-19 12:29]
 
-名称：隐瞒之事 (2026) 更至06集 [4K][悬疑/爱情/刑侦][陈晓/杨子姗]
+名称：隐瞒之事(2026)【4K.HDR.60fps】【内封中字】【更08集】【爱情/犯罪】【陈晓/杨子姗】
 
-描述：池澜是鹭岛市刑警支队女刑警，与丈夫杜现结婚十年。恩爱表象下，杜现始终以假身份掩盖自己的过往。陈年旧案重启，线索逐渐指向丈夫，池澜在职责与情感间反复挣扎。
+描述：杜现(陈晓 饰)是众人眼中的好丈夫、好父亲，与刑警妻子池澜(杨子姗 饰)和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？
 
-夸克网盘：https://pan.quark.cn/s/06dc23500ee7
+夸克网盘：https://pan.quark.cn/s/15506a43a261
 
-百度网盘：https://pan.baidu.com/s/1RcVCI7LQF8Pip4YIQPW7hA?pwd=1217
+百度网盘：https://pan.baidu.com/s/1vnc-ohIV7kU3M5x63fPVEA?pwd=yptv
 
-迅雷网盘：https://pan.xunlei.com/s/VP91ZG2YZ-kduP57j7LppvveA1?pwd=t8s9
+迅雷网盘：https://pan.xunlei.com/s/VP96053uy4V1cmvzBPkzIP2ZA1?pwd=qjkt
 
-光鸭云盘：https://www.guangyapan.com/s/1980539031969075279_ao--TrOR7sKiY7EK
+百度网盘：https://pan.baidu.com/s/1Hu1Hy6COP547vaEFkKVBrw?pwd=6666 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新08集
 
-UC网盘：https://drive.uc.cn/s/3a5e4be2136e4
+夸克网盘：https://pan.quark.cn/s/7e851e8a7084 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新08集
 
-📁 大小：NG
+光鸭云盘：https://www.guangyapan.com/s/1980509972086128699_aeWnPia0Twth-NLu 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新08集
 
-🏷 标签：#隐瞒之事 #剧集 #悬疑 #爱情 #刑侦 #陈晓 #杨子姗 #quark #baidu #xunlei #guangyapan #uc
+百度网盘：https://pan.baidu.com/s/10gbWuzJ8_MMkQ31LbRL5VQ?pwd=1111 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至8集]
 
+夸克网盘：https://pan.quark.cn/s/fe56bb2e1261 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至8集]
 
-## 火场追凶
-[2026-12-19 00:40]
+迅雷网盘：https://pan.xunlei.com/s/VP91Cgi7ZV5YG-RokK_OsBjbA1?pwd=cprm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至8集]
 
-名称：火场追凶 (2026) 更至12集 [4K][悬疑/刑侦][许凯/刘奕铁]
+光鸭云盘：https://www.guangyapan.com/s/1980514204805738524_aeWiyJwocgzRgCVm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至8集]
 
-描述：火调员俞瞳在调查湖中自燃案时与失联多年的刑警林耀耀重逢，两人凭借高效可靠的调查方法、先进技术手段和灵活勘验方式，合作侦破多起复杂火灾案件。随着调查深入，俞瞳逐步揭开自家工厂大火的真相，最终揪出真凶并为父正名 。
+夸克网盘：https://pan.quark.cn/s/be977f75a3c2 名称：隐瞒之事 4K高码率 [2026][HQ][60fps][更新至08集]
 
-夸克网盘：https://pan.quark.cn/s/c1916dc900f3
+迅雷网盘：https://pan.xunlei.com/s/VP957U4pcJx0yAIMkXQYDYtcA1?pwd=rmyy 名称：隐瞒之事 4K高码率 [2026][HQ][60fps][更新至08集]
 
-百度网盘：https://pan.baidu.com/s/16MHoFbONQFyEQLcmZUGVCA?pwd=1211
+夸克网盘：https://pan.quark.cn/s/91708c5ad4fa 名称：隐瞒之事 (2026) 4K HDR SDR DV杜比视界 高码率 AAC 中字 更08集，陈晓/杨子姗
 
-迅雷网盘：https://pan.xunlei.com/s/VP8YKfFdsq3643JmYULidSZrA1?pwd=zqp8
+📁 大小：2.32 GB
 
-光鸭云盘：https://www.guangyapan.com/s/1978341726083346515_ao--TrOR7sKiY7EK
-
-UC网盘：https://drive.uc.cn/s/cf564b7e52504
-
-📁 大小：NG
-
-🏷 标签：#火场追凶 #剧集 #悬疑 #刑侦 #许凯 #刘奕铁 #quark #baidu #xunlei #guangyapan #uc
+🏷 标签：#国剧 #剧情 #爱情 #犯罪 #悬疑 #隐瞒之事 #4K #HDR #60fps #内封中字 #陈晓 #杨子姗 #quark #baidu #xunlei
 
 
-## 谜藏真相
-[2026-12-19 00:03]
+## 警是个大佬
+[2026-12-19 12:28]
 
-名称：谜藏真相 (2026) NF 1080P & 4K SDR S01全 内封简中
+名称：警是个大佬 警是個大佬(2026)【1080p.SDR】【更05集】【喜剧/奇幻】【罗子溢/林盛斌】
 
-描述：知名女记者Ezgi Sezgin多年后回到自己成长的北爱琴海小镇Yenibelde。一名年轻女性神秘死亡，打破了小镇表面的平静。随着Ezgi深入调查，她逐渐揭开当地居民长期隐瞒的秘密，也发现这起案件与自己尘封的过去有着千丝万缕的联系。在寻找真相与凶手的过程中，小镇隐藏多年的权力关系、人际纠葛和旧日恩怨接连浮出水面。
+描述：社團大佬高天遭伏擊重傷昏迷，靈魂意外附身於交通警許家佑。家佑輾轉成為臥底潛入社團，黑白雙雄為調查高天遇襲秘密、保護高天之女高方廷而合作，未料方廷對家佑萌生愛意……高天本望兒子高方杰接任話事人，方杰卻圖謀弒父並嫁禍家佑，方廷為穩住社團、挽救家人，被迫入局周旋。隨着母親離世的真相浮面，方廷似被仇恨侵蝕，逐步走向黑暗深淵。高天決心聯同家佑撥亂反正，要阻止真兇作惡，對方廷展開救贖，縱耗盡能量也在所不惜……
 
-夸克网盘：https://pan.quark.cn/s/ab7a390ba598
+夸克网盘：https://pan.quark.cn/s/463b443539dc
 
-光鸭云盘：https://www.guangyapan.com/s/1981004406854881303_ad5KFI8EdLN_2Dyr
+百度网盘：https://pan.baidu.com/s/1h6Suh6xMsUbDjtDwU6QdCg?pwd=yptv
 
-📁 大小：
+迅雷网盘：https://pan.xunlei.com/s/VP8zWzKq2y7Ep3SW7eF8DciqA1?pwd=i3sk
 
-🏷 标签：#谜藏真相 #剧情 #悬疑 #犯罪 #内封简中 #quark #guangyapan
+夸克网盘：https://pan.quark.cn/s/e113e75db2bc 名称：警是个大佬 [2026][1080p][粤语][内封简繁英字幕][更新至05集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP9BGg0F4_hcmWaYMKzku1bMA1?pwd=rbcf 名称：警是个大佬 [2026][1080p][粤语][内封简繁英字幕][更新至05集]
+
+📁 大小：3.57 GB
+
+🏷 标签：#国剧 #喜剧 #奇幻 #警是个大佬 #1080p #警是個大佬 #罗子溢 #林盛斌 #quark #baidu #xunlei
+
+
+## 热烈的告别
+[2026-12-19 12:20]
+
+名称：热烈的告别 [2026][1080p][friDay][内封简繁字幕][全12集]
+
+描述：出道10年却始终默默无名的搞笑艺人三人组「阿修罗」，在面临生活与梦想的交叉路口时，偶遇了一名身份神秘的女子，彼此开启互相治愈的青春故事。
+
+夸克网盘：https://pan.quark.cn/s/3b0abe16c22a
+
+迅雷网盘：https://pan.xunlei.com/s/VP6JLATQqTKmjZmXnQW9z6YrA1?pwd=gi5f
+
+📁 大小：4 G
+
+🏷 标签：#盘酱酱 #PanWEB #韩剧 #热烈的告别 #内封简繁字幕 #quark #xunlei
+
+
+## 家族计划
+[2026-12-19 12:17]
+
+名称：家族计划 [2026][1080p][friDay][内封简繁字幕][第二季][更新至02集]
+
+描述：隐瞒过去、在新城市重新落脚的“英秀一家”，为了守护彼此，与愈发庞大的邪恶势力对抗、展开地狱般的复仇。
+
+夸克网盘：https://pan.quark.cn/s/691a13e0ec52
+
+迅雷网盘：https://pan.xunlei.com/s/VP9BV-ikfFVhzah3X0sC8PcPA1?pwd=cceu
+
+百度网盘：https://pan.baidu.com/s/1A3Li5BuZHPA_h4EBa1Dqgw?pwd=1111 名称：家族计划 第二季 가족계획 시즌2 (2026) [1080P] [内封简繁] [更至2集]
+
+夸克网盘：https://pan.quark.cn/s/cd0c0e2a4c96 名称：家族计划 第二季 가족계획 시즌2 (2026) [1080P] [内封简繁] [更至2集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP9BMxEZ4Xzsa8flfEaG3dVPA1?pwd=ttig 名称：家族计划 第二季 가족계획 시즌2 (2026) [1080P] [内封简繁] [更至2集]
+
+光鸭云盘：https://www.guangyapan.com/s/1981229131912830992_aeWiyJwocgzRgCVm 名称：家族计划 第二季 가족계획 시즌2 (2026) [1080P] [内封简繁] [更至2集]
+
+📁 大小：3 G
+
+🏷 标签：#盘酱酱 #PanWEB #韩剧 #家族计划 #内封简繁字幕 #quark #xunlei
+
+
+## 光阴之外
+[2026-12-19 12:17]
+
+名称：光阴之外 (2025) 4K.更新至53集
+
+描述：天地是万物众生的客舍，光阴是古往今来的过客。苍天残面张开诡异之眼，所视之处生灵涂炭，化为永恒的禁区。末世之中，因果随行，死地后生。
+
+夸克网盘：https://pan.quark.cn/s/b2518055d5f2
+
+百度网盘：https://pan.baidu.com/s/1Cq6P1zdglDcU2huDbDMGXg?pwd=6666 名称：光阴之外 (2025)奇幻 武侠 古装 4KHQHDR10 更新53集
+
+夸克网盘：https://pan.quark.cn/s/936aa717818a 名称：光阴之外 (2025)奇幻 武侠 古装 4KHQHDR10 更新53集
+
+光鸭云盘：https://www.guangyapan.com/s/1947869936860246085_aeWnPia0Twth-NLu 名称：光阴之外 (2025)奇幻 武侠 古装 4KHQHDR10 更新53集
+
+📁 大小：n
+
+🏷 标签：#冒险 #August #光阴之外 #quark
+
+
+## 新聊斋
+[2026-12-19 12:12]
+
+名称：新聊斋 聊斋新编 聊斋(2026)【4K.HDR.60fps】【内封简中】【更10集】【爱情/奇幻】【张淼怡/常华森】
+
+描述：市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《新聊斋》，断阴阳善恶，绘世间百态。
+
+夸克网盘：https://pan.quark.cn/s/86ce644f22dc
+
+百度网盘：https://pan.baidu.com/s/1Lq-Z65JCBLAl5A45e0MXeg?pwd=yptv
+
+迅雷网盘：https://pan.xunlei.com/s/VP95ilGpPM52GiJP5beqkwdlA1?pwd=5yqx
+
+📁 大小：15.27 GB
+
+🏷 标签：#国剧 #剧情 #爱情 #奇幻 #新聊斋 #4K #HDR #60fps #聊斋新编 #内封简中 #张淼怡 #常华 #quark #baidu #xunlei
+
+
+## 茜茜皇后
+[2026-12-19 12:10]
+
+名称：茜茜皇后 第三季 (2026)
+
+#电视剧 #历史 #爱情 #剧情 #夸克 #百度
+
+主演: 黛芙姆·林瑙 菲利普·弗洛桑 梅丽卡·弗鲁坦 
+
+第三季的故事发生在意大利战争与萨丁尼亚战争的历史背景之后。
+
+皇帝弗朗茨(PhilipFroissant饰)从战场归来，身心都受到严重创伤。他无法摆脱战争中数千..
+
+夸克网盘：https://pan.quark.cn/s/52f9b34a3cec
+
+百度网盘：https://pan.baidu.com/s/1BmsbtjXCM9byEH5IEnbFOQ?pwd=Qiye
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
