@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">717</td><td align="center">2026-12-21</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">133</td><td align="center">2026-12-21</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">302</td><td align="center">2026-12-21</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">760</td><td align="center">2026-12-21</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">155</td><td align="center">2026-12-21</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">319</td><td align="center">2026-12-21</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">5</td><td align="center">2026-12-17</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
 <tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">41</td><td align="center">2026-12-20</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">16</td><td align="center">2026-12-20</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">115</td><td align="center">2026-12-21</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">388</td><td align="center">2026-12-21</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">117</td><td align="center">2026-12-21</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">398</td><td align="center">2026-12-21</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">7</td><td align="center">2026-12-20</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,168 +24,210 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 好搭档2
-[2026-12-21 07:37]
+## 北派笔记
+[2026-12-21 13:43]
 
-名称：好搭档2 更10 [2026][韩剧][中字]
+名称：北派笔记 第二季 更25 [2026][4K][悬疑 / 冒险]
 
-描述：一场离婚官司，两种办案哲学。 经验老到的资深律师（张娜拉 饰）VS热血直率的律政新人（金惠奫 饰），当资深经验遇上全新观点，面对复杂的人性与情感，谁又能真正说服谁？
+描述：北派小队深入飞蛾山芥子行宫，遭遇西周黄肠题凑，诡异菌类催生幻境，众人深陷心魔幻象。地宫暗藏殉人坑、镇魂棺，地下暗河里陨铁编钟机关杀机四起。同时长春会五堂为追寻“蓝药水”各怀鬼胎，地下险境与江湖纷争双线并行。
 
-夸克网盘：https://pan.quark.cn/s/7bae1c4bcdc3
+夸克网盘：https://pan.quark.cn/s/e59214dc32ee
 
-百度网盘：https://pan.baidu.com/s/1yqQ6hBZF_AQlsIJbocgwAw?pwd=6666
-
-📁 大小：N
-
-🏷 标签： #好搭档2 #张娜拉 #金惠奫 #朴海镇 #韩剧 #剧情
-
-
-## 隐瞒之事
-[2026-12-21 07:29]
-
-名称：隐瞒之事 更09 [2026][爱情 / 悬疑 / 犯罪][4K]
-
-描述：杜现（陈晓 饰）是众人眼中的好丈夫、好父亲，与刑警妻子池澜（杨子姗 饰）和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？
-
-夸克网盘：https://pan.quark.cn/s/4fdcc2dd2c85
-
-百度网盘：https://pan.baidu.com/s/1nRZJmQuhUsyYEIv-SoZydA?pwd=6666
+百度网盘：https://pan.baidu.com/s/1617OMBzODhaUgTXlzVozLQ?pwd=6666
 
 📁 大小：N
 
-🏷 标签： #隐瞒之事 #陈晓 #杨子姗
+🏷 标签：#北派笔记 #国产剧 #悬疑 #冒险
 
 
-## 梦响年代
-[2026-12-21 04:49]
+## 新聊斋
+[2026-12-21 13:34]
 
-名称：梦响年代 (2026)【更15集】【NF.1080p】【内嵌简韩双语字幕】【爱情/历史】【宋慧乔/孔刘】
+名称：新聊斋 (2026)【更14集】【4K.HDR/SDR】【高码率】【内封简中】【爱情/奇幻】【张淼怡/常华森】
 
-描述：1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天。
+描述：市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《新聊斋》，断阴阳善恶，绘世间百态。
 
-夸克网盘：https://pan.quark.cn/s/6eb24ac6ef83
+链接：
 
-百度网盘：https://pan.baidu.com/s/1gVYlBW2vWd985XdGo_92kw?pwd=Yu88
+迅雷网盘：https://pan.xunlei.com/s/VP9LeGVAORp6mik7wPVZsKNAA1?pwd=psph
 
-迅雷网盘：https://pan.xunlei.com/s/VP8ZSfZOvzuE7ykWidey5IOAA1?pwd=w8mz
+百度网盘：https://pan.baidu.com/s/10oimun_5V6P8AO-X3oPWhg?pwd=ylgm
 
-光鸭云盘：https://www.guangyapan.com/s/1978420569297207326_aeWw8Ru726g3wcPx
+夸克网盘：https://pan.quark.cn/s/2364d18bda93
 
-📁 大小：1.6GB/集
+夸克网盘：https://pan.quark.cn/s/fef2cd4d38cc 名称：新聊斋 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字 更14集，张淼怡/常华森
 
-🏷 标签：#梦响年代
+百度网盘：https://pan.baidu.com/s/1m-cApMeoKhev9qjQPeDEjA?pwd=yptv 名称：新聊斋 聊斋新编 聊斋（2026）【4K.HDR.60fps】【内封简中】【更14集】【爱情/奇幻】【张淼怡/常华森】
 
+夸克网盘：https://pan.quark.cn/s/bf80c720d2f4 名称：新聊斋 聊斋新编 聊斋（2026）【4K.HDR.60fps】【内封简中】【更14集】【爱情/奇幻】【张淼怡/常华森】
 
-## 批量解析下载工具箱一个工具搞定多平台下载需求
-[2026-12-21 04:40]
+迅雷网盘：https://pan.xunlei.com/s/VP9I3dlXXcDi1fxK2Sg85kjRA1?pwd=nuay 名称：新聊斋 聊斋新编 聊斋（2026）【4K.HDR.60fps】【内封简中】【更14集】【爱情/奇幻】【张淼怡/常华森】
 
-名称：批量解析下载工具箱，一个工具搞定多平台下载需求
+光鸭云盘：https://www.guangyapan.com/s/1980251379348643858_ad5KFI8EdLN_2Dyr 名称：新聊斋 (2026) 4K SDR 更至EP14
 
-描述：存素材最烦的是每个平台一个下载方法，工具装了一堆。这个批量解析下载工具箱把多平台下载收进一个工具，支持批量处理，做内容、存自己有权保存的素材时省很多事，用之前记得先查杀、看清来源。
+📁 大小：4G
 
-夸克网盘：https://pan.quark.cn/s/3945ba38b346
+🏷 标签：#新聊斋 #高码率 #内封简中 #爱情 #奇幻 #张淼怡 #xunlei #baidu #quark
 
-百度网盘：https://pan.baidu.com/s/1mMOTZuFy2lLaQI9UpYza9A?pwd=gtds
 
-📁 大小：NG
+## 法医罪影
+[2026-12-21 13:28]
 
-🏷 标签：#批量下载工具 #解析下载 #多平台下载 #素材下载 #批量解析下载工具箱 #一个工具搞定多平台下载需求 #quark #baidu
+名称：法医罪影 更10 [2026][剧情]
 
+描述：十五年前，连环悬案“雨夜血兔案”震惊南江市，法医秦川海的新婚妻子不幸遇害，案件成为其毕生心结。十五年后，凶手再度作案，警方成立专案组重启调查。秦川海的徒弟、法医蓝心洁与队长杨慕青联手，在侦破多起单元案件的同时，抽丝剥茧追查真凶。师父秦川海为保护徒弟牺牲，更坚定了蓝心洁的信念。最终，专案组凭借专业与坚守，将真凶绳之以法，告破悬案，诠释了“为生者权，为死者言”的职业信仰。
 
-## 攻心洞察人心与说服诱导的心理策略
-[2026-12-21 04:40]
+夸克网盘：https://pan.quark.cn/s/5ecd935ae654
 
-名称：《攻心》：洞察人心与说服诱导的心理策略
+百度网盘：https://pan.baidu.com/s/1Cq4UWNTPQagUCHXAVEq3Tg?pwd=6666
 
-描述：话说了一箩筐，对方就是不点头，很多时候不是道理不够，是没说到对方在意的地方。《攻心》讲洞察人心和说服的心理策略，帮你先看懂对方的需求和顾虑，再组织表达，销售、谈判、沟通里都用得上，当然也要用在正道上。
+百度网盘：https://pan.baidu.com/s/1Tk2NWUgUGHxmTxvCEei1ew?pwd=yptv 名称：法医罪影（2026）【4K.HDR】【更12集】【剧情】
 
-夸克网盘：https://pan.quark.cn/s/42fd357d0d23
+夸克网盘：https://pan.quark.cn/s/83d0ff4aa90c 名称：法医罪影（2026）【4K.HDR】【更12集】【剧情】
 
-百度网盘：https://pan.baidu.com/s/1iRjwanr-CWIOjta1PtFPhQ?pwd=86qi
+迅雷网盘：https://pan.xunlei.com/s/VP9LaFOByHOFyRatVghcyQ2lA1?pwd=qhqa 名称：法医罪影（2026）【4K.HDR】【更12集】【剧情】
 
-📁 大小：NG
+📁 大小：N
 
-🏷 标签：#攻心 #洞察人心 #说服技巧 #沟通心理学 #洞察人心与说服诱导的心理策略 #quark #baidu
+🏷 标签： #法医罪影 #剧情
 
 
-## 八段锦12分钟完整版跟着口令动作呼吸一次学会
-[2026-12-21 04:39]
+## 一斩苍穹
+[2026-12-21 13:27]
 
-名称：八段锦12分钟完整版，跟着口令动作呼吸一次学会
+名称：一斩苍穹 (2026) 4K.更新至23集
 
-描述：想活动筋骨又怕动作记不住，跟着口令练最省心。这套八段锦12分钟完整版把动作和呼吸节奏一起带，跟着练一遍就能把整套流程走下来，适合晨练、久坐后活动，练的时候量力而行、不舒服就停。
+描述：仙界至暗，众生皆材；残躯少年谷安，于生死绝境夺得古神之力，携以无限灵气，执凡刃，荡恶人，雪深仇，斩苍穹！
 
-夸克网盘：https://pan.quark.cn/s/0daeb5f8f93d
+夸克网盘：https://pan.quark.cn/s/43a1315996b7
 
-百度网盘：https://pan.baidu.com/s/1sqWwsnciy2wzCFZWD4MPqA?pwd=v1v7
+百度网盘：https://pan.baidu.com/s/18DGEuESrnHZ_dYwWGc5VKQ?pwd=Qiye 名称：一斩苍穹(2026) 4K WEB-DL 2160p HQ 高码率 第23集
 
-📁 大小：NG
+夸克网盘：https://pan.quark.cn/s/e7ca8e934c1e 名称：一斩苍穹(2026) 4K WEB-DL 2160p HQ 高码率 第23集
 
-🏷 标签：#八段锦完整版 #八段锦跟练 #晨练健身 #养生运动 #八段锦12分钟完整版 #跟着口令动作呼吸一次学会 #quark #baidu
+光鸭云盘：https://www.guangyapan.com/s/1946797169892556877_aeWYeSwV3ZOZlzEy 名称：一斩苍穹(2026) 4K WEB-DL 2160p HQ 高码率 第23集
 
+📁 大小：n
 
-## LumeDesktop桌面整理工具一键整理设置动态壁纸
-[2026-12-21 04:39]
+🏷 标签：#冒险 #August #一斩苍穹 #quark
 
-名称：LumeDesktop桌面整理工具，一键整理+设置动态壁纸
 
-描述：桌面图标堆满屏幕，找个文件都要眯着眼扫半天。LumeDesktop桌面整理工具可以一键整理桌面图标，还能设置动态壁纸，桌面清爽了，开机心情都不一样，适合电脑桌面常年乱糟糟的人装一个试试。
+## 报告山长有怪物更13
+[2026-12-21 13:17]
 
-夸克网盘：https://pan.quark.cn/s/b5ef752f3426
+名称：报告山长，有怪物！更13 [2026][4K][悬疑 / 古装]
 
-百度网盘：https://pan.baidu.com/s/1mp50lBkWO987VmI9kW2buQ?pwd=exfe
+描述：剧集故事聚焦热血少年与神秘怪谈的硬核碰撞。一心行侠仗义的热血少年张昭，被担任捕头的父亲送入了声名远扬的宁州书院。在这里，他听闻了一则流传十余年的诡异怪谈——昌平塔下“ 恶鬼吃人”。为了帮助白芷退婚，他们精心策划了一场恶作剧。这场恶 作剧如同一场巧妙的布局，最终让林思明心甘情愿地退婚。 然而，林思明的父亲林泰安竟是这一切背后的黑手……一场关于真相、阴谋与成长的较量，缓缓拉开帷幕。
 
-📁 大小：NG
+夸克网盘：https://pan.quark.cn/s/45cae8cdeaaf
 
-🏷 标签：#LumeDesktop #桌面整理工具 #动态壁纸 #桌面美化 #LumeDesktop桌面整理工具 #一键整理 #设置动态壁纸 #quark #baidu
+百度网盘：https://pan.baidu.com/s/1lVICXuk2ImrhuW4PZ5YT8A?pwd=6666
 
+📁 大小：N
 
-## 口才艺术与技巧能言善辩速成新招
-[2026-12-21 04:38]
+🏷 标签： #报告山长有怪物 #悬疑 #古装
 
-名称：《口才艺术与技巧》：能言善辩速成新招
 
-描述：《口才艺术与技巧》：能言善辩速成新招，学习逻辑表达、临场应变、沟通说服技巧，快速提升当众发言、日常社交与谈判表达能力。
+## 她们的罪名
+[2026-12-21 13:07]
 
-夸克网盘：https://pan.quark.cn/s/cc8abb403790
+名称：她们的罪名 更10 [2026][4K][悬疑 / 犯罪]
 
-百度网盘：https://pan.baidu.com/s/1fpruWfYbmA26XKMk6r1PCQ?pwd=98nv
+描述：犯罪心理侧写师李沐玄为解开童年梦魇的秘密调往江城公安局，和铁娘子刑警白凡成为搭档，两人联手破获一桩桩奇案：鱼中尸、焚恶火、美人皮、裙上血、夜有鬼、梁下魂，守护正义和法理的同时也逐渐接近更大的真相……
 
-📁 大小：NG
+夸克网盘：https://pan.quark.cn/s/8bc94162d2e3
 
-🏷 标签：#口才艺术与技巧 #口才训练 #能言善辩 #表达能力 #能言善辩速成新招 #quark #baidu
+百度网盘：https://pan.baidu.com/s/1Q2AnSh9m0_2N5V6Lz8fY0w?pwd=6666
 
+百度网盘：https://pan.baidu.com/s/13w_qC_DQtJU9nFIOele1cA?pwd=yptv 名称：她们的罪名（2026）【4K.HDR.60fps】【更09集】【犯罪/悬疑】
 
-## 博弈论思维模型45条策略解读做出更优决策
-[2026-12-21 04:37]
+夸克网盘：https://pan.quark.cn/s/fe67eb383d38 名称：她们的罪名（2026）【4K.HDR.60fps】【更09集】【犯罪/悬疑】
 
-名称：博弈论思维模型45条策略解读，做出更优决策
+迅雷网盘：https://pan.xunlei.com/s/VP9LGsIUiYxJtPMf2IFXo-RfA1?pwd=dg2r 名称：她们的罪名（2026）【4K.HDR.60fps】【更09集】【犯罪/悬疑】
 
-描述：博弈论思维模型45条策略解读，结合案例拆解博弈逻辑，掌握权衡利弊、预判对手的方法，学会在复杂局面中做出更优决策。
+📁 大小：N
 
-夸克网盘：https://pan.quark.cn/s/525e17921951
+🏷 标签： #她们的罪名 #剧情 #犯罪 #悬疑
 
-百度网盘：https://pan.baidu.com/s/1-TmT6TTmBh-g02-lUHKkog?pwd=4u89
 
-📁 大小：NG
+## 文武
+[2026-12-21 13:05]
 
-🏷 标签：#博弈论思维模型 #博弈论策略 #决策思维 #思维模型 #博弈论思维模型45条策略解读 #做出更优决策 #quark #baidu
+名称：文武 (2026) 【更12集】【1080.高码率】【中文字幕】【剧情/历史】【金英兆/具成俊 /李铉旭】
 
+描述：以三国时代为背景，讲述新罗王金法敏、金春秋、金庾信等人物在持续数百年的战争与政局剧变中，为实现三国统一而展开的史诗故事。
 
-## 政盗鲁邦
-[2026-12-21 04:29]
+链接：
 
-名称：政盗鲁邦 (2026)【10集全】【1080p】【内嵌简中】【石原里美/高桥一生】
+夸克网盘：https://pan.quark.cn/s/e7a184ac036b
 
-描述：这是一部以政治界为舞台展开的“怪盗娱乐”题材作品。故事设定在一个虚构国家，讲述被称为“史上最强女鲁邦”的怪盗 如月弥生（石原里美 饰），潜入暗流涌动的政坛，与精英议员们斗智斗勇，将那些见不得光的“政治黑金”一网打尽、华丽夺走的故事。与此同时，她与深陷政坛风波的政客之女 雅（河合优实 饰）之间，也将展开一段微妙且充满变数的女性情谊。
+迅雷网盘：https://pan.xunlei.com/s/VP6WnEARq4i97-Nk996eQ8knA1?pwd=afhj
 
-夸克网盘：https://pan.quark.cn/s/fc586eb78ae3
+百度网盘：https://pan.baidu.com/s/1H7HrpU-s5g8c1598dFwYsw?pwd=67g7
 
-百度网盘：https://pan.baidu.com/s/1fnAej-QDBdKxx-VgG4IGqA?pwd=Yu88
+夸克网盘：https://pan.quark.cn/s/5f476f2709ec 名称：文武（2026）1080p NF S01E01 - E12 内封简繁
 
-📁 大小：1GB/集
+百度网盘：https://pan.baidu.com/s/1DoZALyfwmgkI_DJtmstCMw?pwd=j36b 名称：文武(2026)NF 1080p 内封简中 S01E01-E12
 
-🏷 标签：#政盗鲁邦
+夸克网盘：https://pan.quark.cn/s/6466709ca092 名称：文武(2026)NF 1080p 内封简中 S01E01-E12
+
+📁 大小：3G/集
+
+🏷 标签：#文武 #剧情 #历史 #战争 #高码率 #中文字幕 #金英兆 #具成俊 #李铉旭 #quark #xunlei #baidu
+
+
+## 请再好好活1次
+[2026-12-21 12:59]
+
+名称：请再好好活1次 更21 /请再好好活一次 [2026][4K]
+
+描述：本剧以全新科幻概念为基底，构建了一个缤纷多彩的元宇宙“群星”世界，讲述惊雷小队在重重危机下互相帮扶、对抗自救，最终层层揭开“群星”背后隐秘真相的少年热血冒险故事。其中融入多个「短剧化、多类型、强爽感」的单元副本，酣畅体验副本百态，共赴跌宕炽热的多维人生！
+
+夸克网盘：https://pan.quark.cn/s/3855f7cb919a
+
+百度网盘：https://pan.baidu.com/s/1OpXnbnXS5eXvLCcR-Uq9fw?pwd=6666
+
+百度网盘：https://pan.baidu.com/s/1Wnz35mtJNZseeELCWD9oqg?pwd=yptv 名称：请再好好活1次 请再好好活一次 我请你再好好活一次 我请你再好好活1次 焕然新生（2026）【4K.HDR.50fps】【更18集】【科幻】
+
+夸克网盘：https://pan.quark.cn/s/e3203d215d53 名称：请再好好活1次 请再好好活一次 我请你再好好活一次 我请你再好好活1次 焕然新生（2026）【4K.HDR.50fps】【更18集】【科幻】
+
+迅雷网盘：https://pan.xunlei.com/s/VP9LGUW11FLReYOiceQfdmQEA1?pwd=gzbv 名称：请再好好活1次 请再好好活一次 我请你再好好活一次 我请你再好好活1次 焕然新生（2026）【4K.HDR.50fps】【更18集】【科幻】
+
+📁 大小：N
+
+🏷 标签： #请再好好活1次 #请再好好活一次  #秦俊杰 #李沐宸
+
+
+## 捕雨者
+[2026-12-21 12:53]
+
+名称：捕雨者(2026)AMZN 4K SDR 内封简英双语字幕[AI译本]
+
+描述：伦敦摄影师迈尔斯以偷拍陌生人阴暗肖像在社交网络走红，人称捕雨者。一名神秘女子频频出现在他的照片中，甚至开始跟踪他。事业、名誉与生活接连被毁，迈尔斯陷入偏执，疯狂追查女子的真实身份与目的，真相远比想象可怕。影片改编自导演2018年执导的同名短片。
+
+夸克网盘：https://pan.quark.cn/s/dbe61633006f
+
+百度网盘：https://pan.baidu.com/s/13p1AXRcc3-SDMHCTN5RlYA?pwd=cj28
+
+📁 大小：11.6G
+
+🏷 标签：#捕雨者 #剧情 #惊悚 #悬疑 #内封简英双语字幕 #AI译本 #quark #baidu
+
+
+## 胜意昭华
+[2026-12-21 12:52]
+
+名称：胜意昭华 (2026) 4K SDR 更至EP21
+
+描述：上一世，温顺自卑的秦胜意一生苦乐皆由他人，终究，做了那不公世道的刀下鬼。重来一次，她决意挣脱厄运，她将自己炼成最锋利的刃，和离脱身后，娘家相逼，她假扮王妃入郡王府，与萧霁云联手抵御继母暗算，追查旧案，几番生死相依终令恶人伏法。这一次，胜意要为自己而活！
+
+光鸭云盘：https://www.guangyapan.com/s/1979144058492743684_ad5KFI8EdLN_2Dyr
+
+夸克网盘：https://pan.quark.cn/s/cdefabcba513 名称：胜意昭华 (2026) 4K SDR 更至EP21
+
+📁 大小：18.2G
+
+🏷 标签：#胜意昭华 (2026) #剧情
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
