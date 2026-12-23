@@ -8,13 +8,13 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">961</td><td align="center">2026-12-23</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">965</td><td align="center">2026-12-23</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
 <tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">191</td><td align="center">2026-12-23</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">393</td><td align="center">2026-12-23</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">395</td><td align="center">2026-12-23</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">6</td><td align="center">2026-12-22</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
 <tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">47</td><td align="center">2026-12-22</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">17</td><td align="center">2026-12-22</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">134</td><td align="center">2026-12-22</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">138</td><td align="center">2026-12-23</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
 <tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">481</td><td align="center">2026-12-23</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">7</td><td align="center">2026-12-20</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
@@ -22,6 +22,74 @@
 ## 综合分类最新收录（前 10 个 · 完整信息）
 
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
+
+
+## 此刻的生活
+[2026-12-23 07:56]
+
+名称：此刻的生活 (2026) 4K HDR 内嵌中字全30完结
+
+描述： 陈岩和宋河是一对在北京工作生活的夫妻，二人决定贷款买下一套远高于收入的新房，提升全家的生活品质。陈岩坚信人生不能一劳永逸，她要不断努力奋斗挣来更好的生活。
+
+百度网盘：https://pan.baidu.com/s/1FRv8NAhG5ojNYTs7V9grBg?pwd=bu5f
+
+夸克网盘：https://pan.quark.cn/s/5531acb14ef0
+
+夸克网盘：https://pan.quark.cn/s/8dd46a98ce07 名称：此刻的生活 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字【5GB/集】全30集 完结，唐嫣/俞飞鸿/古力娜扎
+
+📁 大小：5G＼集
+
+🏷 标签：#剧情 #此刻的生活 #内嵌中字 #全30完结 #baidu #quark
+
+
+## 欲望的陷阱
+[2026-12-23 07:53]
+
+名称：欲望的陷阱（2026）1080P 简中字幕 更新83集
+
+描述：剧集讲述遭诬陷杀人而人生被夺走的女人，对抗巨大的欲望，并复原人生的复仇剧
+
+链接：
+
+夸克网盘：https://pan.quark.cn/s/99df1d3749d6
+
+UC网盘：https://drive.uc.cn/s/297ead31568a4
+
+📁 大小：540MB
+
+🏷 标签：#欲望的陷阱 #日日剧 #张瑞希 #全惠媛  #quark #uc
+
+
+## 妈妈发疯了
+[2026-12-23 07:51]
+
+名称：妈妈发疯了（2026）1080P 简中字幕 更新61集
+
+描述：讲述了一位为家人奉献一生的母亲（金熙贞 饰）决定开启独立人生，与她那群不断闯祸、“如同仇人般”的孩子们之间发生的激烈冲突与搞笑日常。
+
+链接：
+
+夸克网盘：https://pan.quark.cn/s/d63027b53b46
+
+UC网盘：https://drive.uc.cn/s/69a871fe50334
+
+📁 大小：1GB/一集
+
+🏷 标签：#妈妈发疯了 #日日剧 #郑敏儿 #董夏  #quark #uc
+
+
+## 新聊斋
+[2026-12-23 07:47]
+
+名称：新聊斋 (2026) 4K SDR 更至EP19
+
+描述：市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。
+
+光鸭云盘：https://www.guangyapan.com/s/1980251379348643858_ad5KFI8EdLN_2Dyr
+
+📁 大小：22.4G
+
+🏷 标签：#新聊斋 (2026) #剧情
 
 
 ## 心诉
@@ -108,52 +176,6 @@ UC网盘：https://drive.uc.cn/s/9e3d569263e34 名称：心诉 (2026) 4K 更新�
 光鸭云盘：https://www.guangyapan.com/s/1982429438785314826_aeWiyJwocgzRgCVm 名称：心诉 (2026) [WEB-4K] [国语中字] [更至12集]
 
 
-## 新聊斋
-[2026-12-23 01:02]
-
-名称：新聊斋  更19 [2026][爱情 / 奇幻]
-
-描述：市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《新聊斋》，断阴阳善恶，绘世间百态。
-
-夸克网盘：https://pan.quark.cn/s/e440c0df01fa
-
-百度网盘：https://pan.baidu.com/s/1ZNp9_7D8YBvzm1lY8X9ZDA?pwd=6666
-
-百度网盘：https://pan.baidu.com/s/1BP7qQLdPEn8F2K81LelsSw?pwd=8888 名称：新聊斋 更19 聊斋新编 聊斋[2026][4K]
-
-夸克网盘：https://pan.quark.cn/s/6eac1c912365 名称：新聊斋 更19 聊斋新编 聊斋[2026][4K]
-
-UC网盘：https://drive.uc.cn/s/41bd4280dc6e4 名称：新聊斋 (2026) 更至19集 [4K][志怪/奇幻][陈若轩/李嘉琦]
-
-百度网盘：https://pan.baidu.com/s/1Bd8uTUQqaKkUdfk5E_UtFQ?pwd=1222 名称：新聊斋 (2026) 更至19集 [4K][志怪/奇幻][陈若轩/李嘉琦]
-
-夸克网盘：https://pan.quark.cn/s/c052687763ae 名称：新聊斋 (2026) 更至19集 [4K][志怪/奇幻][陈若轩/李嘉琦]
-
-迅雷网盘：https://pan.xunlei.com/s/VP9IY1AzPM52GiJP5bf25rCaA1?pwd=j9yx 名称：新聊斋 (2026) 更至19集 [4K][志怪/奇幻][陈若轩/李嘉琦]
-
-光鸭云盘：https://www.guangyapan.com/s/1980304806250373188_ao--TrOR7sKiY7EK 名称：新聊斋 (2026) 更至19集 [4K][志怪/奇幻][陈若轩/李嘉琦]
-
-百度网盘：https://pan.baidu.com/s/1OsSV2bIbSxOekNxhte7klQ?pwd=Qiye 名称：新聊斋（2026）4k  HDR 60FPS WEB-DL 2160p DoVi 杜比视界 简体字幕 第19集
-
-夸克网盘：https://pan.quark.cn/s/3173ecab722f 名称：新聊斋（2026）4k  HDR 60FPS WEB-DL 2160p DoVi 杜比视界 简体字幕 第19集
-
-光鸭云盘：https://www.guangyapan.com/s/1980255248308871229_aeWYeSwV3ZOZlzEy 名称：新聊斋（2026）4k  HDR 60FPS WEB-DL 2160p DoVi 杜比视界 简体字幕 第19集
-
-百度网盘：https://pan.baidu.com/s/1nQDWpLyGOEwCQCPlPHRFzA?pwd=9527 名称：新聊斋 (2026)  4K 更新至19集
-
-夸克网盘：https://pan.quark.cn/s/24583b7f15d7 名称：新聊斋 (2026)  4K 更新至19集
-
-迅雷网盘：https://pan.xunlei.com/s/VP9NO6pFHpy6EZ-QfZ2zD5ggA1?pwd=7nq8 名称：新聊斋 (2026)  4K 更新至19集
-
-夸克网盘：https://pan.quark.cn/s/21cc72c482a2 名称：新聊斋 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字 更19集，张淼怡/常华森
-
-光鸭云盘：https://www.guangyapan.com/s/1980694746142662671_aeWyYGMH80b6bD4M 名称：新聊斋（2026）4K 10bit 60FPS 杜比环绕声 更至EP19
-
-📁 大小：N
-
-🏷 标签： #新聊斋 #剧集 #志怪 #奇幻 #陈若轩 #李嘉琦
-
-
 ## 镇魂街
 [2026-12-23 00:56]
 
@@ -188,28 +210,6 @@ UC网盘：https://drive.uc.cn/s/41bd4280dc6e4 名称：新聊斋 (2026) 更至1
 📁 大小：1.2G/集
 
 🏷 标签：#虞书欣 #张云龙 #张天阳 #曾宥臻 #邵芸 #古装 #云初令 #爱情 #baidu
-
-
-## 此刻的生活
-[2026-12-23 00:56]
-
-名称：此刻的生活 (2026) 【唐嫣 /俞飞鸿 /古力娜扎 /朱珠】4K S01 30集全
-
-描述：
-
-根据王欣作品《不理想的妻子》改编。
-
-陈岩和宋河是一对在北京工作生活的夫妻，二人决定贷款买下一套远高于收入的新房，提升全家的生活品质。陈岩坚信人生不能一劳永逸，她要不断努力奋斗挣来更好的生活。她的女性朋友有的遭遇婚姻变故，有的面临新的人生选择，有的事业出现危机，看上去光鲜亮丽的生活其实各有隐情。当新房有可能无法如期交付时，陈岩与宋河也爆发感情危机，昔日美满的生活蒙上了一层阴云。陈岩如梦初醒，她意识到家庭幸福才是人生的真谛。
-
-链接：
-
-百度网盘：https://pan.baidu.com/s/1oNwCEvr1g2XHckcoMUivtw?pwd=82ke
-
-夸克网盘：https://pan.quark.cn/s/d16e68139110 名称：此刻的生活 (2026) 全30集 [4K 去头尾纯净版][类型: 剧情][主演: 唐嫣/俞飞鸿/古力娜扎/朱珠]
-
-📁 大小：1.3G/集
-
-🏷 标签：#唐嫣 #俞飞鸿 #古力娜扎 #朱珠 #张歆艺 #剧情 #此刻的生活 #baidu
 
 
 ## 法医罪影
@@ -280,68 +280,6 @@ UC网盘：https://drive.uc.cn/s/41bd4280dc6e4 名称：新聊斋 (2026) 更至1
 资源搜索：@yydsysbot
 
 反馈合作：@yydsys_bot
-
-
-## 晋公的君团
-[2026-12-23 00:34]
-
-名称：晋公的君团（2026）4K 更新至08集
-
-描述：春秋乱世，晋公子重耳遭构陷流亡，狐偃、赵衰、魏犨、颠颉组建君团生死相随。辗转列国间，君团历经十九年生死权谋，最终借兵归晋，诛暴君助重耳归晋称王，成就一代霸业！
-
-夸克网盘：https://pan.quark.cn/s/2832ba533c02
-
-百度网盘：https://pan.baidu.com/s/19A_zhvOoXX51LuakF8K0ww?pwd=9527
-
-迅雷网盘：https://pan.xunlei.com/s/VP9OOyaWUUkIpetrHwH_o0P4A1?pwd=am5j
-
-百度网盘：https://pan.baidu.com/s/1iIYiPxKEEL1WG7g1bUJhgQ?pwd=yptv 名称：晋公的君团（2026）【4K.HDR.60fps】【更08集】【古装】
-
-夸克网盘：https://pan.quark.cn/s/a1a82867575b 名称：晋公的君团（2026）【4K.HDR.60fps】【更08集】【古装】
-
-迅雷网盘：https://pan.xunlei.com/s/VP9MN0mjK5qjoKaNzM66d7CuA1?pwd=tkdg 名称：晋公的君团（2026）【4K.HDR.60fps】【更08集】【古装】
-
-🏷 标签：#晋公的君团 #多多影音 #ucquark #baidu #xunlei
-
-📢 频道：@ucquark  防失联 @yydsys
-
-资源搜索：@yydsysbot
-
-反馈合作：@yydsys_bot
-
-
-## 隐瞒之事
-[2026-12-23 00:31]
-
-名称：隐瞒之事 更11 [2026][爱情 / 悬疑 / 犯罪][4K]
-
-描述：杜现（陈晓 饰）是众人眼中的好丈夫、好父亲，与刑警妻子池澜（杨子姗 饰）和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？
-
-夸克网盘：https://pan.quark.cn/s/4fdcc2dd2c85
-
-百度网盘：https://pan.baidu.com/s/1nRZJmQuhUsyYEIv-SoZydA?pwd=6666
-
-UC网盘：https://drive.uc.cn/s/3a5e4be2136e4 名称：隐瞒之事 (2026) 更至11集 [4K][悬疑/爱情/刑侦][陈晓/杨子姗]
-
-百度网盘：https://pan.baidu.com/s/1RcVCI7LQF8Pip4YIQPW7hA?pwd=1217 名称：隐瞒之事 (2026) 更至11集 [4K][悬疑/爱情/刑侦][陈晓/杨子姗]
-
-夸克网盘：https://pan.quark.cn/s/06dc23500ee7 名称：隐瞒之事 (2026) 更至11集 [4K][悬疑/爱情/刑侦][陈晓/杨子姗]
-
-迅雷网盘：https://pan.xunlei.com/s/VP91ZG2YZ-kduP57j7LppvveA1?pwd=t8s9 名称：隐瞒之事 (2026) 更至11集 [4K][悬疑/爱情/刑侦][陈晓/杨子姗]
-
-光鸭云盘：https://www.guangyapan.com/s/1980539031969075279_ao--TrOR7sKiY7EK 名称：隐瞒之事 (2026) 更至11集 [4K][悬疑/爱情/刑侦][陈晓/杨子姗]
-
-百度网盘：https://pan.baidu.com/s/1rrgGOTYXajc5Ee7C3dqskA?pwd=rvui 名称：隐瞒之事 (2026) 【更11集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
-
-夸克网盘：https://pan.quark.cn/s/1581353aeafc 名称：隐瞒之事 (2026) 【更11集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
-
-迅雷网盘：https://pan.xunlei.com/s/VP91oebloFt_7EawQg6Sa5D8A1?pwd=2jyj 名称：隐瞒之事 (2026) 【更11集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
-
-光鸭云盘：https://www.guangyapan.com/s/1982444714784403500_aeWyYGMH80b6bD4M 名称：隐瞒之事 (2026) 【更11集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
-
-📁 大小：N
-
-🏷 标签： #隐瞒之事 #陈晓 #杨子姗
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
