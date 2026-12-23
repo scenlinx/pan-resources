@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">965</td><td align="center">2026-12-23</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">191</td><td align="center">2026-12-23</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">395</td><td align="center">2026-12-23</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1023</td><td align="center">2026-12-23</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">211</td><td align="center">2026-12-23</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">412</td><td align="center">2026-12-23</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">6</td><td align="center">2026-12-22</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
-<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">47</td><td align="center">2026-12-22</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
-<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">17</td><td align="center">2026-12-22</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">138</td><td align="center">2026-12-23</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">481</td><td align="center">2026-12-23</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">50</td><td align="center">2026-12-23</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
+<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">18</td><td align="center">2026-12-23</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">139</td><td align="center">2026-12-23</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">520</td><td align="center">2026-12-23</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">7</td><td align="center">2026-12-20</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,262 +24,254 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 此刻的生活
-[2026-12-23 07:56]
+## 心诉
+[2026-12-23 19:27]
 
-名称：此刻的生活 (2026) 4K HDR 内嵌中字全30完结
+名称：心诉 (2026) 4K HDR EDR DV杜比视界 高码率 50帧 10Bit DDP5.1+AAC5.1 中字【3GB/集】更14集，王阳/孙千
 
-描述： 陈岩和宋河是一对在北京工作生活的夫妻，二人决定贷款买下一套远高于收入的新房，提升全家的生活品质。陈岩坚信人生不能一劳永逸，她要不断努力奋斗挣来更好的生活。
+描述： 冷静理智的检察官徐如林在一次庭审中重逢了昔日徒弟罗迅，已经身为律师的罗迅与师父针锋相对，成了一对知己知彼的敌手。 三年前因一桩旧案，罗迅离开检察院。她再次归来带着一个清晰的目标：打败徐如林。而徐如林坦然接招，二人屡屡交手。 随着再遇与对垒，罗迅逐渐意识到徐如林的良苦用心，二人对峙的尖刺被软化，误会逐渐消融。徐如林看到了罗迅的成长，也被她的光芒温暖，二人互相治愈，彼此改变，在不同的阵营里，共同守护了内心的正义。 又名： 雷霆公诉 / 极限刑诉
 
-百度网盘：https://pan.baidu.com/s/1FRv8NAhG5ojNYTs7V9grBg?pwd=bu5f
+夸克网盘：https://pan.quark.cn/s/3b352e3c8e6a
 
-夸克网盘：https://pan.quark.cn/s/5531acb14ef0
+光鸭云盘：https://www.guangyapan.com/s/1982716239215542276_adyLT48EdLN_2AYh 名称：心诉 (2026)
 
-夸克网盘：https://pan.quark.cn/s/8dd46a98ce07 名称：此刻的生活 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字【5GB/集】全30集 完结，唐嫣/俞飞鸿/古力娜扎
+光鸭云盘：https://www.guangyapan.com/s/1982514017374261316_adyPbY8EdLN_2AZv 名称：心诉 (2026)
 
-📁 大小：5G＼集
+百度网盘：https://pan.baidu.com/s/1fQYm8FQef8o5joLTkxHiNw?pwd=s8sr 名称：心诉 (2026) 【更12集】【4K.SDR】【内嵌简中】【王阳 /孙千】【剧情 /悬疑】
 
-🏷 标签：#剧情 #此刻的生活 #内嵌中字 #全30完结 #baidu #quark
+夸克网盘：https://pan.quark.cn/s/ff07b1ec08ca 名称：心诉 (2026) 【更12集】【4K.SDR】【内嵌简中】【王阳 /孙千】【剧情 /悬疑】
+
+迅雷网盘：https://pan.xunlei.com/s/VP97uh1r17BMPFoiraz1e5RFA1?pwd=8sq2 名称：心诉 (2026) 【更12集】【4K.SDR】【内嵌简中】【王阳 /孙千】【剧情 /悬疑】
+
+📁 大小：3GB/集
+
+🏷 标签：#心诉  #剧情 #悬疑
+
+
+## 广州风云
+[2026-12-23 19:26]
+
+名称：广州风云 (2026) 4K HDR EDR 高码率 50帧 10Bit DDP5.1+AAC5.1 中字【4.4GB/集】更18集，朱亚文/文咏珊
+
+描述： 清代广州十三行是中国与世界贸易、文化交流的窗口，向世界各地传播着东方文明。以林炳元为首的粤商和粤海关监督佶善斗智斗勇，与东印度公司、美利坚合众国进行友好贸易来往，在内忧外患的时代中依然坚守自我、救世济民，扬中华独立风骨的故事。 又名： 广州十三行
+
+夸克网盘：https://pan.quark.cn/s/1f7428ddfb12
+
+百度网盘：https://pan.baidu.com/s/1uMcJDF_rCglXV9KugtzT5Q?pwd=at2f 名称：广州风云 (2026)【更16集】【4K.SDR】【内封简中】【剧情/古装】【朱亚文/俞灏明】
+
+夸克网盘：https://pan.quark.cn/s/451bbdad496e 名称：广州风云 (2026)【更16集】【4K.SDR】【内封简中】【剧情/古装】【朱亚文/俞灏明】
+
+迅雷网盘：https://pan.xunlei.com/s/VP90tMGVrtrGloyxF04h7q09A1?pwd=vsxu 名称：广州风云 (2026)【更16集】【4K.SDR】【内封简中】【剧情/古装】【朱亚文/俞灏明】
+
+百度网盘：https://pan.baidu.com/s/1NAevXJXgsmCU2XiFoqpj-g?pwd=6666 名称：广州风云 /广州十三行 更16 [2026][4K][剧情 / 古装]
+
+夸克网盘：https://pan.quark.cn/s/e3d330f74936 名称：广州风云 /广州十三行 更16 [2026][4K][剧情 / 古装]
+
+📁 大小：4.4GB/集
+
+🏷 标签：#广州风云  #剧情 #古装
 
 
 ## 欲望的陷阱
-[2026-12-23 07:53]
+[2026-12-23 19:20]
 
-名称：欲望的陷阱（2026）1080P 简中字幕 更新83集
+名称：欲望的陷阱 A Trap Called Desire (2026)【更83集】【1080p】【内嵌简中】【剧情 复仇  /全惠媛】
 
-描述：剧集讲述遭诬陷杀人而人生被夺走的女人，对抗巨大的欲望，并复原人生的复仇剧
+描述：
 
-链接：
+美术才女高恩雪在比赛中击败财阀继承女姜海罗，又获得对方初恋车锡镇的倾心，因此遭到嫉妒与构陷，被迫背负杀人罪名，原本平静的人生彻底崩塌。为了洗清冤屈并夺回失去的一切，她踏上追查真相的复仇之路，却发现幕后阴谋与野心勃勃的朱美兰密切相关。
 
-夸克网盘：https://pan.quark.cn/s/99df1d3749d6
+迅雷网盘：https://pan.xunlei.com/s/VP028iEhnKWK6qtVfDnaEGObA1?pwd=kvw8
 
-UC网盘：https://drive.uc.cn/s/297ead31568a4
+百度网盘：https://pan.baidu.com/s/1HSWaE8IU3s4y3BfAPRApjQ?pwd=nuj4
 
-📁 大小：540MB
+📁 大小：1G
 
-🏷 标签：#欲望的陷阱 #日日剧 #张瑞希 #全惠媛  #quark #uc
+🏷 标签：#欲望的陷阱 #内嵌简中 #剧情 #xunlei #baidu
 
 
-## 妈妈发疯了
-[2026-12-23 07:51]
+## 克里夫布斯的惊险再冒险
+[2026-12-23 18:50]
 
-名称：妈妈发疯了（2026）1080P 简中字幕 更新61集
+名称：克里夫·布斯的惊险再冒险（2026）4K 杜比视界 杜比全景声 内封简繁
 
-描述：讲述了一位为家人奉献一生的母亲（金熙贞 饰）决定开启独立人生，与她那群不断闯祸、“如同仇人般”的孩子们之间发生的激烈冲突与搞笑日常。
+描述：影片聚焦布拉德·皮特饰演的特技演员克利夫·布斯，讲述他作为片场问题处理人在好莱坞斡旋的故事。
 
-链接：
+夸克网盘：https://pan.quark.cn/s/57a829faf5e0
 
-夸克网盘：https://pan.quark.cn/s/d63027b53b46
+百度网盘：https://pan.baidu.com/s/1GBFZzgXShmjZO8U-fAJukA?pwd=9iDr 名称：克里夫·布斯的惊险再冒险 (2026) 1080+4K DV&HDR 内封简繁行字幕
 
-UC网盘：https://drive.uc.cn/s/69a871fe50334
+夸克网盘：https://pan.quark.cn/s/9680012650c4 名称：克里夫·布斯的惊险再冒险 (2026) 1080+4K DV&HDR 内封简繁行字幕
 
-📁 大小：1GB/一集
+夸克网盘：https://pan.quark.cn/s/2a3fbbbab814 名称：克里夫·布斯的惊险再冒险 (2026) 4K SDR HDR DV 高码率 NF DDP5.1 Atmos 内封简繁多国字幕【24.7GB】
 
-🏷 标签：#妈妈发疯了 #日日剧 #郑敏儿 #董夏  #quark #uc
+📁 大小：19.4GB
+
+🏷 标签：#剧情 #克里夫·布斯的惊险再冒险
 
 
 ## 新聊斋
-[2026-12-23 07:47]
+[2026-12-23 18:39]
 
-名称：新聊斋 (2026) 4K SDR 更至EP19
+名称：新聊斋（2026）4K 60FPS S01E01 - E22
 
-描述：市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。
+描述：市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《新聊斋》，断阴阳善恶，绘世间百态。
 
-光鸭云盘：https://www.guangyapan.com/s/1980251379348643858_ad5KFI8EdLN_2Dyr
+百度网盘：https://pan.baidu.com/s/1R96JOXYq4xbFQjG8tDeFzw?pwd=AZ2w
 
-📁 大小：22.4G
+百度网盘：https://pan.baidu.com/s/1ApqK0PEH3F-5VAmSDxoZBA?pwd=F3zt 名称：新聊斋（2026） 4K 更新至22集
 
-🏷 标签：#新聊斋 (2026) #剧情
+百度网盘：https://pan.baidu.com/s/175jtmyH4StJgBQFdJR6niQ?pwd=6666 名称：新聊斋 (2026)剧情 爱情 奇幻 张淼怡 4KHDR60FPS 更新22集
 
+夸克网盘：https://pan.quark.cn/s/54b173927132 名称：新聊斋 (2026)剧情 爱情 奇幻 张淼怡 4KHDR60FPS 更新22集
 
-## 心诉
-[2026-12-23 02:16]
+光鸭云盘：https://www.guangyapan.com/s/1980242362052239399_aeWnPia0Twth-NLu 名称：新聊斋 (2026)剧情 爱情 奇幻 张淼怡 4KHDR60FPS 更新22集
 
-名称：心诉 (2026)
+夸克网盘：https://pan.quark.cn/s/5ba69fba235c 名称：新聊斋 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字【5.7GB/集】更22集，张淼怡/常华森
 
-📁 类型：国产剧集
+迅雷网盘：https://pan.xunlei.com/s/VP9LeGVAORp6mik7wPVZsKNAA1?pwd=psph 名称：新聊斋 (2026)【更19集】【4K.HDR/SDR】【高码率】【内封简中】【爱情/奇幻】【张淼怡/常华森】
 
-🖥️ 画质：2160p
+📁 大小：5GB
 
-🎥 视频：WEB-DL.HDR.H.265
+🏷 标签：#剧情 #新聊斋
 
-🔊 音频：AAC
 
-📦 大小：17.3 GB
+## 隐瞒之事
+[2026-12-23 18:31]
 
-📼 集数：E01-E10
+名称：隐瞒之事 更12 [2026][爱情/犯罪][4K]
 
-🔄 状态：更新中
+描述：杜现（陈晓 饰）是众人眼中的好丈夫、好父亲，与刑警妻子池澜（杨子姗 饰）和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？
 
-🔗 链接：
+夸克网盘：https://pan.quark.cn/s/7b4fa838d08b
 
-光鸭云盘：https://www.guangyapan.com/s/1982514017374261316_adyPbY8EdLN_2AZv
+百度网盘：https://pan.baidu.com/s/1dUioX2nya6IZQb5Vqp_o5g?pwd=8888
 
-百度网盘：https://pan.baidu.com/s/1l8ganqHNX6V9LcPri0Aq4w?pwd=afwf 名称：心诉 (2026)   4K HDR内嵌中字至12
+UC网盘：https://drive.uc.cn/s/e990b274b45e4 名称：隐瞒之事（2026）4K 更新至12集
 
-夸克网盘：https://pan.quark.cn/s/ab06f205fa32 名称：心诉 (2026)   4K HDR内嵌中字至12
+百度网盘：https://pan.baidu.com/s/1Mx0YHsM1LZ5AGbfIHr-6Yg?pwd=9527 名称：隐瞒之事（2026）4K 更新至12集
 
-百度网盘：https://pan.baidu.com/s/1Y1izq0t_Uz-DY6XYYUPD0Q?pwd=8888 名称：心诉 更12 [2026][4K][剧情 / 悬疑]
+夸克网盘：https://pan.quark.cn/s/b5693b42a4a3 名称：隐瞒之事（2026）4K 更新至12集
 
-夸克网盘：https://pan.quark.cn/s/5bd7beebc97b 名称：心诉 更12 [2026][4K][剧情 / 悬疑]
+迅雷网盘：https://pan.xunlei.com/s/VP91wjvu9TPJ4aW-cXUXZoUcA1?pwd=5zdv 名称：隐瞒之事（2026）4K 更新至12集
 
-UC网盘：https://drive.uc.cn/s/8314004812554 名称：心诉 (2026)  更至12集 [4K][刑侦/司法][王阳/孙千/涂松岩/谢可寅]
+百度网盘：https://pan.baidu.com/s/1MnVGJgDB2X2s0Gic5v_Nmw?pwd=9sxc 名称：隐瞒之事 (2026) 4K SDR 内嵌中字至12
 
-百度网盘：https://pan.baidu.com/s/1YEwzqnu5Vxz5xPg9VZu1_A?pwd=1218 名称：心诉 (2026)  更至12集 [4K][刑侦/司法][王阳/孙千/涂松岩/谢可寅]
+夸克网盘：https://pan.quark.cn/s/94e2dfbed8f6 名称：隐瞒之事 (2026) 4K SDR 内嵌中字至12
 
-夸克网盘：https://pan.quark.cn/s/93600ff8063a 名称：心诉 (2026)  更至12集 [4K][刑侦/司法][王阳/孙千/涂松岩/谢可寅]
+百度网盘：https://pan.baidu.com/s/1nRZJmQuhUsyYEIv-SoZydA?pwd=6666 名称：隐瞒之事 更12 [2026][爱情 / 悬疑 / 犯罪][4K]
 
-迅雷网盘：https://pan.xunlei.com/s/VP98Y6NLhaGjnN-i9jlTlLjEA1?pwd=qsc9 名称：心诉 (2026)  更至12集 [4K][刑侦/司法][王阳/孙千/涂松岩/谢可寅]
+夸克网盘：https://pan.quark.cn/s/4fdcc2dd2c85 名称：隐瞒之事 更12 [2026][爱情 / 悬疑 / 犯罪][4K]
 
-光鸭云盘：https://www.guangyapan.com/s/1982441978890240030_ao--TrOR7sKiY7EK 名称：心诉 (2026)  更至12集 [4K][刑侦/司法][王阳/孙千/涂松岩/谢可寅]
+百度网盘：https://pan.baidu.com/s/1eg3ZjGIAAuy2bGzcWdMuKw?pwd=Qiye 名称：隐瞒之事（2026）4k HQ WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第12集
 
-UC网盘：https://drive.uc.cn/s/9e3d569263e34 名称：心诉 (2026) 4K 更新至12集  又名：雷霆公诉/极限刑诉
+夸克网盘：https://pan.quark.cn/s/fdb8942ab2a4 名称：隐瞒之事（2026）4k HQ WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第12集
 
-百度网盘：https://pan.baidu.com/s/1OcXbSup-mT1Jaq92sm08Rw?pwd=9527 名称：心诉 (2026) 4K 更新至12集  又名：雷霆公诉/极限刑诉
+光鸭云盘：https://www.guangyapan.com/s/1980558111862140986_aeWYeSwV3ZOZlzEy 名称：隐瞒之事（2026）4k HQ WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第12集
 
-夸克网盘：https://pan.quark.cn/s/fe6096e56f6c 名称：心诉 (2026) 4K 更新至12集  又名：雷霆公诉/极限刑诉
+百度网盘：https://pan.baidu.com/s/19Hu498B8t_vki-gJL7DfNA?pwd=3t2f 名称：隐瞒之事(2026)4K 10bit 60FPS 内封简中 更至EP12
 
-迅雷网盘：https://pan.xunlei.com/s/VP987zOoggkUVvx_0R0j37odA1?pwd=uzz4 名称：心诉 (2026) 4K 更新至12集  又名：雷霆公诉/极限刑诉
+夸克网盘：https://pan.quark.cn/s/0428afea9845 名称：隐瞒之事(2026)4K 10bit 60FPS 内封简中 更至EP12
 
-夸克网盘：https://pan.quark.cn/s/3b352e3c8e6a 名称：心诉 (2026) 4K HDR EDR DV杜比视界 高码率 50帧 10Bit DDP5.1+AAC5.1 中字 更12集，王阳/孙千
+百度网盘：https://pan.baidu.com/s/1RWy__ePnfpu3UKW3TgbK4g?pwd=7rm8 名称：隐瞒之事（2026）4K 60FPS S01E01 - E12
 
-百度网盘：https://pan.baidu.com/s/1nzClzFdwZkMKUWLzTFMT2A?pwd=yptv 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更12集】【剧情/悬疑】【王阳/孙千】
+百度网盘：https://pan.baidu.com/s/1Hu1Hy6COP547vaEFkKVBrw?pwd=6666 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新12集
 
-夸克网盘：https://pan.quark.cn/s/88c7caca92db 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更12集】【剧情/悬疑】【王阳/孙千】
+夸克网盘：https://pan.quark.cn/s/7e851e8a7084 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新12集
 
-迅雷网盘：https://pan.xunlei.com/s/VP98DXKypnl60bkyawISTZcpA1?pwd=h87k 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更12集】【剧情/悬疑】【王阳/孙千】
+光鸭云盘：https://www.guangyapan.com/s/1980509972086128699_aeWnPia0Twth-NLu 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新12集
 
-百度网盘：https://pan.baidu.com/s/1-eV3zfWByh7-7ARxjtJg0g?pwd=Qiye 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第12集
+百度网盘：https://pan.baidu.com/s/10gbWuzJ8_MMkQ31LbRL5VQ?pwd=1111 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至12集]
 
-夸克网盘：https://pan.quark.cn/s/a0d7096d5f98 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第12集
+夸克网盘：https://pan.quark.cn/s/fe56bb2e1261 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至12集]
 
-光鸭云盘：https://www.guangyapan.com/s/1981004642876780560_aeWYeSwV3ZOZlzEy 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第12集
+迅雷网盘：https://pan.xunlei.com/s/VP91Cgi7ZV5YG-RokK_OsBjbA1?pwd=cprm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至12集]
 
-光鸭云盘：https://www.guangyapan.com/s/1982449650964312137_ad5KFI8EdLN_2Dyr 名称：心诉 (2026) 4K SDR 更至EP12
+光鸭云盘：https://www.guangyapan.com/s/1980514204805738524_aeWiyJwocgzRgCVm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至12集]
 
-夸克网盘：https://pan.quark.cn/s/c70c73273fb0 名称：心诉 (2026) 4K SDR 更至EP12
+夸克网盘：https://pan.quark.cn/s/91708c5ad4fa 名称：隐瞒之事 (2026) 4K HDR SDR DV杜比视界 高码率 AAC 中字【5GB/集】更12集，陈晓/杨子姗
 
-夸克网盘：https://pan.quark.cn/s/a5a9f80008ca 名称：心诉 (2026) 更至12集 [4K][类型: 剧情/悬疑][主演: 王阳/孙千/谢可寅/涂松岩]
+📁 大小：N
 
-百度网盘：https://pan.baidu.com/s/1zR6XuyHIGZm8pDMjrw_pPg?pwd=jjwu 名称：心诉(2026)IQ 4K 杜比环绕声 内封简中 更至EP12
+🏷 标签： #隐瞒之事 #国剧 #剧情 #爱情 #犯罪 #悬疑
 
-夸克网盘：https://pan.quark.cn/s/3c77706c97cf 名称：心诉(2026)IQ 4K 杜比环绕声 内封简中 更至EP12
 
-百度网盘：https://pan.baidu.com/s/1O-5oPxuNLfAt7u-I1hKa5g?pwd=xcsp 名称：心诉（2026）4K 60FPS S01E01 - E12
+## 堕落街传奇
+[2026-12-23 18:30]
 
-百度网盘：https://pan.baidu.com/s/1ZEPBqdj8zhG_RMvGPdSzhA?pwd=1111 名称：心诉 (2026) [WEB-4K] [国语中字] [更至12集]
+名称：堕落街传奇 合集
 
-夸克网盘：https://pan.quark.cn/s/617f2bcea578 名称：心诉 (2026) [WEB-4K] [国语中字] [更至12集]
+描述：HBO新剧《堕落街传奇》聚焦纽约色情业，詹姆斯弗兰科饰演行业大佬孪生兄弟。
 
-迅雷网盘：https://pan.xunlei.com/s/VP97zbQcqr0a6Erq7_-hhHMFA1?pwd=58gg 名称：心诉 (2026) [WEB-4K] [国语中字] [更至12集]
+HBO即将开拍新剧《堕落街传奇》(The Deuce)，聚焦70、80年代纽约色情产业的发展，色情行业的迅速膨胀把曼哈顿变成风月之城，但随着艾滋病的上升、毒品和暴力的泛滥，以及房地产业的更迭，色情行业被渐渐肃清。在色情行业的鼎盛时期，一对孪生兄弟成为色情业的霸主，并具有 绝对的主导权。这对孪生兄弟由(一贯爱演腐化堕落的)詹姆斯·弗兰科担当——汤姆·哈迪在新片《传奇》中也饰演了伦敦黑帮的双胞胎兄弟。
 
-光鸭云盘：https://www.guangyapan.com/s/1982429438785314826_aeWiyJwocgzRgCVm 名称：心诉 (2026) [WEB-4K] [国语中字] [更至12集]
+《堕落街传奇》由女导演米歇尔·迈凯伦(Michelle Maxwell MacLaren)执导，米歇尔在美剧领域的成就十分突出，她曾经参与执导过大热剧集《权力的游戏》、《行尸走肉》、《绝命毒师》。凭借《绝命毒师》，她还曾获得过两次艾美奖剧情类最佳导演的提名。弗兰科也是制作人之一。曾一手打造神剧《火线》的大卫·西蒙已完成编剧，计划将于今年10月在纽约开机，《火线》的另一位编剧理查德·普莱斯已经开始着手创作后续的剧本。
 
+夸克网盘：https://pan.quark.cn/s/edc4ed4e1a0d
 
-## 镇魂街
-[2026-12-23 00:56]
+📁 大小：AA
 
-名称：镇魂街 第五季 (2026) 4K  SDR 高码率 更新EP02
+🏷 标签：#剧情 #堕落街传奇 #合集 #quark
 
-描述： 镇魂街世界纷争四起，各方势力蠢蠢欲动，曹、孙、刘三方精诚合作势不可挡，群英殿遭遇重创，灵域统治岌岌可危，无数英雄崭露头角，而新的危机在王国组织的野心之下即将爆发。在镇魂街的世界，谁都敢说“不！”曹焱兵的称王之路就此正式开启！
 
-百度网盘：https://pan.baidu.com/s/1oOr8Fq2wxaZw0iCsknxIWQ?pwd=6929
+## 不说话的爱
+[2026-12-23 18:25]
 
-📁 大小：2.5G
+名称：不说话的爱 (2025)
 
-🏷 标签：#镇魂街 #高码率 #baidu
+描述：女儿木木的出生，让年轻的聋人夫妻小马和晓静的生活有了新的希望。一家三口和同为听障人士的红姐互相帮扶着克服生活的苦，使用手语交流的他们如同少数族裔般孤独地生活在健听人中间。他们的共同心愿是木木可以像健全人一样健康快乐地长大。可木木直到该上小学的年纪还是迟迟没有开口讲话。小马接受不了女儿和他们是一样的，也因此和晓静发生了不少争执。
 
-
-## 云初令
-[2026-12-23 00:56]
-
-名称：云初令 (2026)【虞书欣/张云龙/   古装/爱情】4K S01 24集全
-
-描述：改编自番茄小说作者朝云紫的作品《云初令》。
-
-前世，勋贵之女云初下嫁寒门，为夫君筹谋、为夫家遮风挡雨，却换来背叛毒杀与满门血祭。她发誓，若有来生，必让背叛者尝尽百倍之苦。
-
-她拼尽全力挣脱无限命运循环，重生归来，她以温婉为刃、冷意为盾，步步为营，暗中搅动朝局风云。她要让欺她之人血债血偿，也要在这乱世之中，为自己而活。
-
-宿命与谋局，情深与复仇，一场命定的相逢，成就她的天下。
-
-她翻云覆雨，他逆天改命，天下风起，云初一令定乾坤。
-
-百度网盘：https://pan.baidu.com/s/1zpVZ2rxPKA5FiuBKqB3lww?pwd=tsu9
-
-📁 大小：1.2G/集
-
-🏷 标签：#虞书欣 #张云龙 #张天阳 #曾宥臻 #邵芸 #古装 #云初令 #爱情 #baidu
-
-
-## 法医罪影
-[2026-12-23 00:42]
-
-名称：法医罪影（2026）4K 全20集 已完结
-
-描述：十五年前，连环悬案“雨夜血兔案”震惊南江市，法医秦川海的新婚妻子不幸遇害，案件成为其毕生心结。十五年后，凶手再度作案，警方成立专案组重启调查。秦川海的徒弟、法医蓝心洁与队长杨慕青联手，在侦破多起单元案件的同时，抽丝剥茧追查真凶。师父秦川海为保护徒弟牺牲，更坚定了蓝心洁的信念。最终，专案组凭借专业与坚守，将真凶绳之以法，告破悬案，诠释了“为生者权，为死者言”的职业信仰。
-
-夸克网盘：https://pan.quark.cn/s/769078d0cf33
-
-百度网盘：https://pan.baidu.com/s/1ncrZz5FMbqKZJJHMWqx8rA?pwd=9527
-
-迅雷网盘：https://pan.xunlei.com/s/VP9DK6pIxsqAerkxmSbw4BbbA1?pwd=4x83
-
-百度网盘：https://pan.baidu.com/s/1Tk2NWUgUGHxmTxvCEei1ew?pwd=yptv 名称：法医罪影（2026）【4K.SDR】【20集全】【剧情】
-
-夸克网盘：https://pan.quark.cn/s/83d0ff4aa90c 名称：法医罪影（2026）【4K.SDR】【20集全】【剧情】
-
-迅雷网盘：https://pan.xunlei.com/s/VP9LaFOByHOFyRatVghcyQ2lA1?pwd=qhqa 名称：法医罪影（2026）【4K.SDR】【20集全】【剧情】
-
-🏷 标签：#她们的罪名  #多多影音 #ucquark #baidu #xunlei[
-
-📢 频道：@ucquark  防失联 @yydsys
-
-资源搜索：@yydsysbot
-
-反馈合作：@yydsys_bot
-
-
-## 黎明殉命
-[2026-12-23 00:39]
-
-名称：黎明殉命 Death Before Dawn (2026)
-
-描述：中情局特工道恩·惠特洛克被俘押进审讯室，酷刑一轮轮压下来，她满脑子只有活着回到家人身边。一场失败的生化实验失控，丧尸撞破囚禁现场，把审讯室撕成血肉关卡。围困她的敌人从人类刑讯者变成成群丧尸，她被迫踏过机关、血污与死亡残影，在设施里一路冲杀。天亮之前，每一道门后都可能是终点，她只剩一个念头：撑到回家。
-
-夸克网盘：https://pan.quark.cn/s/d18f5aebc5e7
+夸克网盘：https://pan.quark.cn/s/411999635daf
 
 📁 大小：NG
 
-🏷 标签：#动作 #恐怖 #黎明殉命 #quark
+🏷 标签：#剧情 #不说话的爱 #quark
 
 
-## 她的引力
-[2026-12-23 00:37]
+## 家庭关系证明书
+[2026-12-23 18:19]
 
-名称：她的引力 难以抗拒的她（2026） 4K SDR 更新至06集
+名称：家庭关系证明书（2026）1080P 简中字幕 更新106集
 
-描述：表面是游刃有余的“海后”莫七七（戚砚笛 饰），不是在甩男友就是在甩男友的路上，宣称“不吃回头草”。直到她因醉酒将七位前任拉群求复合，生活开始全面失控，她不得不在职场修罗场与情感迷宫中，重新审视自己的“不回头”哲学。
+描述：剧集描述完美男与荒唐女一触即发的争夺战，各自都想成为“自己人生的主角”，是部涵盖跨世代故事的温暖家庭剧
 
-夸克网盘：https://pan.quark.cn/s/439ded2d24c6
+链接：
 
-百度网盘：https://pan.baidu.com/s/1xGNN3fVKOzQbh1ylTtcTag?pwd=9527
+夸克网盘：https://pan.quark.cn/s/d19d5638e3e1
 
-迅雷网盘：https://pan.xunlei.com/s/VP9OQnRVORp6mik7wPVbjn-iA1?pwd=wkzt
+UC网盘：https://drive.uc.cn/s/05293e71e23c4
 
-百度网盘：https://pan.baidu.com/s/1GpXssA8Yuf9_R_rGcs4jIg?pwd=yptv 名称：她的引力 难以抗拒的她（2026）【4K.SDR】【更06集】【剧情/爱情】
+📁 大小：540MB
 
-夸克网盘：https://pan.quark.cn/s/30e6bb7d3b6d 名称：她的引力 难以抗拒的她（2026）【4K.SDR】【更06集】【剧情/爱情】
+🏷 标签：#家庭关系证明书  #日日剧 #朴世荣 #韩高恩  #quark #uc
 
-迅雷网盘：https://pan.xunlei.com/s/VP9MFdzSSMqrk6ohzKo2AAOxA1?pwd=t7z8 名称：她的引力 难以抗拒的她（2026）【4K.SDR】【更06集】【剧情/爱情】
 
-🏷 标签：#她的引力 #多多影音 #ucquark #baidu #xunlei
+## 她们的罪名
+[2026-12-23 18:17]
 
-📢 频道：@ucquark  防失联 @yydsys
+名称：她们的罪名 (2026) 4K SDR 更至EP15
 
-资源搜索：@yydsysbot
+描述：犯罪心理侧写师李沐玄与刑警白凡联手屡破奇案，办案时李沐玄不断收到神秘信物，逐步找回记忆。保姆陈青萍实为邪教头目，为亡女布局十五年复仇，策划多起命案。最终二人带队捣毁邪教据点，守住法理与人性底线。
 
-反馈合作：@yydsys_bot
+光鸭云盘：https://www.guangyapan.com/s/1982262164325609511_ad5KFI8EdLN_2Dyr
+
+夸克网盘：https://pan.quark.cn/s/4f3a2a17b857 名称：她们的罪名 (2026) 4K SDR 更至EP15
+
+百度网盘：https://pan.baidu.com/s/148Xa3TrPAtdplEVyyfmOrA?pwd=eqjh 名称：她们的罪名（2026）4K S01E01 - E14
+
+百度网盘：https://pan.baidu.com/s/1Q2AnSh9m0_2N5V6Lz8fY0w?pwd=6666 名称：她们的罪名 更14 [2026][4K][悬疑 / 犯罪]
+
+夸克网盘：https://pan.quark.cn/s/8bc94162d2e3 名称：她们的罪名 更14 [2026][4K][悬疑 / 犯罪]
+
+百度网盘：https://pan.baidu.com/s/13w_qC_DQtJU9nFIOele1cA?pwd=yptv 名称：她们的罪名（2026）【4K.HDR.60fps】【更14集】【犯罪/悬疑】
+
+夸克网盘：https://pan.quark.cn/s/fe67eb383d38 名称：她们的罪名（2026）【4K.HDR.60fps】【更14集】【犯罪/悬疑】
+
+迅雷网盘：https://pan.xunlei.com/s/VP9LGsIUiYxJtPMf2IFXo-RfA1?pwd=dg2r 名称：她们的罪名（2026）【4K.HDR.60fps】【更14集】【犯罪/悬疑】
+
+📁 大小：6.4G
+
+🏷 标签：#她们的罪名 (2026) #悬疑 #剧情
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
