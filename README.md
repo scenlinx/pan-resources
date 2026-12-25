@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1316</td><td align="center">2026-12-25</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1359</td><td align="center">2026-12-26</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
 <tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">287</td><td align="center">2026-12-25</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">553</td><td align="center">2026-12-25</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">566</td><td align="center">2026-12-26</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">6</td><td align="center">2026-12-22</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
 <tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">58</td><td align="center">2026-12-25</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">23</td><td align="center">2026-12-25</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
 <tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">159</td><td align="center">2026-12-25</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">676</td><td align="center">2026-12-25</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">682</td><td align="center">2026-12-26</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">10</td><td align="center">2026-12-25</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,310 +24,224 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 沧元图
-[2026-12-25 23:45]
+## 天赋
+[2026-12-26 03:21]
 
-名称：沧元图 第三季 妖圣降临番外篇 4K SDR 高码率 更至 EP109集
+名称：天赋(2026)【更06集】【NF.1080p】【内封简繁英】【奇幻/运动】【金宇彬/徐恩秀】
 
-ㅤ
+描述：陷入低谷的教练（金宇彬 饰）意外获得特殊能力，拥有了精准预测棒球的天赋，于是他接下重任，率领一支战绩惨淡的高中球队逆袭夺胜。 该剧改编自同名网漫。
 
-描述：沧元界妖邪作乱，人族饱受摧残，主角孟川自小立下为母复仇的誓言，以镜湖道院为起点，凭借坚毅无畏的心志与利落果决的刀法身手，惩处奸恶，溃灭妖族，登顶四大道院，名满东宁府，拜上元初山，成就一代神魔。
+夸克网盘：https://pan.quark.cn/s/8bc9409bcd0c
 
-ㅤ
+百度网盘：https://pan.baidu.com/s/1r4-xEyURuyYy4buJhRDYBg?pwd=Yu88
 
-夸克网盘：https://pan.quark.cn/s/abc71bf5318a
+迅雷网盘：https://pan.xunlei.com/s/VP96xbY0tV0v4u0mhvhQQ3tZA1?pwd=iyxf
 
-百度网盘：https://pan.baidu.com/s/1KjH2RPbxpY8YUItIXgSf7A?pwd=9527
+📁 大小：2GB/集
 
-UC网盘：https://drive.uc.cn/s/7a61b51f4fd44
+🏷 标签：#天赋
 
-迅雷网盘：https://pan.xunlei.com/s/VP2uqu3mmF_leaEvihi4adeVA1?pwd=isjk
 
-🏷 标签：#沧元图 #多多影音 #ucquark #baidu #xunlei[
+## 神之珠
+[2026-12-26 03:18]
 
-📢 频道：@ucquark  防失联 @yydsys
+名称：神之珠(2026)【更06集】【WEB-DL.1080p】【中文字幕】【奇幻/古装】【安普贤/李星明】
 
-资源搜索：@yydsysbot
+描述：讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事。
 
-版权合作：@yydsys_bot
+夸克网盘：https://pan.quark.cn/s/1df3b1532e11
 
+百度网盘：https://pan.baidu.com/s/1gqA28AUOohy_2MfK5mapZQ?pwd=Yu88
 
-## 心诉
-[2026-12-25 23:34]
+迅雷网盘：https://pan.xunlei.com/s/VP97emrJ4Xzsa8flfEaCUccxA1?pwd=ps9u
 
-名称：心诉(2026)【更18集】【4K.SDR】【内嵌简中】【剧情/悬疑】【孙千/王阳】
+📁 大小：4.5GB/集
 
-描述：冷静理智的检察官徐如林在一次庭审中重逢了昔日徒弟罗迅，已经身为律师的罗迅与师父针锋相对，成了一对知己知彼的敌手。 三年前因一桩旧案，罗迅离开检察院。她再次归来带着一个清晰的目标：打败徐如林。而徐如林坦然接招，二人屡屡交手。 随着再遇与对垒，罗迅逐渐意识到徐如林的良苦用心，二人对峙的尖刺被软化，误会逐渐消融。徐如林看到了罗迅的成长，也被她的光芒温暖，二人互相治愈，彼此改变，在不同的阵营里，共同守护了内心的正义。
+🏷 标签：#神之珠 #1080p #奇幻
 
-夸克网盘：https://pan.quark.cn/s/e231ea2ad729
 
-百度网盘：https://pan.baidu.com/s/1sIThprNilAqO60PGT2hL1w?pwd=yu88
+## 好搭档2
+[2026-12-26 03:14]
 
-迅雷网盘：https://pan.xunlei.com/s/VP98EvqeqUfN6PAuF8mxodARA1?pwd=7vyn
+名称：好搭档2/好搭档 第二季(2026)【更11集】【1080p】【内嵌简中】【张娜拉/金惠奫】【附第一季】
 
-光鸭云盘：https://www.guangyapan.com/s/1982844313282510924_aeWw8Ru726g3wcPx
+描述：一场离婚官司，两种办案哲学。 经验老到的资深律师（张娜拉 饰）VS热血直率的律政新人（金惠奫 饰），当资深经验遇上全新观点，面对复杂的人性与情感，谁又能真正说服谁？
 
-百度网盘：https://pan.baidu.com/s/1WvGMiT3EspRE-08lMz62MQ?pwd=bxdx 名称：心诉 (2026)   4K HDR内嵌中字至18
+夸克网盘：https://pan.quark.cn/s/3acac9ebdb50
 
-夸克网盘：https://pan.quark.cn/s/b3e3e37a4844 名称：心诉 (2026)   4K HDR内嵌中字至18
+百度网盘：https://pan.baidu.com/s/1pismPClI3JMu4i1DEUeVUQ?pwd=Yu88
 
-夸克网盘：https://pan.quark.cn/s/93531ffbd1b3 名称：心诉 (2026) 4K HDR EDR DV杜比视界 高码率 50帧 10Bit DDP5.1+AAC5.1 中字【3GB/集】更18集，王阳/孙千
+📁 大小：1.4GB/集
 
-百度网盘：https://pan.baidu.com/s/1-eV3zfWByh7-7ARxjtJg0g?pwd=Qiye 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第18集
+🏷 标签：好搭档
 
-夸克网盘：https://pan.quark.cn/s/3ca2233af0ef 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第18集
 
-光鸭云盘：https://www.guangyapan.com/s/1981004642876780560_aeWYeSwV3ZOZlzEy 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第18集
+## 朝九晚六
+[2026-12-26 03:14]
 
-百度网盘：https://pan.baidu.com/s/1O-5oPxuNLfAt7u-I1hKa5g?pwd=xcsp 名称：心诉（2026）4K 60FPS S01E01 - E18
+名称：朝九晚六(2026)【更10集】【1080p】【内嵌简韩双语字幕】【剧情/犯罪】【朴敏英/高洙】
 
-百度网盘：https://pan.baidu.com/s/1nzClzFdwZkMKUWLzTFMT2A?pwd=yptv 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更18集】【剧情/悬疑】【王阳/孙千】
+描述：讲述一名长久埋首于工作而忽略爱情的女人，在遇到一名温柔体贴的男人后开始学习如何去爱，彼此在职场与生活中共同成长的故事。 该剧改编自2021年华语剧集《理智派生活》。
 
-夸克网盘：https://pan.quark.cn/s/183435a1acfe 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更18集】【剧情/悬疑】【王阳/孙千】
+夸克网盘：https://pan.quark.cn/s/161e93e1cfda
 
-迅雷网盘：https://pan.xunlei.com/s/VP98DXKypnl60bkyawISTZcpA1?pwd=h87k 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更18集】【剧情/悬疑】【王阳/孙千】
+百度网盘：https://pan.baidu.com/s/1LW6yLuOcFIzJPnpbMVVwKA?pwd=Yu88
 
-百度网盘：https://pan.baidu.com/s/1hGX9sEvd7nGw0PSkh3i7lQ?pwd=1111 名称：心诉 (2026) [WEB-4K] [国语中字] [更至18集]
+📁 大小：1.4GB/集
 
-夸克网盘：https://pan.quark.cn/s/49c82317b406 名称：心诉 (2026) [WEB-4K] [国语中字] [更至18集]
+🏷 标签：朝九晚六
 
-迅雷网盘：https://pan.xunlei.com/s/VP97zbQcqr0a6Erq7_-hhHMFA1?pwd=58gg 名称：心诉 (2026) [WEB-4K] [国语中字] [更至18集]
 
-光鸭云盘：https://www.guangyapan.com/s/1983162493045751849_aeWiyJwocgzRgCVm 名称：心诉 (2026) [WEB-4K] [国语中字] [更至18集]
+## 代考风暴
+[2026-12-26 03:10]
 
-夸克网盘：https://pan.quark.cn/s/8c47fde11e8b 名称：心诉 (2026) 4K HDR EDR DV杜比视界 高码率 50帧 10Bit DDP5.1+AAC5.1 中字【3GB/集】更18集，王阳/孙千
+名称：代考风暴(2026)【10集全】【WEB-DL.1080p】【内封简繁英】【惊悚/犯罪】
 
-百度网盘：https://pan.baidu.com/s/16c_TzkirDjdc-vaUk5kq8A?pwd=6666 名称：心诉 更16 [2026][4K][剧情 /悬疑]
+描述：该剧以韩国大学入学考试为背景，讲述一名江南私立名门高中“正庆高中”的全校第一名兼低收入层特别奖学金获得者，因遭到掌握自己弱点的恐吓犯威胁，从而被迫代替他人参加高考。在人生攸关的关键时刻，各自身处的匮乏与欲望互相碰撞，进而引发充满欺骗、背叛与心理博弈的生存高考大战。
 
-夸克网盘：https://pan.quark.cn/s/4418f106f782 名称：心诉 更16 [2026][4K][剧情 /悬疑]
+夸克网盘：https://pan.quark.cn/s/458a759571d0
 
-📁 大小：1.7GB/集
+百度网盘：https://pan.baidu.com/s/1WekNm8GRPe6YazWB5xz8kA?pwd=Yu88
 
-🏷 标签：#心诉 #内嵌简中 #剧情 #悬疑 #孙千 #王阳 #quark #baidu #xunlei #guangyapan
+迅雷网盘：https://pan.xunlei.com/s/VP78Ksz11r6Qo02FKNCtgZfwA1?pwd=rnhm
 
+光鸭云盘：https://www.guangyapan.com/s/1972008893079572501_aeWw8Ru726g3wcPx
 
-## 重案六组消失的警号
-[2026-12-25 23:32]
+📁 大小：13.9GB
 
-名称：重案六组：消失的警号 (2026) 4K HDR 高码率 DDP5.1+AAC2.0 中字【1.9GB/集】全26集，张一山/李沐宸
+🏷 标签：#代考风暴 #1080p #惊悚 #犯罪
 
-描述： 九十年代初，东安市，重案六组成立前夕。省厅刑警曾克强因专案调入地方重案组，接手牺牲的战友刘华生前未竟的调查。大曾背负误解，一面融入新团队，一面暗中追查真相。东安市的犯罪势力暗流涌动，赵氏集团少东家赵彬以采砂船走私起家，贿赂官员，暴力垄断，为掩盖罪行接连杀害知情人。大曾以卧底姿态周旋，季洁以正面突破反制对方挑衅。在与赵氏集团周旋的过程中，六组成员接连并肩破获了连环爆炸复仇案，河道碎尸烹煮案，矿难骗保诈尸案，仙人跳杀人案，幽灵船惨案，神秘美女公路劫车案等奇案。
 
-夸克网盘：https://pan.quark.cn/s/30103ba61947
+## 妈妈发疯了
+[2026-12-26 02:53]
 
-📁 大小：1.9GB/集
+名称：妈妈发疯了（2026）1080P 简中字幕 更新64集
 
-🏷 标签：#重案六组：消失的警号  #剧情 #犯罪
+描述：讲述了一位为家人奉献一生的母亲（金熙贞 饰）决定开启独立人生，与她那群不断闯祸、“如同仇人般”的孩子们之间发生的激烈冲突与搞笑日常。
 
+链接：
 
-## 甜豌豆
-[2026-12-25 23:32]
+夸克网盘：https://pan.quark.cn/s/d63027b53b46
 
-名称：甜豌豆 第二季（2026）4K HLG S02全 杜比全景声 内封简繁
+UC网盘：https://drive.uc.cn/s/69a871fe50334
 
-描述：本季Rhiannon将“回来复仇，她的杀人秘密继续膨胀，她也变得前所未有地扭曲”。
+📁 大小：1GB/一集
 
-夸克网盘：https://pan.quark.cn/s/e7c8022968fc
+🏷 标签：#妈妈发疯了 #日日剧 #郑敏儿 #董夏  #quark #uc
 
-百度网盘：https://pan.baidu.com/s/1Tj7Ta39jfhH3LfKK9lWrxg?pwd=6666 名称：甜豌豆 第二季  全6集 [2026][英剧][内附第一季]
 
-夸克网盘：https://pan.quark.cn/s/7956941745c5 名称：甜豌豆 第二季  全6集 [2026][英剧][内附第一季]
+## 欲望的陷阱
+[2026-12-26 02:51]
 
-📁 大小：31GB
+名称：欲望的陷阱（2026）1080P 简中字幕 更新86集
 
-🏷 标签：#剧情 #甜豌豆
+描述：剧集讲述遭诬陷杀人而人生被夺走的女人，对抗巨大的欲望，并复原人生的复仇剧
 
+链接：
 
-## 什么意思夫妇
-[2026-12-25 23:30]
+夸克网盘：https://pan.quark.cn/s/99df1d3749d6
 
-名称：什么意思夫妇 (2026) 4K HDR SDR DV杜比视界 高码率 DTS5.1+DDP5.1+HiFi 中字【共61GB】小沈阳/魏翔
+UC网盘：https://drive.uc.cn/s/297ead31568a4
 
-描述： 同在一个屋檐下，日子却过得没滋没味。沈默（小沈阳 饰）和尤天意（沈春阳 饰）这对老夫老妻，究竟是怎么硬生生把N年婚姻，熬成了“对抗路”上的极限拉扯？！！！ 章盖了！表填了！离婚申请递交了！曾经的感情耗成了寡淡的白开水，沟通基本靠吼，相处不得不苟，一把同花顺眼看要打成稀巴烂，不如痛痛快快各自清闲。 前脚刚要潇洒转头，谁料后脚一场奇葩意外猝不及防地兜头砸下，硬生生把两人又给原地“焊死”！ 乏善可陈的日子突然脱了轨，啼笑皆非的状况接踵而来，两人被迫在这场荒诞闹剧中重新审视彼此，也再次爆发出那句经典的灵魂拷问：“你到底什么意思？”“我没什么意思！”——这场离谱的遭遇，究竟能不能让这段婚姻焕发出点儿新...又名： Mr. & Mrs. Pardon
+光鸭云盘：https://www.guangyapan.com/s/1957278978024841256_ad5KFI8EdLN_2Dyr 名称：欲望的陷阱 (2026) 【更85集】【WEB-DL.1080p】【内封简中】【剧情/犯罪】
 
-夸克网盘：https://pan.quark.cn/s/71ebb40e3b96
+夸克网盘：https://pan.quark.cn/s/59d54616745d 名称：欲望的陷阱(2026)【更85集】【WEB-DL.1080p】【内封简中】【剧情/犯罪】
 
-📁 大小：共61GB
+百度网盘：https://pan.baidu.com/s/1GVAczDFpd0BYq5DNImOtZA?pwd=Yu66 名称：欲望的陷阱(2026)【更85集】【WEB-DL.1080p】【内封简中】【剧情/犯罪】
 
-🏷 标签：#什么意思夫妇  #喜剧 #家庭
+迅雷网盘：https://pan.xunlei.com/s/VP0kO-C-Yhd16vc9o7Zo33whA1?pwd=npyr 名称：欲望的陷阱(2026)【更85集】【WEB-DL.1080p】【内封简中】【剧情/犯罪】
 
+📁 大小：540MB
 
-## 斗罗大陆2绝世唐门4K更新至185集
-[2026-12-25 23:27]
+🏷 标签：#欲望的陷阱 #日日剧 #张瑞希 #全惠媛  #quark #uc
 
-名称：斗罗大陆2：绝世唐门【4K】更新至185集
 
-描述：【附 斗罗1全系列4K】
+## 帝心难藏
+[2026-12-26 02:20]
 
-这里没有魔法，没有斗气，没有武术，却有武魂。唐门创立万年之后的斗罗大陆上，唐门式微。一代天骄横空出世，新一代史莱克七怪能否重振唐门，谱写一曲绝世唐门之歌?百万年魂兽，手握日月摘星辰的死灵圣法神，导致唐门衰落的全新魂导器体系。一切的神奇都将一一展现。唐门暗器能否重振雄风，唐门能否重现辉煌~
+名称：帝心难藏（2026）4K HDR 更新至08集
 
-夸克网盘：https://pan.quark.cn/s/5b951e85a890
+描述：妖妃苏清清意外听见暴君萧祁的心声，却没想到自己的心声也被萧祁听见！一个表面乖巧、内心疯狂吐槽，一个表面冷酷、心里另有盘算。两人凭借双向读心斗后宫、破阴谋，携手改写注定的结局，玩转荒诞后宫。
 
-百度网盘：https://pan.baidu.com/s/1-Fx49Yzg94CLjYQC6P-X5A?pwd=9527
+夸克网盘：https://pan.quark.cn/s/f816ebeb25fb
 
-迅雷网盘：https://pan.xunlei.com/s/VP9hnVdL217SJU-Owr4Q6zBqA1?pwd=yjeb
+百度网盘：https://pan.baidu.com/s/1BpT2mK330J7_1bcTFgTHHg?pwd=9527
 
-UC网盘：https://drive.uc.cn/s/f6d4b05aa1614
+迅雷网盘：https://pan.xunlei.com/s/VP9d0kmYMSGvS2sWwy1ElkpJA1?pwd=jecd
 
-🏷 标签：#斗罗大陆 #绝世唐门 #多多影音  #ucquark
-
-资源搜索：@yydsysbot
-
-反馈合作：@yydsys_bot
-
-
-## 警是个大佬
-[2026-12-25 23:26]
-
-名称：警是个大佬(2026)【更10集】【WEB-DL.1080p】【内封简繁英】【奇幻/喜剧】
-
-描述：社團大佬高天遭伏擊重傷昏迷，靈魂意外附身於交通警許家佑。家佑輾轉成為臥底潛入社團，黑白雙雄為調查高天遇襲秘密、保護高天之女高方廷而合作，未料方廷對家佑萌生愛意……高天本望兒子高方杰接任話事人，方杰卻圖謀弒父並嫁禍家佑，方廷為穩住社團、挽救家人，被迫入局周旋。隨着母親離世的真相浮面，方廷似被仇恨侵蝕，逐步走向黑暗深淵。高天決心聯同家佑撥亂反正，要阻止真兇作惡，對方廷展開救贖，縱耗盡能量也在所不惜……
-
-夸克网盘：https://pan.quark.cn/s/dc36ec46aed4
-
-百度网盘：https://pan.baidu.com/s/1tqCN0YHM2AadMK4d8Nyplg?pwd=Yu88
-
-迅雷网盘：https://pan.xunlei.com/s/VP98ijgSRP88Qky-zIXSszQWA1?pwd=tisj
-
-光鸭云盘：https://www.guangyapan.com/s/1983465742558740544_aeWw8Ru726g3wcPx
-
-百度网盘：https://pan.baidu.com/s/1-gILrXwjSDCToazvqr8AvQ?pwd=NcfC 名称：警是个大佬 (2026) S01E01-E10 1080P 粤语音轨 简繁英字幕
-
-夸克网盘：https://pan.quark.cn/s/cada9eda531c 名称：警是个大佬 (2026) S01E01-E10 1080P 粤语音轨 简繁英字幕
-
-UC网盘：https://drive.uc.cn/s/8068fbf342664 名称：警是个大佬 (2026)  4K 国粤双语 更新至10集
-
-百度网盘：https://pan.baidu.com/s/1tE4Hc3a7fx0ggpqcFF5RCw?pwd=9527 名称：警是个大佬 (2026)  4K 国粤双语 更新至10集
-
-夸克网盘：https://pan.quark.cn/s/12301f6b35e0 名称：警是个大佬 (2026)  4K 国粤双语 更新至10集
-
-迅雷网盘：https://pan.xunlei.com/s/VP98I0lA98GTr0uCC8hbcCkkA1?pwd=8nre 名称：警是个大佬 (2026)  4K 国粤双语 更新至10集
-
-百度网盘：https://pan.baidu.com/s/1w8cJAwYD6-3kPOqv_n1acQ?pwd=6666 名称：警是个大佬 更09 [2026][4K][国/粤][喜剧 / 奇幻]
-
-夸克网盘：https://pan.quark.cn/s/7500b556725d 名称：警是个大佬 更09 [2026][4K][国/粤][喜剧 / 奇幻]
-
-百度网盘：https://pan.baidu.com/s/1h6Suh6xMsUbDjtDwU6QdCg?pwd=yptv 名称：警是个大佬 警是個大佬（2026）【1080p.SDR】【内封简中】【更09集】【喜剧/奇幻】【罗子溢/林盛斌】
-
-夸克网盘：https://pan.quark.cn/s/463b443539dc 名称：警是个大佬 警是個大佬（2026）【1080p.SDR】【内封简中】【更09集】【喜剧/奇幻】【罗子溢/林盛斌】
-
-迅雷网盘：https://pan.xunlei.com/s/VP8zWzKq2y7Ep3SW7eF8DciqA1?pwd=i3sk 名称：警是个大佬 警是個大佬（2026）【1080p.SDR】【内封简中】【更09集】【喜剧/奇幻】【罗子溢/林盛斌】
-
-📁 大小：1.2GB/集
-
-🏷 标签：#警是个大佬
-
-
-## 哈利波特
-[2026-12-25 23:17]
-
-名称：哈利·波特/哈利波特 (2026)【更02集】【4K.高码率】【内封简繁英】【杜比全景声】
-
-描述：孤儿哈利·波特在11岁生日那天，收到一封来自霍格沃茨魔法学校的入学通知书，才得知自己是著名的“那个活下来的男孩”——曾幸存于黑魔头伏地魔的致命袭击。踏入霍格沃茨后，他结识了忠诚温暖的罗恩·韦斯莱和聪慧机警的赫敏·格兰杰，三人成为坚不可摧的朋友，也共同面对前所未有的挑战。 随着故事推进，哈利渐渐感受到自己在魔法界的特殊地位——不仅是偶然，更是一种责任。
-
-夸克网盘：https://pan.quark.cn/s/8efd7ce19e2c
-
-百度网盘：https://pan.baidu.com/s/11uy5LrupaCPHrvoyC8LPTA?pwd=Yu88
-
-迅雷网盘：https://pan.xunlei.com/s/VP9g_wGW23HX06cBYsspKPVtA1?pwd=viqc
-
-光鸭云盘：https://www.guangyapan.com/s/1983577774083928153_aeWw8Ru726g3wcPx
-
-夸克网盘：https://pan.quark.cn/s/3d1e9521c789 名称：哈利·波特 (2026) HMAX 1080P & 4K SDR / DV&HDR S01E01-S01E02 内封简中
-
-光鸭云盘：https://www.guangyapan.com/s/1983496239183740936_ad5KFI8EdLN_2Dyr 名称：哈利·波特 (2026) HMAX 1080P & 4K SDR / DV&HDR S01E01-S01E02 内封简中
-
-百度网盘：https://pan.baidu.com/s/1VzEkdmcb5kcvhFIeGZXycQ?pwd=686j 名称：哈利波特 (2026) S01E01-E02 1080P+4K DV&HDR 内封简繁英字幕
-
-夸克网盘：https://pan.quark.cn/s/898af658e6bb 名称：哈利波特 (2026) S01E01-E02 1080P+4K DV&HDR 内封简繁英字幕
-
-📁 大小：3.4GB/集
-
-🏷 标签：#哈利波特 #4K #高码率 #杜比全景声
-
-
-## 哈利波特与魔法石
-[2026-12-25 23:15]
-
-名称：哈利·波特与魔法石/哈利·波特 (2026)【更02集】【4K.高码率】【内封简繁英】【杜比全景声】
-
-描述：孤儿哈利·波特在11岁生日那天，收到一封来自霍格沃茨魔法学校的入学通知书，才得知自己是著名的“那个活下来的男孩”——曾幸存于黑魔头伏地魔的致命袭击。踏入霍格沃茨后，他结识了忠诚温暖的罗恩·韦斯莱和聪慧机警的赫敏·格兰杰，三人成为坚不可摧的朋友，也共同面对前所未有的挑战。 随着故事推进，哈利渐渐感受到自己在魔法界的特殊地位——不仅是偶然，更是一种责任。霍格沃茨的师资阵容星光熠熠：校长邓布利多、神秘严厉的斯内普教授、坚毅的麦格教授、忠诚的卡鲁斯·海格，以及神秘幽默的魁若教授、阴险的监护人菲尔奇等人各具魅力，共同构筑了一个生动又复杂的魔法世界。 该剧改编自J·K·罗琳的同名畅销小说。
-
-夸克网盘：https://pan.quark.cn/s/8efd7ce19e2c
-
-百度网盘：https://pan.baidu.com/s/11uy5LrupaCPHrvoyC8LPTA?pwd=Yu88
-
-迅雷网盘：https://pan.xunlei.com/s/VP9g_wGW23HX06cBYsspKPVtA1?pwd=viqc
-
-光鸭云盘：https://www.guangyapan.com/s/1983577774083928153_aeWw8Ru726g3wcPx
-
-夸克网盘：https://pan.quark.cn/s/94d6464c35ef 名称：哈利·波特与魔法石（2026）NOWTV 4K HLG版本
-
-百度网盘：https://pan.baidu.com/s/1DYcgtnrAp-pvAoM-cZKMKA?pwd=Qiye 名称：哈利·波特与魔法石(2026) 4k HDR WEB-DL.DoVi 2160p 杜比视界 简繁字幕 第2集
-
-夸克网盘：https://pan.quark.cn/s/9d2d4da2dafa 名称：哈利·波特与魔法石(2026) 4k HDR WEB-DL.DoVi 2160p 杜比视界 简繁字幕 第2集
-
-光鸭云盘：https://www.guangyapan.com/s/1983486690620010531_aeWYeSwV3ZOZlzEy 名称：哈利·波特与魔法石(2026) 4k HDR WEB-DL.DoVi 2160p 杜比视界 简繁字幕 第2集
-
-夸克网盘：https://pan.quark.cn/s/1d7cd4776c12 名称：哈利波特与魔法石 哈利波特  Harry Potter and the Philosopher's Stone (2026) 【更02集】【4K】【内封简繁】【美剧】
-
-夸克网盘：https://pan.quark.cn/s/fed2db99bb00 名称：哈利·波特与魔法石 (2026) 4K SDR HDR DV杜比视界 高码率 DDP5.1 内封简繁多国字幕 更02集
-
-夸克网盘：https://pan.quark.cn/s/005be986adb7 名称：哈利·波特与魔法石 (2026) 4K.内封简中.首更2集
-
-百度网盘：https://pan.baidu.com/s/1cExFMdtk-iB1lpTn4gqLtw?pwd=398z 名称：哈利·波特与魔法石/哈利·波特 (2026)【更02集】【4K.高码率】【内封简繁】【3G/集】【已刮削!】【共6.1G】
-
-夸克网盘：https://pan.quark.cn/s/714c7e7100e0 名称：哈利·波特与魔法石/哈利·波特 (2026)【更02集】【4K.高码率】【内封简繁】【3G/集】【已刮削!】【共6.1G】
-
-迅雷网盘：https://pan.xunlei.com/s/VP9gcYPtBhcUJTONVhRh35s8A1?pwd=ujer 名称：哈利·波特与魔法石/哈利·波特 (2026)【更02集】【4K.高码率】【内封简繁】【3G/集】【已刮削!】【共6.1G】
-
-夸克网盘：https://pan.quark.cn/s/28164850c5ca 名称：哈利·波特与魔法石 Harry Potter and the Philosopher's Stone (2026)
-
-百度网盘：https://pan.baidu.com/s/1BFe9JHKPP8pL0txcJ2-52g?pwd=1111 名称：哈利·波特与魔法石 Harry Potter and the Philosopher's Stone (2026) [WEB-4K] [DV&HDR] [内封多国字幕] [更至2集]
-
-夸克网盘：https://pan.quark.cn/s/44f768e5ad00 名称：哈利·波特与魔法石 Harry Potter and the Philosopher's Stone (2026) [WEB-4K] [DV&HDR] [内封多国字幕] [更至2集]
-
-迅雷网盘：https://pan.xunlei.com/s/VP9gPJ3VA2UIGsUxka16kW3aA1?pwd=ze9d 名称：哈利·波特与魔法石 Harry Potter and the Philosopher's Stone (2026) [WEB-4K] [DV&HDR] [内封多国字幕] [更至2集]
-
-光鸭云盘：https://www.guangyapan.com/s/1983483700781715465_aeWiyJwocgzRgCVm 名称：哈利·波特与魔法石 Harry Potter and the Philosopher's Stone (2026) [WEB-4K] [DV&HDR] [内封多国字幕] [更至2集]
-
-夸克网盘：https://pan.quark.cn/s/f1fe06e454b2 名称：哈利·波特与魔法石（2026）4K DV&HDR S01E01 - E02 杜比全景声 内封简繁
-
-📁 大小：3.4GB/集
-
-🏷 标签：哈利波特
-
-
-## 火旺
-[2026-12-25 23:12]
-
-名称：火旺 2026 4K 更新至06集
-
-描述：改编自另类修仙小说《道诡异仙》。诡异的天道，异常的仙佛，是真？是假？ 陷入迷惘的李火旺无法分辨。
-
-夸克网盘：https://pan.quark.cn/s/b5bdf8cb5782
-
-百度网盘：https://pan.baidu.com/s/1nR0_XCv6LPer5UdV0OAz0w?pwd=9527
-
-迅雷网盘：https://pan.xunlei.com/s/VP9hjXyYn3scc3v0rQlwVGMQA1?pwd=g36q
-
-UC网盘：https://drive.uc.cn/s/57572b5cbd414
-
-夸克网盘：https://pan.quark.cn/s/8d1b1b7662a6 名称：火旺 (2026) 4K.更新至6集
-
-百度网盘：https://pan.baidu.com/s/1ftCJwZkXmFsq9kYbTBBlOg?pwd=Qiye 名称：火旺(2026) 4K Tencent WEB-DL.SDR 2160p 简体字幕 第6集
-
-夸克网盘：https://pan.quark.cn/s/5e46071d5dc4 名称：火旺(2026) 4K Tencent WEB-DL.SDR 2160p 简体字幕 第6集
-
-光鸭云盘：https://www.guangyapan.com/s/1976274688715431999_aeWYeSwV3ZOZlzEy 名称：火旺(2026) 4K Tencent WEB-DL.SDR 2160p 简体字幕 第6集
-
-🏷 标签：#火旺 #多多影音 #ucquark #baidu #xunlei[
+🏷 标签：#帝心难藏 #多多影音 #ucquark #baidu #xunlei
 
 📢 频道：@ucquark  防失联 @yydsys
 
 资源搜索：@yydsysbot
 
 反馈合作：@yydsys_bot
+
+
+## 八尾
+[2026-12-26 02:16]
+
+名称：八尾（2026）4K SDR 更新至11集
+
+描述：八尾灵猫，一尾抵一命，得战神琉华相救，约定相伴。琉华战邪魔陨落，八尾误以为被弃，由爱生恨，集其仙髓欲报复。八千年后寻到转世庄南衣，收徒相依。邪魔再临，二人卷入劫难。
+
+夸克网盘：https://pan.quark.cn/s/c7e6e1e399b6
+
+百度网盘：https://pan.baidu.com/s/1_ysn3OVBySgqC8nk8Lu1iQ?pwd=9527
+
+迅雷网盘：https://pan.xunlei.com/s/VP9d-PrvDgNCvxK0j-sAJJ0YA1?pwd=t3dy
+
+百度网盘：https://pan.baidu.com/s/1AZ-zPBVaXF0iiPHBHFCbxg?pwd=Yu88 名称：八尾(2026)【更11集】【4K.SDR】【内嵌简中】【奇幻/古装】
+
+夸克网盘：https://pan.quark.cn/s/423ae02c8057 名称：八尾(2026)【更11集】【4K.SDR】【内嵌简中】【奇幻/古装】
+
+迅雷网盘：https://pan.xunlei.com/s/VP9i6yfmbRug_pMKV32M6CBlA1?pwd=8967 名称：八尾(2026)【更11集】【4K.SDR】【内嵌简中】【奇幻/古装】
+
+🏷 标签：#八尾 #多多影音 #ucquark #baidu #xunlei
+
+📢 频道：@ucquark  防失联 @yydsys
+
+资源搜索：@yydsysbot
+
+反馈合作：@yydsys_bot
+
+
+## 明日乐园
+[2026-12-26 02:10]
+
+名称：明日乐园(2026)【更03集】【4K.HDR.Vivid.60FPS】【内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+
+描述：在过分炎热的糟糕夏天，挑战人类生存极限的极端高温在全球范围爆发。林三酒（钟楚曦 饰）在挣扎求生中得知，高温带来基因突变，人类分化成普通人、能够适应高温的进化者和靠攫取高温进化能力而活的异化者。林三酒在险境中觉醒进化能力，与同行的卢泽（敖子逸 饰）、马瑟（张雅钦 饰）成为好友，三人结伴前往绿洲救助站，却在副本中得罪了强大进化者人偶师（尹昉 饰）。人偶师追杀林三酒，意外发现复仇目标潜藏绿洲，林三酒与同伴也因异化者阴谋陷入重重危机。 改编自作家须尾俱全的小说《末日乐园》。
+
+夸克网盘：https://pan.quark.cn/s/2c1628981a4f
+
+百度网盘：https://pan.baidu.com/s/160fz74VFimshss89dBQjqQ?pwd=Yu88
+
+迅雷网盘：https://pan.xunlei.com/s/VP9dj5Q6AqrvQtZP1nNvDi_jA1?pwd=352i
+
+光鸭云盘：https://www.guangyapan.com/s/1983295182704926781_aeWw8Ru726g3wcPx
+
+UC网盘：https://drive.uc.cn/s/90aa40ab1a1b4 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+
+百度网盘：https://pan.baidu.com/s/1WfSC5gtENOmTZggybjSVkw?pwd=8iff 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+
+夸克网盘：https://pan.quark.cn/s/e7555f67acab 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+
+迅雷网盘：https://pan.xunlei.com/s/VP9cua33BhcUJTONVhRdliW1A1?pwd=ib42 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+
+光鸭云盘：https://www.guangyapan.com/s/1983238293271007257_ao--TrOR7sKiY7EK 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+
+百度网盘：https://pan.baidu.com/s/1p-CPeoY3kO1g_S2mZ-jg7g?pwd=Yu88 名称：明日乐园(2026)【更05集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+
+夸克网盘：https://pan.quark.cn/s/c285df99994b 名称：明日乐园(2026)【更05集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+
+迅雷网盘：https://pan.xunlei.com/s/VP9c4noQsIhO3VnlMGOBWcbmA1?pwd=5z3q 名称：明日乐园(2026)【更05集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+
+光鸭云盘：https://www.guangyapan.com/s/1983180497183752235_aeWw8Ru726g3wcPx 名称：明日乐园(2026)【更05集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+
+📁 大小：2.3GB/集
+
+🏷 标签：#明日乐园 #4K #HDR #60FPS #钟楚曦
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
