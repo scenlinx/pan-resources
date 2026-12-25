@@ -8,15 +8,15 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1218</td><td align="center">2026-12-25</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">246</td><td align="center">2026-12-24</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">495</td><td align="center">2026-12-25</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1251</td><td align="center">2026-12-25</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">267</td><td align="center">2026-12-25</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">524</td><td align="center">2026-12-25</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">6</td><td align="center">2026-12-22</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
-<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">54</td><td align="center">2026-12-24</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
+<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">56</td><td align="center">2026-12-25</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">22</td><td align="center">2026-12-24</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
 <tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">159</td><td align="center">2026-12-25</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">625</td><td align="center">2026-12-25</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
-<tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">7</td><td align="center">2026-12-20</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">644</td><td align="center">2026-12-25</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">8</td><td align="center">2026-12-25</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
 ## 综合分类最新收录（前 10 个 · 完整信息）
@@ -24,224 +24,256 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 新聊斋
-[2026-12-25 07:55]
+## 女帝
+[2026-12-25 14:19]
 
-名称：新聊斋 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字【6.3GB/集】更24集，张淼怡/常华森
+名称：女帝 (2026) S01全10集 1080P 内封简繁字幕
 
-描述： 市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《新聊斋》，断阴阳善恶，绘世间百态。 又名： 聊斋新编 / 聊斋
+描述：在熊本生活的高中生立花彩香，因初恋背叛与母亲病逝的双重打击，毅然退学前往大阪与银座的水商贸世界，以美貌、胆识和智略为武器，立誓向践踏自己人生的权贵复仇，一步步登顶成为夜世界“女帝”。
 
-夸克网盘：https://pan.quark.cn/s/23a6e2205248
+链接：
 
-📁 大小：6.3GB/集
+夸克网盘：https://pan.quark.cn/s/3a85053f267b
 
-🏷 标签：#新聊斋  #剧情 #爱情 #奇幻
+百度网盘：https://pan.baidu.com/s/1nwvCmUQtaUgUSxCqLzkCOw?pwd=34dv
 
+📁 大小：5.50 GB
 
-## 此刻的生活
-[2026-12-25 07:54]
-
-名称：此刻的生活 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字【5GB/集】全30集 完结，唐嫣/俞飞鸿/古力娜扎
-
-描述： 根据王欣作品《不理想的妻子》改编。 陈岩和宋河是一对在北京工作生活的夫妻，二人决定贷款买下一套远高于收入的新房，提升全家的生活品质。陈岩坚信人生不能一劳永逸，她要不断努力奋斗挣来更好的生活。她的女性朋友有的遭遇婚姻变故，有的面临新的人生选择，有的事业出现危机，看上去光鲜亮丽的生活其实各有隐情。当新房有可能无法如期交付时，陈岩与宋河也爆发感情危机，昔日美满的生活蒙上了一层阴云。陈岩如梦初醒，她意识到家庭幸福才是人生的真谛。 又名： 不理想的妻子 / Live in This Moment
-
-夸克网盘：https://pan.quark.cn/s/a75e3cc15fc1
-
-百度网盘：https://pan.baidu.com/s/1rIlz3dAcxHrpeXzjNlLvjw?pwd=wg2q 名称：此刻的生活 (2026) 4K 内嵌中字全30完结
-
-夸克网盘：https://pan.quark.cn/s/34707bc250d1 名称：此刻的生活 (2026) 4K 内嵌中字全30完结
-
-📁 大小：5GB/集
-
-🏷 标签：#此刻的生活  #剧情
+🏷 标签：#女帝
 
 
-## 寒夜怪谈
-[2026-12-25 05:24]
+## 冰之城墙
+[2026-12-25 14:16]
 
-名称：寒夜怪谈(2026)【WEB-DL.1080p】【外挂简中】【剧情/奇幻】
+名称：冰之城墙（2026）1080p NF S02E01 - E13 内封简繁
 
-描述：十九世纪的伦敦，刻薄吝啬的埃比尼泽·斯克鲁奇（约翰尼·德普 饰）冷漠自私，眼里只有金钱，对圣诞与人间温情嗤之以鼻。圣诞前夜，三位圣诞鬼魂接连造访，带着他穿梭过去、现在与未来，让他亲眼看见自己冷漠酿成的悲剧，也看清自己死后的凄凉结局。一夜超自然旅程，逼他直面荒芜的人生，抓住最后机会完成自我救赎。
+描述：不擅长与人接触，在自己与他人之间筑起心墙的高中生——冰川小雪。除了青梅竹马的安昙美姬外，她不与任何人来往，过着平静的日子。然而，一个不知为何拼命拉近距离的男生——雨宫凑，出现在了她的面前——？
 
-夸克网盘：https://pan.quark.cn/s/c5a8f247a16a
+夸克网盘：https://pan.quark.cn/s/c4aaaf43d8a5
 
-迅雷网盘：https://pan.xunlei.com/s/VP9ZI9D4k-aqQPU30qsLac-BA1?pwd=tz7z
+📁 大小：1GB
 
-光鸭云盘：https://www.guangyapan.com/s/1982914029623709733_aeWw8Ru726g3wcPx
-
-📁 大小：4.8GB
-
-🏷 标签：#寒夜怪谈 #1080p #奇幻
+🏷 标签：#剧情 #冰之城墙
 
 
-## 明日乐园
-[2026-12-25 04:30]
+## Doubt15年后的复仇
+[2026-12-25 14:00]
 
-名称：明日乐园(2026)【更03集】【4K.HDR.Vivid.60FPS】【内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+名称：Doubt‑15年后的复仇 (2026) S01全13集 1080P SDR 内封简繁字幕
 
-描述：在过分炎热的糟糕夏天，挑战人类生存极限的极端高温在全球范围爆发。林三酒（钟楚曦 饰）在挣扎求生中得知，高温带来基因突变，人类分化成普通人、能够适应高温的进化者和靠攫取高温进化能力而活的异化者。林三酒在险境中觉醒进化能力，与同行的卢泽（敖子逸 饰）、马瑟（张雅钦 饰）成为好友，三人结伴前往绿洲救助站，却在副本中得罪了强大进化者人偶师（尹昉 饰）。人偶师追杀林三酒，意外发现复仇目标潜藏绿洲，林三酒与同伴也因异化者阴谋陷入重重危机。 改编自作家须尾俱全的小说《末日乐园》。
+描述：本剧围绕15年前震惊全日本、却突然销声匿迹的连环杀人犯“蝙蝠”展开的作品。此人神出鬼没，受害者之间毫无关联，且无论运用何种犯罪侧写手法，都无法确定其年龄、性别甚至体格。在所有作案现场，遗体旁都撒有“黑色花瓣”，但凶手的真实身份和作案动机始终不明，案件最终成为悬案。临床心理师安堂枫是“蝙蝠”杀害其父母的受害者遗属之一，她本人也曾被囚禁在黑暗中长达半年。另一方面，她无血缘关系的弟弟奥泽雪路的父亲也被“蝙蝠”所杀，他怀着将凶手绳之以法的强烈愿望，成为一名刑警。奔赴侦查最前线。就在此时，时隔15年，“蝙蝠”的杀人案再次发生。
 
-夸克网盘：https://pan.quark.cn/s/e3fc4f45048b
+夸克网盘：https://pan.quark.cn/s/fc1fcb8e5833
 
-百度网盘：https://pan.baidu.com/s/10nO2pQBbncFmNw9Vb_b5pg?pwd=Yu88
+百度网盘：https://pan.baidu.com/s/1F1vwvy76cyu-u7fAQzOi1g?pwd=1314
 
-迅雷网盘：https://pan.xunlei.com/s/VP9dj5Q6AqrvQtZP1nNvDi_jA1?pwd=352i
+📁 大小：12.40 GB
 
-光鸭云盘：https://www.guangyapan.com/s/1983295182704926781_aeWw8Ru726g3wcPx
+🏷 标签：#Doubt15年后的复仇 #悬疑 #内封简繁字幕 #quark #baidu
 
-📁 大小：2.3GB/集
 
-🏷 标签：#明日乐园
+## 夸克网盘https
+[2026-12-25 13:23]
+
+名称：夸克网盘：https://pan.quark.cn/s/a93ddde985c8
+
+夸克网盘：https://pan.quark.cn/s/afe805831fb2
+
+夸克网盘：https://pan.quark.cn/s/1ee10335d153
+
+夸克网盘：https://pan.quark.cn/s/2f055c9f19d3
+
+夸克网盘：https://pan.quark.cn/s/23a9e54d3220
+
+夸克网盘：https://pan.quark.cn/s/66f72fbbd109
+
+夸克网盘：https://pan.quark.cn/s/af3bbbef953a
+
+夸克网盘：https://pan.quark.cn/s/131052c2d29c 名称：夸克网盘：https://pan.quark.cn/s/ae3b0ee485e5
+
+夸克网盘：https://pan.quark.cn/s/13d88ebafe0c 名称：夸克网盘：https://pan.quark.cn/s/ae3b0ee485e5
+
+夸克网盘：https://pan.quark.cn/s/1cedddc6b47e 名称：夸克网盘：https://pan.quark.cn/s/ae3b0ee485e5
+
+夸克网盘：https://pan.quark.cn/s/3c2fc36591ea 名称：夸克网盘：https://pan.quark.cn/s/ae3b0ee485e5
+
+名称：夸克网盘：https://pan.quark.cn/s/ae3b0ee485e5 名称：夸克网盘：https://pan.quark.cn/s/ae3b0ee485e5
+
+夸克网盘：https://pan.quark.cn/s/ae7888c6a283 名称：夸克网盘：https://pan.quark.cn/s/ae3b0ee485e5
+
+夸克网盘：https://pan.quark.cn/s/e96fed22c2de 名称：夸克网盘：https://pan.quark.cn/s/ae3b0ee485e5
+
+夸克网盘：https://pan.quark.cn/s/219c217eb527 名称：夸克网盘：https://pan.quark.cn/s/5edbb211cf24
+
+夸克网盘：https://pan.quark.cn/s/36ecf43174a5 名称：夸克网盘：https://pan.quark.cn/s/5edbb211cf24
+
+夸克网盘：https://pan.quark.cn/s/44ed73b81795 名称：夸克网盘：https://pan.quark.cn/s/5edbb211cf24
+
+名称：夸克网盘：https://pan.quark.cn/s/5edbb211cf24 名称：夸克网盘：https://pan.quark.cn/s/5edbb211cf24
+
+夸克网盘：https://pan.quark.cn/s/c2c359d203fb 名称：夸克网盘：https://pan.quark.cn/s/5edbb211cf24
+
+夸克网盘：https://pan.quark.cn/s/ebeef867789f 名称：夸克网盘：https://pan.quark.cn/s/5edbb211cf24
+
+夸克网盘：https://pan.quark.cn/s/6241dc88d127 名称：夸克网盘：https://pan.quark.cn/s/e49f8a6699e4
+
+夸克网盘：https://pan.quark.cn/s/649adcce9a98 名称：夸克网盘：https://pan.quark.cn/s/e49f8a6699e4
+
+夸克网盘：https://pan.quark.cn/s/923a5f47c5c3 名称：夸克网盘：https://pan.quark.cn/s/e49f8a6699e4
+
+夸克网盘：https://pan.quark.cn/s/a49e9ccd46ea 名称：夸克网盘：https://pan.quark.cn/s/e49f8a6699e4
+
+夸克网盘：https://pan.quark.cn/s/c53208a2217c 名称：夸克网盘：https://pan.quark.cn/s/e49f8a6699e4
+
+名称：夸克网盘：https://pan.quark.cn/s/e49f8a6699e4 名称：夸克网盘：https://pan.quark.cn/s/e49f8a6699e4
+
+夸克网盘：https://pan.quark.cn/s/fad18b5f935d 名称：夸克网盘：https://pan.quark.cn/s/e49f8a6699e4
+
+KK #小初高 初中
+
+https://weibo.com/7957618872/RxzfkitKD
+
+
+## 隐瞒之事
+[2026-12-25 13:12]
+
+名称：隐瞒之事（2026）4K 60FPS S01E01 - E14
+
+描述：池澜（杨子姗 饰）是鹭岛市刑警支队一名优秀的女刑警，与丈夫杜现（陈晓 饰）结婚十年，组成幸福的家庭。在恩爱的生活表面下，丈夫却是在用假身份掩盖自己的过往。但多年来池澜毫无保留的爱和信任，照亮了杜现本性中的善良。通过池澜不懈的追查和保护，杜现在隐瞒和坦白中反复挣扎。法不容情，但不外乎人情。最终，池澜真挚的感情和出色的能力，让困境中的杜现得到了救赎，也明白了只有相信法律和正义才能为自己沉冤昭雪。在警方严谨的侦查下，扑朔迷离的案情逐渐清晰起来，通过池澜和警队的同事们精密严谨的追查部署，找出了曾经掩埋的真相，真正的罪犯最终也受到了正义的惩罚。
+
+百度网盘：https://pan.baidu.com/s/1RWy__ePnfpu3UKW3TgbK4g?pwd=7rm8
+
+百度网盘：https://pan.baidu.com/s/1Hu1Hy6COP547vaEFkKVBrw?pwd=6666 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新14集
+
+夸克网盘：https://pan.quark.cn/s/7e851e8a7084 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新14集
+
+光鸭云盘：https://www.guangyapan.com/s/1980509972086128699_aeWnPia0Twth-NLu 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新14集
+
+百度网盘：https://pan.baidu.com/s/10gbWuzJ8_MMkQ31LbRL5VQ?pwd=1111 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至14集]
+
+夸克网盘：https://pan.quark.cn/s/fe56bb2e1261 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至14集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP91Cgi7ZV5YG-RokK_OsBjbA1?pwd=cprm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至14集]
+
+光鸭云盘：https://www.guangyapan.com/s/1980514204805738524_aeWiyJwocgzRgCVm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至14集]
+
+夸克网盘：https://pan.quark.cn/s/91708c5ad4fa 名称：隐瞒之事 (2026) 4K HDR SDR DV杜比视界 高码率 AAC 中字【5GB/集】更14集，陈晓/杨子姗
+
+百度网盘：https://pan.baidu.com/s/1rrgGOTYXajc5Ee7C3dqskA?pwd=rvui 名称：隐瞒之事 (2026) 【更13集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
+
+夸克网盘：https://pan.quark.cn/s/1581353aeafc 名称：隐瞒之事 (2026) 【更13集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
+
+迅雷网盘：https://pan.xunlei.com/s/VP91oebloFt_7EawQg6Sa5D8A1?pwd=2jyj 名称：隐瞒之事 (2026) 【更13集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
+
+📁 大小：2.4GB
+
+🏷 标签：#剧情 #隐瞒之事
+
+
+## 家在澳门2026
+[2026-12-25 13:11]
+
+名称：《家在澳门》2026 更新至 - 第 10 集 - [4K HDR 60Fps] [赵志伟 / 吴宣仪 / 马德钟] [#剧情 #创业 #内地]
+
+描述：作为献礼澳门回.归25周年的重.点电视剧，也是“大湾区时代风貌三部曲”的压轴之作，《澳门青年》以“小人物”为切口，聚焦澳门及全国新时代青年的浪漫情怀和奋斗精神，关注内地和港澳的优秀人才的创业成长经历，以小见大地揭开中国社会的历史变革和勾勒新时代新青年精神风貌图景。
+
+夸克网盘：https://pan.quark.cn/s/73a7c312cfb3
+
+📁 大小：12.52 GB
+
+🏷 标签：#家在澳门 #剧情 #创业 #内地 #4K #60Fps
 
 
 ## 紫色大丽花
-[2026-12-25 04:19]
+[2026-12-25 13:11]
 
-名称：紫色大丽花(2026)【更03集】【4K.HQ.HDR】【高码率】【内嵌简中】【贾静雯/陈靖可】
+名称：紫色大丽花（2026）4K 60FPS S01E01 - E04
 
 描述：中年美丽总裁辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。
 
-夸克网盘：https://pan.quark.cn/s/d2eb0ccdce0a
+百度网盘：https://pan.baidu.com/s/1STkupuvlyz2eatVPqbM1OQ?pwd=54df
 
-百度网盘：https://pan.baidu.com/s/1bJWkIRKGZpMGY0yYmVGjIQ?pwd=Yu88
+百度网盘：https://pan.baidu.com/s/1AE0B1Y5vhwR0q1pHQN5RaQ?pwd=6666 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新04集
 
-迅雷网盘：https://pan.xunlei.com/s/VP9baIZHWbp9xfemIQPfTroWA1?pwd=jd7m
+夸克网盘：https://pan.quark.cn/s/490d40de5db0 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新04集
 
-光鸭云盘：https://www.guangyapan.com/s/1983292446747844695_aeWw8Ru726g3wcPx
+光鸭云盘：https://www.guangyapan.com/s/1983024815968854045_aeWnPia0Twth-NLu 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新04集
 
-📁 大小：3.4GB/集
+百度网盘：https://pan.baidu.com/s/14h5hsZjfZgPLWzoowi1sNw?pwd=1111 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至4集]
 
-🏷 标签：#紫色大丽花
+夸克网盘：https://pan.quark.cn/s/c485415035f6 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至4集]
 
+迅雷网盘：https://pan.xunlei.com/s/VP9a9qRQiTTUkIv0zcpoThtaA1?pwd=bsae 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至4集]
 
-## 欲望的陷阱
-[2026-12-25 03:42]
+光鸭云盘：https://www.guangyapan.com/s/1983044299282685997_aeWiyJwocgzRgCVm 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至4集]
 
-名称：欲望的陷阱（2026）1080P 简中字幕 更新85集
+夸克网盘：https://pan.quark.cn/s/f08e42d4317d 名称：紫色大丽花 (2026) 4K HDR SDR DV杜比视界 高码率 AAC 中字【3.7GB/集】更04集，贾静雯/陈靖可
 
-描述：剧集讲述遭诬陷杀人而人生被夺走的女人，对抗巨大的欲望，并复原人生的复仇剧
+百度网盘：https://pan.baidu.com/s/1IQJJq8H-F9FRlMyAH-tB1A?pwd=t1z6 名称：紫色大丽花 (2026)【更03集】【4K.HQ.HDR】【高码率】【贾静雯/陈靖可】【内封简中】【剧情】
 
-链接：
+夸克网盘：https://pan.quark.cn/s/da8159301140 名称：紫色大丽花 (2026)【更03集】【4K.HQ.HDR】【高码率】【贾静雯/陈靖可】【内封简中】【剧情】
 
-夸克网盘：https://pan.quark.cn/s/99df1d3749d6
+迅雷网盘：https://pan.xunlei.com/s/VP9bt9gyTg5tupPP4TqBIJedA1?pwd=ip2d 名称：紫色大丽花 (2026)【更03集】【4K.HQ.HDR】【高码率】【贾静雯/陈靖可】【内封简中】【剧情】
 
-UC网盘：https://drive.uc.cn/s/297ead31568a4
+📁 大小：2GB
 
-📁 大小：540MB
-
-🏷 标签：#欲望的陷阱 #日日剧 #张瑞希 #全惠媛  #quark #uc
+🏷 标签：#剧情 #紫色大丽花
 
 
-## 妈妈发疯了
-[2026-12-25 03:41]
+## 听见你的爱2026
+[2026-12-25 13:10]
 
-名称：妈妈发疯了（2026）1080P 简中字幕 更新63集
+名称：《听见你的爱》2026 更新至 - 第 16 集 - [4K AAC] [钟汉良 / 王晓晨 / 乔振宇] [剧情  爱情]
 
-描述：讲述了一位为家人奉献一生的母亲（金熙贞 饰）决定开启独立人生，与她那群不断闯祸、“如同仇人般”的孩子们之间发生的激烈冲突与搞笑日常。
+描述：音乐天才方浩声突然遭遇听障的人生低谷，他与貌合神离的女友陈雨分手，独自承受音乐梦破灭的痛苦，最终选择回国教书。他在迷茫中遇见语言治疗师韩涵，她以温暖的关爱弥合了浩声心中冰冷的裂缝，两人感情开始萌芽。然而好景不长，他们遭到方父的强烈反对，父子几近决裂之时，方父遭遇创业伙伴的黑手，被逼退总裁之位，方家巨厦岌岌可危，几经波折辗转，方浩声和父亲最终和解，挽救了家族产业，他和韩涵亦得到了父亲的认可。然而，陈雨为夺回失去的爱情，一直对方浩声穷追不舍，甚至以耳疾为筹码意图毁掉他的事业，逼迫方韩两人分手，韩涵黯然离开。方浩声最终悟出韩涵才是自己不能错过的女孩，他主动公开耳疾的秘密，勇敢面对自己的人生，找回真爱。
 
-链接：
+夸克网盘：https://pan.quark.cn/s/609efef82585
 
-夸克网盘：https://pan.quark.cn/s/d63027b53b46
+📁 大小：31.05 GB
 
-UC网盘：https://drive.uc.cn/s/69a871fe50334
-
-📁 大小：1GB/一集
-
-🏷 标签：#妈妈发疯了 #日日剧 #郑敏儿 #董夏  #quark #uc
+🏷 标签：#听见你的爱 #剧情 #爱情 #4K
 
 
-## 人生七年10
-[2026-12-25 02:54]
+## 火场追凶
+[2026-12-25 13:07]
 
-名称：人生七年10/人生七年 第十季(2026)【2集全】【4K.SDR】【内嵌简英双语特效字幕】
+名称：火场追凶（2026）4K 60FPS S01
 
-描述：豆瓣9.5高分
+描述：消防支队的火灾调查员俞瞳（许凯 饰），初上任就遇到离奇的湖中自燃案，用高超的火场调查手段震住了协同调查的社牛刑警林耀耀（刘奕铁 饰）。两人性格迥异却又必须联合办案，自此携手侦破多起火场奇案，在自我成长的同时，变得惺惺相惜，但彼此表象之下的另一面也开始浮现，深埋俞瞳心底的一桩陈年旧案被再度挖出，令人惊愕的真相逐渐浮出水面。
 
-阿西夫·卡帕迪亚将为 ITV 长篇纪录片系列《人生七年》画上句号，最后一集将于今年播出。
-
-该系列节目始于 1964 年，并在 2024 年被评为过去 50 年中最具影响力的英国电视节目。该节目每隔七年跟踪拍摄一群人从童年到成年的生活，现在又开始关注他们步入老年后的生活。
-
-夸克网盘：https://pan.quark.cn/s/3a8a37478f4c
-
-百度网盘：https://pan.baidu.com/s/1K2KEdrq7qj00y3ZH76AAfQ?pwd=Yu88
-
-迅雷网盘：https://pan.xunlei.com/s/VP95APN5iYxJtPMf2IFIbCI2A1?pwd=xrhp
-
-光鸭云盘：https://www.guangyapan.com/s/1983271133358501916_aeWw8Ru726g3wcPx
+百度网盘：https://pan.baidu.com/s/1swk6-VvICA4mgHWZTSWEqQ?pwd=g3hr
 
 📁 大小：5GB
 
-🏷 标签：#人生七年10
+🏷 标签：#剧情 #火场追凶
 
 
 ## 家在澳门
-[2026-12-25 01:53]
+[2026-12-25 13:02]
 
-名称：家在澳门 (2026) 更至10集 [4K][都市生活][赵志伟/吴宣仪]
+名称：家在澳门 (2026)【更10集】【4K.SDR】【内嵌简中】【赵志伟/吴宣仪】【剧情/年代】
 
-描述：该剧以澳门老街为背景，讲述关心、陈达年、何家俊、叶德胜四位青年，在粤港澳大湾区发展中追逐梦想，经历代际碰撞与现实挫折，最终在邻里亲情中找到方向的故事 。
+描述：电视剧《澳门青年》
 
-夸克网盘：https://pan.quark.cn/s/4850d0776397
+简介：作为献礼澳门回.归25周年的重.点电视剧，也是“大湾区时代风貌三部曲”的压轴之作，《澳门青年》以“小人物”为切口，聚焦澳门及全国新时代青年的浪漫情怀和奋斗精神，关注内地和港澳的优秀人才的创业成长经历，以小见大地揭开中国社会的历史变革和勾勒新时代新青年精神风貌图景。
 
-百度网盘：https://pan.baidu.com/s/1oatuJ0wYb3QVUD4ecmK-5g?pwd=1216
+夸克网盘：https://pan.quark.cn/s/d7c1822de5fd
 
-迅雷网盘：https://pan.xunlei.com/s/VP8ydAEujO4t2Uv2RwD4Bd1wA1?pwd=pb3e
+迅雷网盘：https://pan.xunlei.com/s/VP90UvUpX3VKONbTEOf87ZQMA1?pwd=4dri
 
-光鸭云盘：https://www.guangyapan.com/s/1980262973004701748_ao--TrOR7sKiY7EK
+百度网盘：https://pan.baidu.com/s/1swALrdwf5_tRfFmIxks_CQ?pwd=2tie
 
-UC网盘：https://drive.uc.cn/s/d51e9b058c814
+百度网盘：https://pan.baidu.com/s/143ABHT3dN-JwgWK0tG3s1A?pwd=1111 名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至10集]
 
-UC网盘：https://drive.uc.cn/s/18d47c4c193e4 名称：家在澳门（2026）4K 更新至10集 简中字幕
+夸克网盘：https://pan.quark.cn/s/adee3b66fc20 名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至10集]
 
-百度网盘：https://pan.baidu.com/s/114oxYqvEDY055TpkrLwruw?pwd=9527 名称：家在澳门（2026）4K 更新至10集 简中字幕
+迅雷网盘：https://pan.xunlei.com/s/VP8x7xxNUMz_fIXMeOOuMfe6A1?pwd=3wja 名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至10集]
 
-夸克网盘：https://pan.quark.cn/s/c6852a93c73c 名称：家在澳门（2026）4K 更新至10集 简中字幕
+光鸭云盘：https://www.guangyapan.com/s/1980156965708210252_aeWiyJwocgzRgCVm 名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至10集]
 
-迅雷网盘：https://pan.xunlei.com/s/VP9TLOeXUB2d1hxIFwSxBKHTA1?pwd=7i9w 名称：家在澳门（2026）4K 更新至10集 简中字幕
+📁 大小：2G
 
-夸克网盘：https://pan.quark.cn/s/b133d9230437 名称：家在澳门 (2026) 4K HDR DDP5.1+AAC5.1 中字【2.3GB/集】更10集，赵志伟/吴宣仪
-
-光鸭云盘：https://www.guangyapan.com/s/1980173359103434813_ad5KFI8EdLN_2Dyr 名称：家在澳门 (2026) 更至EP10
-
-夸克网盘：https://pan.quark.cn/s/b7774488e168 名称：家在澳门 (2026) 更至EP10
-
-📁 大小：NG
-
-🏷 标签：#家在澳门 #剧集 #都市生活 #赵志伟 #吴宣仪 #quark #baidu #xunlei #guangyapan #uc
-
-
-## 警是个大佬
-[2026-12-25 01:51]
-
-名称：警是个大佬 (2026) 更至09集 [港剧][罗子溢/林盛斌/王敏奕][奇幻/ 喜剧]
-
-描述：该剧讲述江湖大佬“天爷”遇交通意外成植物人后灵魂附身警察，正邪碰撞引出秘密；林盛斌、罗子溢、王敏奕、赖慰玲等关系错综复杂，大玩黑色幽默。
-
-夸克网盘：https://pan.quark.cn/s/b48724977f65
-
-百度网盘：https://pan.baidu.com/s/1EiVdGjDq4mX5DMYIZFveBA?pwd=1217
-
-迅雷网盘：https://pan.xunlei.com/s/VP8znltuC7kI2GkOWKN_dw96A1?pwd=njyk
-
-光鸭云盘：https://www.guangyapan.com/s/1980344982653743192_ao--TrOR7sKiY7EK
-
-UC网盘：https://drive.uc.cn/s/016777bd7ea04
-
-UC网盘：https://drive.uc.cn/s/8068fbf342664 名称：警是个大佬 (2026)  4K 国粤双语 更新至09集
-
-百度网盘：https://pan.baidu.com/s/1tE4Hc3a7fx0ggpqcFF5RCw?pwd=9527 名称：警是个大佬 (2026)  4K 国粤双语 更新至09集
-
-夸克网盘：https://pan.quark.cn/s/12301f6b35e0 名称：警是个大佬 (2026)  4K 国粤双语 更新至09集
-
-迅雷网盘：https://pan.xunlei.com/s/VP98I0lA98GTr0uCC8hbcCkkA1?pwd=8nre 名称：警是个大佬 (2026)  4K 国粤双语 更新至09集
-
-百度网盘：https://pan.baidu.com/s/1-gILrXwjSDCToazvqr8AvQ?pwd=NcfC 名称：警是个大佬 (2026) S01E01-E09 1080P 粤语音轨 简繁英字幕
-
-夸克网盘：https://pan.quark.cn/s/cada9eda531c 名称：警是个大佬 (2026) S01E01-E09 1080P 粤语音轨 简繁英字幕
-
-📁 大小：NG
-
-🏷 标签：#警是个大佬 #港剧 #罗子溢 #林盛斌 #王敏奕 #奇幻 #喜剧 #quark #baidu #xunlei #guangyapan #uc
+🏷 标签：#家在澳门
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
