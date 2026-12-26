@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1496</td><td align="center">2026-12-26</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">313</td><td align="center">2026-12-26</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">605</td><td align="center">2026-12-26</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1530</td><td align="center">2026-12-27</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">314</td><td align="center">2026-12-26</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">611</td><td align="center">2026-12-27</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">6</td><td align="center">2026-12-22</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
-<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">60</td><td align="center">2026-12-26</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
+<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">61</td><td align="center">2026-12-27</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">25</td><td align="center">2026-12-26</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">165</td><td align="center">2026-12-26</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">722</td><td align="center">2026-12-26</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">166</td><td align="center">2026-12-27</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">729</td><td align="center">2026-12-27</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">10</td><td align="center">2026-12-25</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,232 +24,80 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 校园荷尔蒙
-[2026-12-26 22:50]
+## 行尸之惧
+[2026-12-27 03:53]
 
-名称：校园荷尔蒙/氧毒素：耀眼的星 (2026) S01E01-E08 1080P SDR 内封简繁字幕
+名称：行尸之惧(八季合集)【1080p 原盘REMUX】【内封简繁英双语字幕】
 
-描述：Aidao 在圣塞西莉亚学校领导着一个精英集团，并爱上了 Junjai，一个被欺负的新人，她看起来就像她梦中的女孩。
+描述：一位单亲母亲，带着一儿一女(“汤姆·里德尔”弗兰克·迪兰和艾丽西亚·戴伯南·凯瑞饰)，联手男主肖恩(克利夫·柯蒂斯饰)一起末日求生。剧集故事发生的时间与《行尸走肉》第一季相同，不过故事发生地在洛杉矶。
 
-链接：
+夸克网盘：https://pan.quark.cn/s/4da6525a4cbe
 
-夸克网盘：https://pan.quark.cn/s/eddb449e11f8
+迅雷网盘：https://pan.xunlei.com/s/VP5ZDAInJ9ZWq7J6OSizIrInA1?pwd=ahuy
 
-百度网盘：https://pan.baidu.com/s/1oes1WP4Co9cM6POg-VFmJw?pwd=V6mr
+光鸭云盘：https://www.guangyapan.com/s/1964893058702266387_aeWw8Ru726g3wcPx
 
-📁 大小：17.00 GB
+📁 大小：990GB
 
-🏷 标签：#校园荷尔蒙 #剧情
+🏷 标签：#行尸之惧
 
 
-## 广州风云
-[2026-12-26 22:50]
+## 以他人之名
+[2026-12-27 03:27]
 
-名称：广州风云 更24 [2026][剧情 / 古装][4K]
+名称：以他人之名/以他之名(2026)【4K.DoVi】【高码率】【内封简繁英】【杜比全景声】【悬疑/惊悚】
 
-描述：清代广州十三行是中国与世界贸易、文化交流的窗口，向世界各地传播着东方文明。以林炳元为首的粤商和粤海关监督佶善斗智斗勇，与东印度公司、美利坚合众国进行友好贸易来往，在内忧外患的时代中依然坚守自我、救世济民，扬中华独立风骨的故事。
+描述：豆瓣8.4高分
 
-夸克网盘：https://pan.quark.cn/s/ae5d96fca72f
+故事将在场将全国推入混乱与不安的全面大停电中展开，以此极限情境构建起一部扣人心弦的惊悚悬疑片。在这突如其来的黑暗中——没有通讯，没有电力，亦无任何确定性——角色们被迫与时间赛跑，深陷于由秘密、不可逆的决定与意想不到的反转所构筑的网罗之中。
 
-百度网盘：https://pan.baidu.com/s/1VRrQ0a40PQluW-TfbXdDew?pwd=8888
+夸克网盘：https://pan.quark.cn/s/4e9bdcadcfd0
 
-百度网盘：https://pan.baidu.com/s/1VQ3XAt-FmYAftKxl_tmW5g?pwd=Qiye 名称：广州风云（2026）4k HDR 60FPS WEB-DL 2160p简体字幕 第24集
+百度网盘：https://pan.baidu.com/s/1sakk5DHepClEwm35oKiT5Q?pwd=Yu88
 
-夸克网盘：https://pan.quark.cn/s/4826d5e9792f 名称：广州风云（2026）4k HDR 60FPS WEB-DL 2160p简体字幕 第24集
+迅雷网盘：https://pan.xunlei.com/s/VP9nnOHPyxsKMW5xakIG1k6LA1?pwd=xdgy
 
-光鸭云盘：https://www.guangyapan.com/s/1980288875080032304_aeWYeSwV3ZOZlzEy 名称：广州风云（2026）4k HDR 60FPS WEB-DL 2160p简体字幕 第24集
+光鸭云盘：https://www.guangyapan.com/s/1978756366340788318_aeWw8Ru726g3wcPx
 
-夸克网盘：https://pan.quark.cn/s/dd6c7983f797 名称：广州风云 (2026) 更至24集 [4K][类型: 剧情/古装][主演: 朱亚文/俞灏明/文咏珊/余皑磊]
+📁 大小：17.9GB
 
-光鸭云盘：https://www.guangyapan.com/s/1983874982025027588_ad5KFI8EdLN_2Dyr 名称：广州风云 (2026) 4K SDR 更至EP24
+🏷 标签：#以他人之名 #4K #DV #高码率 #杜比全景声
 
-百度网盘：https://pan.baidu.com/s/1OZz3OueLYGBjPtkPtNoS8g?pwd=yptv 名称：广州风云 广州十三行(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更24集】【剧情/古装】【朱亚文/俞灏明】
 
-夸克网盘：https://pan.quark.cn/s/c7d484816b31 名称：广州风云 广州十三行(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更24集】【剧情/古装】【朱亚文/俞灏明】
+## 艾米丽在巴黎
+[2026-12-27 02:19]
 
-迅雷网盘：https://pan.xunlei.com/s/VP9bwaxqWbp9xfemIQPfqFv9A1?pwd=akx9 名称：广州风云 广州十三行(2026)【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更24集】【剧情/古装】【朱亚文/俞灏明】
+名称：艾米丽在巴黎 第六季(2026)【10集全】【NF.1080p】【内封简繁英】【喜剧/爱情】
 
-夸克网盘：https://pan.quark.cn/s/40445a260d53 名称：广州风云 (2026) 4K HDR EDR 高码率 50帧 10Bit DDP5.1+AAC5.1 中字【4.4GB/集】更24集，朱亚文/文咏珊
+描述：沿途风景慢慢看，终点竟如此美好，干杯！
 
-百度网盘：https://pan.baidu.com/s/1jd0d88yh5G2lYkuWPTgSzg?pwd=1111 名称：广州风云 (2026) [WEB-4K] [国语中字] [更至24集]
+夸克网盘：https://pan.quark.cn/s/a65dac88ed74
 
-夸克网盘：https://pan.quark.cn/s/d8b6ff9276af 名称：广州风云 (2026) [WEB-4K] [国语中字] [更至24集]
+百度网盘：https://pan.baidu.com/s/1ATQs493tc16AUfSQOTpPkw?pwd=Yu66
 
-迅雷网盘：https://pan.xunlei.com/s/VP9SQGbt3NMf7-zTwtXOlEcMA1?pwd=59tr 名称：广州风云 (2026) [WEB-4K] [国语中字] [更至24集]
+迅雷网盘：https://pan.xunlei.com/s/VP9cjOP3CECdhFCvy3WsV7-BA1?pwd=dp7s
 
-光鸭云盘：https://www.guangyapan.com/s/1981711090971701249_aeWiyJwocgzRgCVm 名称：广州风云 (2026) [WEB-4K] [国语中字] [更至24集]
+光鸭云盘：https://www.guangyapan.com/s/1983986494706196527_aeWw8Ru726g3wcPx
 
-📁 大小：N
+📁 大小：13.4GB
 
-🏷 标签： #广州风云 #朱亚文 #俞灏明 #文咏珊
+🏷 标签：#艾米丽在巴黎 #1080p #杜比全景声 #爱情
 
 
-## 天赋
-[2026-12-26 22:46]
+## 帝心难藏
+[2026-12-27 01:35]
 
-名称：天赋(2026)Netflix WEB-DL 1080p 简繁字幕 第7集
+名称：帝心难藏（2026）4K HDR 更新至10集
 
-描述：陷入低潮的教练意外获得特殊能力，能够精准预测棒球天赋，于是他接下重任，要率领一支战绩惨淡的高中球队逆袭夺胜。
+描述：妖妃苏清清意外听见暴君萧祁的心声，却没想到自己的心声也被萧祁听见！一个表面乖巧、内心疯狂吐槽，一个表面冷酷、心里另有盘算。两人凭借双向读心斗后宫、破阴谋，携手改写注定的结局，玩转荒诞后宫。
 
-夸克网盘：https://pan.quark.cn/s/093c90ed5fb9
+夸克网盘：https://pan.quark.cn/s/f816ebeb25fb
 
-百度网盘：https://pan.baidu.com/s/1vIOtX3zraW1TsFlhU9TY4g?pwd=Qiye
+百度网盘：https://pan.baidu.com/s/1BpT2mK330J7_1bcTFgTHHg?pwd=9527
 
-光鸭云盘：https://www.guangyapan.com/s/1976318825267372069_aeWYeSwV3ZOZlzEy
+迅雷网盘：https://pan.xunlei.com/s/VP9d0kmYMSGvS2sWwy1ElkpJA1?pwd=jecd
 
-百度网盘：https://pan.baidu.com/s/1bKkz2VG5NC6pRbsAE547kQ?pwd=9M5n 名称：天赋 (2026) S01E01-E07 1080P SDR 内封简繁韩字幕
-
-夸克网盘：https://pan.quark.cn/s/aaa77c83e2b7 名称：天赋 (2026) S01E01-E07 1080P SDR 内封简繁韩字幕
-
-📁 大小：2.5GB
-
-🏷 标签：#天赋
-
-
-## 心诉
-[2026-12-26 22:44]
-
-名称：心诉 (2026)   4K HDR内嵌中字至20
-
-描述：冷静理智的检察官徐如林在一次庭审中重逢了昔日徒弟罗迅，已经身为律师的罗迅与师父针锋相对，成了一对知己知彼的敌手。三年前因一桩旧案，罗迅离开检察院。她再次归来带着一个清晰的目标：打败徐如林。而徐如林坦然接招，二人屡屡交手。
-
-百度网盘：https://pan.baidu.com/s/1aRJzGmMlZSHeKYOGC15WfA?pwd=krgq
-
-夸克网盘：https://pan.quark.cn/s/49399d383893
-
-百度网盘：https://pan.baidu.com/s/1-eV3zfWByh7-7ARxjtJg0g?pwd=Qiye 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第20集
-
-夸克网盘：https://pan.quark.cn/s/3ca2233af0ef 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第20集
-
-光鸭云盘：https://www.guangyapan.com/s/1981004642876780560_aeWYeSwV3ZOZlzEy 名称：心诉（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第20集
-
-夸克网盘：https://pan.quark.cn/s/68addb7330b4 名称：心诉 (2026) 更至20集 [4K][类型: 剧情/悬疑][主演: 王阳/孙千/谢可寅/涂松岩]
-
-光鸭云盘：https://www.guangyapan.com/s/1983877499358183425_ad5KFI8EdLN_2Dyr 名称：心诉 (2026) 4K SDR 更至EP20
-
-百度网盘：https://pan.baidu.com/s/1nzClzFdwZkMKUWLzTFMT2A?pwd=yptv 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更20集】【剧情/悬疑】【王阳/孙千】
-
-夸克网盘：https://pan.quark.cn/s/183435a1acfe 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更20集】【剧情/悬疑】【王阳/孙千】
-
-迅雷网盘：https://pan.xunlei.com/s/VP98DXKypnl60bkyawISTZcpA1?pwd=h87k 名称：心诉 雷霆公诉 极限刑诉（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【更20集】【剧情/悬疑】【王阳/孙千】
-
-夸克网盘：https://pan.quark.cn/s/93531ffbd1b3 名称：心诉 (2026) 4K HDR EDR DV杜比视界 高码率 50帧 10Bit DDP5.1+AAC5.1 中字【3GB/集】更20集，王阳/孙千
-
-百度网盘：https://pan.baidu.com/s/1hGX9sEvd7nGw0PSkh3i7lQ?pwd=1111 名称：心诉 (2026) [WEB-4K] [国语中字] [更至20集]
-
-夸克网盘：https://pan.quark.cn/s/49c82317b406 名称：心诉 (2026) [WEB-4K] [国语中字] [更至20集]
-
-迅雷网盘：https://pan.xunlei.com/s/VP97zbQcqr0a6Erq7_-hhHMFA1?pwd=58gg 名称：心诉 (2026) [WEB-4K] [国语中字] [更至20集]
-
-光鸭云盘：https://www.guangyapan.com/s/1983855193625866274_aeWiyJwocgzRgCVm 名称：心诉 (2026) [WEB-4K] [国语中字] [更至20集]
-
-百度网盘：https://pan.baidu.com/s/1Y1izq0t_Uz-DY6XYYUPD0Q?pwd=8888 名称：心诉 更18 [2026][4K][剧情 / 悬疑]
-
-夸克网盘：https://pan.quark.cn/s/5bd7beebc97b 名称：心诉 更18 [2026][4K][剧情 / 悬疑]
-
-百度网盘：https://pan.baidu.com/s/1sIThprNilAqO60PGT2hL1w?pwd=yu88 名称：心诉(2026)【更18集】【4K.SDR】【内嵌简中】【剧情/悬疑】【孙千/王阳】
-
-夸克网盘：https://pan.quark.cn/s/4cf96d3c7c28 名称：心诉(2026)【更18集】【4K.SDR】【内嵌简中】【剧情/悬疑】【孙千/王阳】
-
-迅雷网盘：https://pan.xunlei.com/s/VP98EvqeqUfN6PAuF8mxodARA1?pwd=7vyn 名称：心诉(2026)【更18集】【4K.SDR】【内嵌简中】【剧情/悬疑】【孙千/王阳】
-
-光鸭云盘：https://www.guangyapan.com/s/1982844313282510924_aeWw8Ru726g3wcPx 名称：心诉(2026)【更18集】【4K.SDR】【内嵌简中】【剧情/悬疑】【孙千/王阳】
-
-📁 大小：4G＼集
-
-🏷 标签：#剧情 #心诉 #HDR内嵌中字至20 #baidu #quark
-
-
-## 家弑服务
-[2026-12-26 22:32]
-
-名称：家弑服务（2026）4K 杜比视界 MA 杜比音效 内封简繁
-
-描述：走投无路的米莉（西德尼·斯维尼 饰）侥幸踏入顶级豪门做起住家女佣，本以为是绝境中求得生路，却不料豪宅中封闭的阁楼、蹊跷的药物以及夜晚的惊叫，处处透露着诡异。喜怒无常的女主人妮娜（阿曼达·塞弗里德 饰）频频发难，而男主人安德鲁（布兰登·斯克莱纳 饰）则温柔示好恰到拿捏分寸……光鲜豪门，人心难测，暗藏惊天秘闻。在欲望与伪装交错的华丽深宅里，究竟谁是暗中蛰伏的猎人，谁又是身不由己的猎物？
-
-影片改编自芙蕾达·麦克法登的同名畅销小说。
-
-夸克网盘：https://pan.quark.cn/s/2a085667c0d5
-
-📁 大小：23GB
-
-🏷 标签：#剧情 #家弑服务
-
-
-## 明日乐园
-[2026-12-26 22:23]
-
-名称：明日乐园 (2026) 4K  更新至07集
-
-描述：在过分炎热的糟糕夏天，挑战人类生存极限的极端高温在全球范围爆发。林三酒(钟楚曦 饰)在挣扎求生中得知，高温带来基因突变，人类分化成普通人、能够适应高温的进化者和靠攫取高温进化能力而活的异化者。
-
-夸克网盘：https://pan.quark.cn/s/4d36abdc9dd8
-
-百度网盘：https://pan.baidu.com/s/1EBonkZjqA1RN2pNHJNNLSA?pwd=9527
-
-迅雷网盘：https://pan.xunlei.com/s/VP9cYinGA2UIGsUxka138V_EA1?pwd=hun3
-
-百度网盘：https://pan.baidu.com/s/1EGf3HGOiKuxLSFe-jbwBxw?pwd=Qiye 名称：明日乐园（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第7集
-
-夸克网盘：https://pan.quark.cn/s/b581c5421f58 名称：明日乐园（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第7集
-
-光鸭云盘：https://www.guangyapan.com/s/1983180453051281498_aeWYeSwV3ZOZlzEy 名称：明日乐园（2026）4k WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第7集
-
-夸克网盘：https://pan.quark.cn/s/0e9f5819fbef 名称：明日乐园 (2026) 更至07集 [4K][类型: 悬疑/奇幻][主演: 钟楚曦/尹昉/敖子逸/张雅钦]
-
-百度网盘：https://pan.baidu.com/s/1H5tMqGxjYGhL6MdDn5i-HA?pwd=yptv 名称：明日乐园 末日乐园（2026）【4K.HDR.60fps】【内封简中】【更07集】【悬疑/奇幻】【钟楚曦/尹昉】
-
-夸克网盘：https://pan.quark.cn/s/9ced36e5f6fa 名称：明日乐园 末日乐园（2026）【4K.HDR.60fps】【内封简中】【更07集】【悬疑/奇幻】【钟楚曦/尹昉】
-
-迅雷网盘：https://pan.xunlei.com/s/VP9bcy9AMyi_02u_QPJm7k-yA1?pwd=btwa 名称：明日乐园 末日乐园（2026）【4K.HDR.60fps】【内封简中】【更07集】【悬疑/奇幻】【钟楚曦/尹昉】
-
-百度网盘：https://pan.baidu.com/s/1XJ04BpKDM78OgCNGdENCxg?pwd=34k9 名称：明日乐园 (2026) 4K 杜比视界 HFR 内封中字至07
-
-夸克网盘：https://pan.quark.cn/s/92fb33308c0c 名称：明日乐园 (2026) 4K 杜比视界 HFR 内封中字至07
-
-百度网盘：https://pan.baidu.com/s/1PI_bnU4ZJQGSH_JB-yuTuA?pwd=8888 名称：明日乐园 更 07  [2026][4K][悬疑 / 奇幻]
-
-夸克网盘：https://pan.quark.cn/s/ec08a7deede5 名称：明日乐园 更 07  [2026][4K][悬疑 / 奇幻]
-
-百度网盘：https://pan.baidu.com/s/1B7Mv3QpHudH4kFTjteIo8Q?pwd=1111 名称：明日乐园 (2026) [WEB-4K] [国语中字] [更至7集]
-
-夸克网盘：https://pan.quark.cn/s/a4f8eb486479 名称：明日乐园 (2026) [WEB-4K] [国语中字] [更至7集]
-
-迅雷网盘：https://pan.xunlei.com/s/VP9bPWrm9r_w-qMTK0mNOg50A1?pwd=qaju 名称：明日乐园 (2026) [WEB-4K] [国语中字] [更至7集]
-
-光鸭云盘：https://www.guangyapan.com/s/1983131939847974942_aeWiyJwocgzRgCVm 名称：明日乐园 (2026) [WEB-4K] [国语中字] [更至7集]
-
-百度网盘：https://pan.baidu.com/s/1jM7e3HI2KVZdkD0DupmRVQ?pwd=6666 名称：明日乐园 (2026)悬疑 奇幻 钟楚曦 4KHDR60FPS  更新07集
-
-夸克网盘：https://pan.quark.cn/s/7d163cc24d23 名称：明日乐园 (2026)悬疑 奇幻 钟楚曦 4KHDR60FPS  更新07集
-
-迅雷网盘：https://pan.xunlei.com/s/VP9ghpzWAqrvQtZP1nNxwpV-A1?pwd=ryfm 名称：明日乐园 (2026)悬疑 奇幻 钟楚曦 4KHDR60FPS  更新07集
-
-夸克网盘：https://pan.quark.cn/s/fc155c1b7aff 名称：明日乐园 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字【2.3GB/集】更07集，钟楚曦/尹昉
-
-百度网盘：https://pan.baidu.com/s/1r3mYx93S-YC6xjSo4O6NpQ?pwd=38y4 名称：明日乐园 (2026)【更06集】【4K.SDR】【内封简中】【钟楚曦/尹昉】【悬疑/奇幻】
-
-夸克网盘：https://pan.quark.cn/s/962eec709a3f 名称：明日乐园 (2026)【更06集】【4K.SDR】【内封简中】【钟楚曦/尹昉】【悬疑/奇幻】
-
-迅雷网盘：https://pan.xunlei.com/s/VP9btBViFl6qnWwH3hbFS9SVA1?pwd=4k4f 名称：明日乐园 (2026)【更06集】【4K.SDR】【内封简中】【钟楚曦/尹昉】【悬疑/奇幻】
-
-百度网盘：https://pan.baidu.com/s/160fz74VFimshss89dBQjqQ?pwd=Yu88 名称：明日乐园(2026)【更06集】【4K.HDR.Vivid.60FPS】【内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-夸克网盘：https://pan.quark.cn/s/2c1628981a4f 名称：明日乐园(2026)【更06集】【4K.HDR.Vivid.60FPS】【内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-迅雷网盘：https://pan.xunlei.com/s/VP9dj5Q6AqrvQtZP1nNvDi_jA1?pwd=352i 名称：明日乐园(2026)【更06集】【4K.HDR.Vivid.60FPS】【内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-光鸭云盘：https://www.guangyapan.com/s/1983295182704926781_aeWw8Ru726g3wcPx 名称：明日乐园(2026)【更06集】【4K.HDR.Vivid.60FPS】【内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-百度网盘：https://pan.baidu.com/s/1p-CPeoY3kO1g_S2mZ-jg7g?pwd=Yu88 名称：明日乐园(2026)【更06集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-夸克网盘：https://pan.quark.cn/s/58199a2e520e 名称：明日乐园(2026)【更06集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-迅雷网盘：https://pan.xunlei.com/s/VP9c4noQsIhO3VnlMGOBWcbmA1?pwd=5z3q 名称：明日乐园(2026)【更06集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-光鸭云盘：https://www.guangyapan.com/s/1983180497183752235_aeWw8Ru726g3wcPx 名称：明日乐园(2026)【更06集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-🏷 标签：#明日乐园 #多多影音 #ucquark #baidu #xunlei
+🏷 标签：#帝心难藏 #多多影音 #ucquark #baidu #xunlei
 
 📢 频道：@ucquark  防失联 @yydsys
 
@@ -258,90 +106,138 @@
 反馈合作：@yydsys_bot
 
 
-## 编号17
-[2026-12-26 22:21]
+## 八尾
+[2026-12-27 01:32]
 
-名称：编号17 Mickey 17 (2025)
+名称：八尾（2026）4K SDR 更新至13集
 
-描述：米奇·巴恩斯(罗伯特·帕丁森 饰)在地球一事无成，无奈下加入星际殖民计划，任职“消耗体”，从此开启了可以反复去世又不断重生、高危工作繁多望不到头的“宇宙牛马”死去活来打工记。某次，第17号米奇从又一危险任务死里逃生，回家后却发现自己已经被米奇18号取代了位置，一场啼笑皆非的科幻冒险黑色喜剧就此上演。
+描述：八尾灵猫，一尾抵一命，得战神琉华相救，约定相伴。琉华战邪魔陨落，八尾误以为被弃，由爱生恨，集其仙髓欲报复。八千年后寻到转世庄南衣，收徒相依。邪魔再临，二人卷入劫难。
 
-夸克网盘：https://pan.quark.cn/s/e8544d7b230e
+夸克网盘：https://pan.quark.cn/s/c7e6e1e399b6
 
-📁 大小：NG
+百度网盘：https://pan.baidu.com/s/1_ysn3OVBySgqC8nk8Lu1iQ?pwd=9527
 
-🏷 标签：#剧情 #科幻 #冒险 #编号17 #quark
+迅雷网盘：https://pan.xunlei.com/s/VP9d-PrvDgNCvxK0j-sAJJ0YA1?pwd=t3dy
 
+🏷 标签：#八尾 #多多影音 #ucquark #baidu #xunlei
 
-## 不完美的我和你
-[2026-12-26 22:19]
+📢 频道：@ucquark  防失联 @yydsys
 
-名称：不完美的我和你 (2026)
+资源搜索：@yydsysbot
 
-描述：前板球明星拉加夫·达万竭力挽回自己的生活和与妻子疏远的关系，却发现妻子正在和他执教球队的队长交往。
-
-夸克网盘：https://pan.quark.cn/s/fd6c32e99c90
-
-📁 大小：NG
-
-🏷 标签：#喜剧 #爱情 #不完美的我和你 #quark
+反馈合作：@yydsys_bot
 
 
-## 拜见岳父大人4
-[2026-12-26 22:17]
+## 金潮
+[2026-12-27 01:28]
 
-名称：拜见岳父大人4 (2026) 1080P 中文字幕
+名称：金潮 自贸风云（2026）4K.臻彩MAX  更新至13集
 
-描述：距离上一部事件过去多年，格雷格·福克早已升级成了父亲。儿子亨利（斯凯勒·吉桑多 饰）宣布要和性格强势的FBI人质谈判专家女友（爱莉安娜·格兰德 饰）结婚，带对方回家见家长。原本以为是简单的家庭会面，却因为性格天差地别的亲家碰撞、两代人的观念差异，闹出一连串乌龙笑料。福克家这次从“见岳父”的一方变成了“当公婆”的一方，在鸡飞狗跳的相处中，一家人慢慢理解了彼此，也读懂了婚姻与家庭的真谛。
+描述：华尔街金融天才林威廉（高铭辰 饰），因与恩师决裂，将猎杀的目标锁定星耀集团。谁料，一场意外让他失去记忆，阴差阳错成了星耀集团掌舵人沈星遥（刘容榕 饰）的贴身保镖。他忘了自己的身份，却没忘记操盘资本的本能。从舍命相护到逆转商局，他一次次将她从绝境中救出，也一步步沦陷在她的温柔里。直到记忆复苏，他才惊觉，那个藏在暗处、企图摧毁她商业帝国的幕后猎手，竟是自己。
 
-链接：
+夸克网盘：https://pan.quark.cn/s/a9caaeb21361
 
-夸克网盘：https://pan.quark.cn/s/45f8d43e1d58
+百度网盘：https://pan.baidu.com/s/1EOrCr2HIENWbvFwhblv3gQ?pwd=9527
 
-百度网盘：https://pan.baidu.com/s/1esLTj-m4QMlcGJ7tXZ_FWA?pwd=6666
+迅雷网盘：https://pan.xunlei.com/s/VP9czA9T9zTFWsvVtfrCm8oyA1?pwd=8f6x
 
-📁 大小：3G
+🏷 标签：#金潮 #多多影音 #ucquark #baidu #xunlei
 
-🏷 标签：#拜见岳父大人4 #喜剧
+📢 频道：@ucquark  防失联 @yydsys
+
+资源搜索：@yydsysbot
+
+反馈合作：@yydsys_bot
 
 
-## 隐瞒之事
-[2026-12-26 22:17]
+## 她的引力
+[2026-12-27 01:24]
 
-名称：隐瞒之事（2026）4K 更新至15集
+名称：她的引力 难以抗拒的她（2026） 4K SDR 更新至14集
 
-描述：池澜（杨子姗 饰）是鹭岛市刑警支队一名优秀的女刑警，与丈夫杜现（陈晓 饰）结婚十年，组成幸福的家庭。在恩爱的生活表面下，丈夫却是在用假身份掩盖自己的过往。但多年来池澜毫无保留的爱和信任，照亮了杜现本性中的善良。通过池澜不懈的追查和保护，杜现在隐瞒和坦白中反复挣扎。法不容情，但不外乎人情。最终，池澜真挚的感情和出色的能力，让困境中的杜现得到了救赎，也明白了只有相信法律和正义才能为自己沉冤昭雪。在警方严谨的侦查下，扑朔迷离的案情逐渐清晰起来，通过池澜和警队的同事们精密严谨的追查部署，找出了曾经掩埋的真相，真正的罪犯最终也受到了正义的惩罚。
+描述：表面是游刃有余的“海后”莫七七（戚砚笛 饰），不是在甩男友就是在甩男友的路上，宣称“不吃回头草”。直到她因醉酒将七位前任拉群求复合，生活开始全面失控，她不得不在职场修罗场与情感迷宫中，重新审视自己的“不回头”哲学。
 
-夸克网盘：https://pan.quark.cn/s/b5693b42a4a3
+夸克网盘：https://pan.quark.cn/s/439ded2d24c6
 
-百度网盘：https://pan.baidu.com/s/1Mx0YHsM1LZ5AGbfIHr-6Yg?pwd=9527
+百度网盘：https://pan.baidu.com/s/1xGNN3fVKOzQbh1ylTtcTag?pwd=9527
 
-迅雷网盘：https://pan.xunlei.com/s/VP91wjvu9TPJ4aW-cXUXZoUcA1?pwd=5zdv
+迅雷网盘：https://pan.xunlei.com/s/VP9OQnRVORp6mik7wPVbjn-iA1?pwd=wkzt
 
-UC网盘：https://drive.uc.cn/s/e990b274b45e4
+🏷 标签：#她的引力 #多多影音 #ucquark #baidu #xunlei
 
-百度网盘：https://pan.baidu.com/s/1vnc-ohIV7kU3M5x63fPVEA?pwd=yptv 名称：隐瞒之事（2026）【4K.HDR.60fps】【内封简中】【更15集】【爱情/犯罪】【陈晓/杨子姗】
+📢 频道：@ucquark  防失联 @yydsys
 
-夸克网盘：https://pan.quark.cn/s/15506a43a261 名称：隐瞒之事（2026）【4K.HDR.60fps】【内封简中】【更15集】【爱情/犯罪】【陈晓/杨子姗】
+资源搜索：@yydsysbot
 
-迅雷网盘：https://pan.xunlei.com/s/VP96053uy4V1cmvzBPkzIP2ZA1?pwd=qjkt 名称：隐瞒之事（2026）【4K.HDR.60fps】【内封简中】【更15集】【爱情/犯罪】【陈晓/杨子姗】
+反馈合作：@yydsys_bot
 
-百度网盘：https://pan.baidu.com/s/1rrgGOTYXajc5Ee7C3dqskA?pwd=rvui 名称：隐瞒之事 (2026) 【更15集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
 
-夸克网盘：https://pan.quark.cn/s/1581353aeafc 名称：隐瞒之事 (2026) 【更15集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
+## 巫师的忏悔
+[2026-12-27 01:20]
 
-迅雷网盘：https://pan.xunlei.com/s/VP91oebloFt_7EawQg6Sa5D8A1?pwd=2jyj 名称：隐瞒之事 (2026) 【更15集】【4K.SDR】【内封简中】【动作/悬疑】【陈晓/杨子姗】
+名称：巫师的忏悔(2026)【WEB-DL.1080p】【内封简繁英】【杜比全景声】【惊悚/恐怖】
 
-百度网盘：https://pan.baidu.com/s/1Py33FVZU1zPIUc_tgCgUdA?pwd=Yu88 名称：隐瞒之事(2026)【更15集】【4K.SDR】【内嵌简中】【爱情/悬疑】【陈晓/杨子姗】
+描述：托尔的母亲惨死，父亲负债酗酒，叔叔又是暴力恶霸。他认定母亲之死是父亲和叔叔一手造成，求助法力高强的萨满蒂安，愿以继承禁忌黑魔法为代价复仇。蒂安应下，条件是他成为下一任萨满。签约不久，父亲与叔叔相继意外身亡，恐怖事件缠上托尔。力量越长越大，他才看清真相：这场谋杀本就是萨满一手策划，只为养出一个继承者。
 
-夸克网盘：https://pan.quark.cn/s/b645c19df19d 名称：隐瞒之事(2026)【更15集】【4K.SDR】【内嵌简中】【爱情/悬疑】【陈晓/杨子姗】
+夸克网盘：https://pan.quark.cn/s/2a85c7bed749
 
-迅雷网盘：https://pan.xunlei.com/s/VP9g6-dWtI8cYjjn_Yy15u_NA1?pwd=aa5g 名称：隐瞒之事(2026)【更15集】【4K.SDR】【内嵌简中】【爱情/悬疑】【陈晓/杨子姗】
+百度网盘：https://pan.baidu.com/s/1MHrsaVIUF-67nOOh00CEZA?pwd=Yu88
 
-百度网盘：https://pan.baidu.com/s/1dUioX2nya6IZQb5Vqp_o5g?pwd=8888 名称：隐瞒之事 更15 [2026][爱情/犯罪][4K]
+迅雷网盘：https://pan.xunlei.com/s/VP9nFtMi_o4rnmyQX6ck29_MA1?pwd=5hce
 
-夸克网盘：https://pan.quark.cn/s/7b4fa838d08b 名称：隐瞒之事 更15 [2026][爱情/犯罪][4K]
+光鸭云盘：https://www.guangyapan.com/s/1983972399030370350_aeWw8Ru726g3wcPx
 
-🏷 标签：#隐瞒之事 #多多影音 #ucquark #baidu #xunlei
+📁 大小：6.7GB
+
+🏷 标签：#巫师的忏悔 #1080p #惊悚 #恐怖 #杜比全景声
+
+
+## 晋公的君团
+[2026-12-27 01:20]
+
+名称：晋公的君团（2026）4K 更新至14集
+
+描述：春秋乱世，晋公子重耳遭构陷流亡，狐偃、赵衰、魏犨、颠颉组建君团生死相随。辗转列国间，君团历经十九年生死权谋，最终借兵归晋，诛暴君助重耳归晋称王，成就一代霸业！
+
+夸克网盘：https://pan.quark.cn/s/2832ba533c02
+
+百度网盘：https://pan.baidu.com/s/19A_zhvOoXX51LuakF8K0ww?pwd=9527
+
+迅雷网盘：https://pan.xunlei.com/s/VP9OOyaWUUkIpetrHwH_o0P4A1?pwd=am5j
+
+🏷 标签：#晋公的君团 #多多影音 #ucquark #baidu #xunlei
+
+📢 频道：@ucquark  防失联 @yydsys
+
+资源搜索：@yydsysbot
+
+反馈合作：@yydsys_bot
+
+
+## 听见你的爱
+[2026-12-27 01:15]
+
+名称：听见你的爱 （2026）4K HDR 更新至20集  又名：幸福的理由
+
+描述：音乐天才方浩声突然遭遇听障的人生低谷，他与貌合神离的女友陈雨分手，独自承受音乐梦破灭的痛苦，最终选择回国教书。他在迷茫中遇见语言治疗师韩涵，她以温暖的关爱弥合了浩声心中冰冷的裂缝，两人感情开始萌芽。然而好景不长，他们遭到方父的强烈反对，父子几近决裂之时，方父遭遇创业伙伴的黑手，被逼退总裁之位，方家巨厦岌岌可危，几经波折辗转，方浩声和父亲最终和解，挽救了家族产业，他和韩涵亦得到了父亲的认可。然而，陈雨为夺回失去的爱情，一直对方浩声穷追不舍，甚至以耳疾为筹码意图毁掉他的事业，逼迫方韩两人分手，韩涵黯然离开。方浩声最终悟出韩涵才是自己不能错过的女孩，他主动公开耳疾的秘密，勇敢面对自己的人生，找回真爱。
+
+夸克网盘：https://pan.quark.cn/s/dac17d7c96e0
+
+百度网盘：https://pan.baidu.com/s/1RF-dGi_SsPr-RTua2e51Uw?pwd=9527
+
+迅雷网盘：https://pan.xunlei.com/s/VP9d27np9r_w-qMTK0mP_TVVA1?pwd=5mx4
+
+UC网盘：https://drive.uc.cn/s/6662906085e84 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
+
+百度网盘：https://pan.baidu.com/s/1pFGq37OJHB-0SsQmqhHouQ?pwd=berm 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
+
+夸克网盘：https://pan.quark.cn/s/ad0574dc0606 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
+
+迅雷网盘：https://pan.xunlei.com/s/VP9h81s0AqrvQtZP1nNyQZThA1?pwd=bfvt 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
+
+光鸭云盘：https://www.guangyapan.com/s/1983534945668231183_ao--TrOR7sKiY7EK 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
+
+🏷 标签：#听见你的爱 #多多影音 #ucquark #baidu #xunlei
 
 📢 频道：@ucquark  防失联 @yydsys
 
