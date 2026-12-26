@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1359</td><td align="center">2026-12-26</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">287</td><td align="center">2026-12-25</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">566</td><td align="center">2026-12-26</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1424</td><td align="center">2026-12-26</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">301</td><td align="center">2026-12-26</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">588</td><td align="center">2026-12-26</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">6</td><td align="center">2026-12-22</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
-<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">58</td><td align="center">2026-12-25</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
-<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">23</td><td align="center">2026-12-25</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">159</td><td align="center">2026-12-25</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">682</td><td align="center">2026-12-26</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">59</td><td align="center">2026-12-26</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
+<tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">24</td><td align="center">2026-12-26</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">163</td><td align="center">2026-12-26</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">694</td><td align="center">2026-12-26</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">10</td><td align="center">2026-12-25</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,224 +24,250 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 天赋
-[2026-12-26 03:21]
+## 街头霸王
+[2026-12-26 13:53]
 
-名称：天赋(2026)【更06集】【NF.1080p】【内封简繁英】【奇幻/运动】【金宇彬/徐恩秀】
+名称：街头霸王 (2026) 4K HDR AMZN DDP5.1 内封简英双字【13GB】街霸
 
-描述：陷入低谷的教练（金宇彬 饰）意外获得特殊能力，拥有了精准预测棒球的天赋，于是他接下重任，率领一支战绩惨淡的高中球队逆袭夺胜。 该剧改编自同名网漫。
+描述： 故事设定在1993年，昔日并肩作战却早已分道扬镳的街头格斗家隆（安德鲁·浩二 饰）与肯·马斯特斯（诺亚·琴蒂内奥 饰），因为受到一名神秘女子春丽（卡莉娜·梁 饰）的招募，再度参加下一届世界战士格斗大会，这是一场拳头、命运与怒火碰撞的残酷对决。但是在这场生死大决斗的背后，潜藏着一个致命阴谋，迫使他们不得不正面交锋，并且面对各自过去的心魔。如果他们无法克服这一切，那就会GAME OVER游戏结束！ 又名： 街霸(港) / 快打旋风(台) / Street Fighter
 
-夸克网盘：https://pan.quark.cn/s/8bc9409bcd0c
+夸克网盘：https://pan.quark.cn/s/2f843896bbd1
 
-百度网盘：https://pan.baidu.com/s/1r4-xEyURuyYy4buJhRDYBg?pwd=Yu88
+📁 大小：13GB
 
-迅雷网盘：https://pan.xunlei.com/s/VP96xbY0tV0v4u0mhvhQQ3tZA1?pwd=iyxf
-
-📁 大小：2GB/集
-
-🏷 标签：#天赋
+🏷 标签：#街头霸王 #StreetFighter  #动作
 
 
-## 神之珠
-[2026-12-26 03:18]
+## 以他人之名
+[2026-12-26 13:52]
 
-名称：神之珠(2026)【更06集】【WEB-DL.1080p】【中文字幕】【奇幻/古装】【安普贤/李星明】
+名称：以他人之名 (2026) 4K SDR HDR DV杜比视界 NF 高码率 DDP5.1 内封简繁多国字幕【22.7GB】
 
-描述：讲述了远征队寻找护国圣物过程中发生的友情和爱情的故事。
+描述： 故事发生在一场将全国推入混乱与不安的全面大停电中，以此极限情境构建起一部扣人心弦的惊悚悬疑片。在这突如其来的黑暗中——没有通讯，没有电力，亦无任何确定性——角色们被迫与时间赛跑，深陷于由秘密、不可逆的决定与意想不到的反转所构筑的网罗之中。 又名： Proxies / En nombre de otro
 
-夸克网盘：https://pan.quark.cn/s/1df3b1532e11
+夸克网盘：https://pan.quark.cn/s/cddb24ad2369
 
-百度网盘：https://pan.baidu.com/s/1gqA28AUOohy_2MfK5mapZQ?pwd=Yu88
+📁 大小：22.7GB
 
-迅雷网盘：https://pan.xunlei.com/s/VP97emrJ4Xzsa8flfEaCUccxA1?pwd=ps9u
-
-📁 大小：4.5GB/集
-
-🏷 标签：#神之珠 #1080p #奇幻
+🏷 标签：#以他人之名 #剧情 #悬疑 #惊悚
 
 
-## 好搭档2
-[2026-12-26 03:14]
+## 听见你的爱
+[2026-12-26 13:52]
 
-名称：好搭档2/好搭档 第二季(2026)【更11集】【1080p】【内嵌简中】【张娜拉/金惠奫】【附第一季】
+名称：听见你的爱（2026）4k WEB-DL.HDR 2160p 简体字幕 第20集
 
-描述：一场离婚官司，两种办案哲学。 经验老到的资深律师（张娜拉 饰）VS热血直率的律政新人（金惠奫 饰），当资深经验遇上全新观点，面对复杂的人性与情感，谁又能真正说服谁？
+描述：天才音乐家方浩声因听力隐忧回国，卷入家族企业内斗。他结识了语言治疗师韩涵与听障女孩艾儿，在帮助艾儿恢复听力的过程中完成自我救赎。
 
-夸克网盘：https://pan.quark.cn/s/3acac9ebdb50
+夸克网盘：https://pan.quark.cn/s/a564e149bcdf
 
-百度网盘：https://pan.baidu.com/s/1pismPClI3JMu4i1DEUeVUQ?pwd=Yu88
+百度网盘：https://pan.baidu.com/s/1Uc5Psek3VxtS5bk2Delchg?pwd=Qiye
 
-📁 大小：1.4GB/集
+光鸭云盘：https://www.guangyapan.com/s/1983370554070986806_aeWYeSwV3ZOZlzEy
 
-🏷 标签：好搭档
+百度网盘：https://pan.baidu.com/s/1Jp9XYyH_2Aw8JkOHBk18XA?pwd=1111 名称：听见你的爱 (2026) [1080P] [国语中字] [更至20集]
 
+夸克网盘：https://pan.quark.cn/s/7797020c417b 名称：听见你的爱 (2026) [1080P] [国语中字] [更至20集]
 
-## 朝九晚六
-[2026-12-26 03:14]
+迅雷网盘：https://pan.xunlei.com/s/VP9aBCv-W4DJpCEx6tMzkmzIA1?pwd=3ntz 名称：听见你的爱 (2026) [1080P] [国语中字] [更至20集]
 
-名称：朝九晚六(2026)【更10集】【1080p】【内嵌简韩双语字幕】【剧情/犯罪】【朴敏英/高洙】
+光鸭云盘：https://www.guangyapan.com/s/1983045810347835455_aeWiyJwocgzRgCVm 名称：听见你的爱 (2026) [1080P] [国语中字] [更至20集]
 
-描述：讲述一名长久埋首于工作而忽略爱情的女人，在遇到一名温柔体贴的男人后开始学习如何去爱，彼此在职场与生活中共同成长的故事。 该剧改编自2021年华语剧集《理智派生活》。
+夸克网盘：https://pan.quark.cn/s/7c296075072c 名称：听见你的爱 (2026) 4K HDR DDP5.1+AAC5.1 中字【2.4GB/集】更20集，钟汉良/王晓晨
 
-夸克网盘：https://pan.quark.cn/s/161e93e1cfda
+📁 大小：19.86GB
 
-百度网盘：https://pan.baidu.com/s/1LW6yLuOcFIzJPnpbMVVwKA?pwd=Yu88
-
-📁 大小：1.4GB/集
-
-🏷 标签：朝九晚六
+🏷 标签：#听见你的爱
 
 
-## 代考风暴
-[2026-12-26 03:10]
+## 故土
+[2026-12-26 13:36]
 
-名称：代考风暴(2026)【10集全】【WEB-DL.1080p】【内封简繁英】【惊悚/犯罪】
+名称：故土 Fatherland (2026) 4K SDR 德语音轨 内封中德 中英双语字幕
 
-描述：该剧以韩国大学入学考试为背景，讲述一名江南私立名门高中“正庆高中”的全校第一名兼低收入层特别奖学金获得者，因遭到掌握自己弱点的恐吓犯威胁，从而被迫代替他人参加高考。在人生攸关的关键时刻，各自身处的匮乏与欲望互相碰撞，进而引发充满欺骗、背叛与心理博弈的生存高考大战。
-
-夸克网盘：https://pan.quark.cn/s/458a759571d0
-
-百度网盘：https://pan.baidu.com/s/1WekNm8GRPe6YazWB5xz8kA?pwd=Yu88
-
-迅雷网盘：https://pan.xunlei.com/s/VP78Ksz11r6Qo02FKNCtgZfwA1?pwd=rnhm
-
-光鸭云盘：https://www.guangyapan.com/s/1972008893079572501_aeWw8Ru726g3wcPx
-
-📁 大小：13.9GB
-
-🏷 标签：#代考风暴 #1080p #惊悚 #犯罪
-
-
-## 妈妈发疯了
-[2026-12-26 02:53]
-
-名称：妈妈发疯了（2026）1080P 简中字幕 更新64集
-
-描述：讲述了一位为家人奉献一生的母亲（金熙贞 饰）决定开启独立人生，与她那群不断闯祸、“如同仇人般”的孩子们之间发生的激烈冲突与搞笑日常。
+描述：改编灵感涉及托马斯·曼的真实经历及其传记素材。1949年，诺贝尔文学奖得主托马斯·曼结束16年的美国流亡，首次重返战后的德国。他与女儿埃丽卡·曼驱车穿越满目疮痍的德国，从美军控制的法兰克福前往苏联控制的魏玛。旅途中，父女二人也重新面对彼此复杂的情感与家庭裂痕。
 
 链接：
 
-夸克网盘：https://pan.quark.cn/s/d63027b53b46
+夸克网盘：https://pan.quark.cn/s/cb7393a33ada
 
-UC网盘：https://drive.uc.cn/s/69a871fe50334
+百度网盘：https://pan.baidu.com/s/1x8RRblRDn8ZjcsxSPUUh_g?pwd=2k6N
 
-📁 大小：1GB/一集
+📁 大小：8.79 GB
 
-🏷 标签：#妈妈发疯了 #日日剧 #郑敏儿 #董夏  #quark #uc
-
-
-## 欲望的陷阱
-[2026-12-26 02:51]
-
-名称：欲望的陷阱（2026）1080P 简中字幕 更新86集
-
-描述：剧集讲述遭诬陷杀人而人生被夺走的女人，对抗巨大的欲望，并复原人生的复仇剧
-
-链接：
-
-夸克网盘：https://pan.quark.cn/s/99df1d3749d6
-
-UC网盘：https://drive.uc.cn/s/297ead31568a4
-
-光鸭云盘：https://www.guangyapan.com/s/1957278978024841256_ad5KFI8EdLN_2Dyr 名称：欲望的陷阱 (2026) 【更85集】【WEB-DL.1080p】【内封简中】【剧情/犯罪】
-
-夸克网盘：https://pan.quark.cn/s/59d54616745d 名称：欲望的陷阱(2026)【更85集】【WEB-DL.1080p】【内封简中】【剧情/犯罪】
-
-百度网盘：https://pan.baidu.com/s/1GVAczDFpd0BYq5DNImOtZA?pwd=Yu66 名称：欲望的陷阱(2026)【更85集】【WEB-DL.1080p】【内封简中】【剧情/犯罪】
-
-迅雷网盘：https://pan.xunlei.com/s/VP0kO-C-Yhd16vc9o7Zo33whA1?pwd=npyr 名称：欲望的陷阱(2026)【更85集】【WEB-DL.1080p】【内封简中】【剧情/犯罪】
-
-📁 大小：540MB
-
-🏷 标签：#欲望的陷阱 #日日剧 #张瑞希 #全惠媛  #quark #uc
+🏷 标签：#故土 #剧情 #历史
 
 
-## 帝心难藏
-[2026-12-26 02:20]
+## 鬼影战士
+[2026-12-26 13:28]
 
-名称：帝心难藏（2026）4K HDR 更新至08集
+名称：鬼影战士 Ghost Soldier (2026) 4KHDR杜比视界.双语音轨外挂中英双语字幕字幕.2160p.AMZN.WEB-DL.HDR10.DV.H.265.DDP5.1.Atmos.mkv (10G)
 
-描述：妖妃苏清清意外听见暴君萧祁的心声，却没想到自己的心声也被萧祁听见！一个表面乖巧、内心疯狂吐槽，一个表面冷酷、心里另有盘算。两人凭借双向读心斗后宫、破阴谋，携手改写注定的结局，玩转荒诞后宫。
+资源描述：特战老兵菲兹（吉姆·卡维泽 饰）隐居乡野只想安稳度日，却撞上资本财团暴力掠地、蛮横驱逐居民。昔日家园毁于一旦，无辜居民惨遭毒手，彻底点燃了他的怒火，退役战神重出江湖硬刚资本恶势力，一场腥风血雨的复仇清算即将开启。
 
-夸克网盘：https://pan.quark.cn/s/f816ebeb25fb
+夸克网盘：https://pan.quark.cn/s/4fd34559dde6
 
-百度网盘：https://pan.baidu.com/s/1BpT2mK330J7_1bcTFgTHHg?pwd=9527
+百度网盘：https://pan.baidu.com/s/1UGo5fFWRJ6yW8A1149h0tA?pwd=4gs4
 
-迅雷网盘：https://pan.xunlei.com/s/VP9d0kmYMSGvS2sWwy1ElkpJA1?pwd=jecd
+迅雷网盘：https://pan.xunlei.com/s/VP9ko-4COb_Da7_zKnOAgaZ2A1?pwd=krnu
 
-🏷 标签：#帝心难藏 #多多影音 #ucquark #baidu #xunlei
+UC网盘：https://drive.uc.cn/s/7dd9a0ba1f004
 
-📢 频道：@ucquark  防失联 @yydsys
+百度网盘：https://pan.baidu.com/s/1OlHv2ZKHRBaC4eBt3gbY-w?pwd=nSg9 名称：鬼影战士 (2026) 4K DV&HDR 内封中英双语字幕
 
-资源搜索：@yydsysbot
+夸克网盘：https://pan.quark.cn/s/b0f770d92e97 名称：鬼影战士 (2026) 4K DV&HDR 内封中英双语字幕
 
-反馈合作：@yydsys_bot
+📁 大小：10.1G
 
-
-## 八尾
-[2026-12-26 02:16]
-
-名称：八尾（2026）4K SDR 更新至11集
-
-描述：八尾灵猫，一尾抵一命，得战神琉华相救，约定相伴。琉华战邪魔陨落，八尾误以为被弃，由爱生恨，集其仙髓欲报复。八千年后寻到转世庄南衣，收徒相依。邪魔再临，二人卷入劫难。
-
-夸克网盘：https://pan.quark.cn/s/c7e6e1e399b6
-
-百度网盘：https://pan.baidu.com/s/1_ysn3OVBySgqC8nk8Lu1iQ?pwd=9527
-
-迅雷网盘：https://pan.xunlei.com/s/VP9d-PrvDgNCvxK0j-sAJJ0YA1?pwd=t3dy
-
-百度网盘：https://pan.baidu.com/s/1AZ-zPBVaXF0iiPHBHFCbxg?pwd=Yu88 名称：八尾(2026)【更11集】【4K.SDR】【内嵌简中】【奇幻/古装】
-
-夸克网盘：https://pan.quark.cn/s/423ae02c8057 名称：八尾(2026)【更11集】【4K.SDR】【内嵌简中】【奇幻/古装】
-
-迅雷网盘：https://pan.xunlei.com/s/VP9i6yfmbRug_pMKV32M6CBlA1?pwd=8967 名称：八尾(2026)【更11集】【4K.SDR】【内嵌简中】【奇幻/古装】
-
-🏷 标签：#八尾 #多多影音 #ucquark #baidu #xunlei
-
-📢 频道：@ucquark  防失联 @yydsys
-
-资源搜索：@yydsysbot
-
-反馈合作：@yydsys_bot
+🏷 标签：#鬼影战士 #鬼影杀神 #幽灵天使 #GhostSoldier #欧美电影
 
 
-## 明日乐园
-[2026-12-26 02:10]
+## 听见你的爱2026
+[2026-12-26 13:25]
 
-名称：明日乐园(2026)【更03集】【4K.HDR.Vivid.60FPS】【内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+名称：《听见你的爱》2026 更新至 - 第 20 集 - [4K AAC] [钟汉良 / 王晓晨 / 乔振宇] [剧情  爱情]
 
-描述：在过分炎热的糟糕夏天，挑战人类生存极限的极端高温在全球范围爆发。林三酒（钟楚曦 饰）在挣扎求生中得知，高温带来基因突变，人类分化成普通人、能够适应高温的进化者和靠攫取高温进化能力而活的异化者。林三酒在险境中觉醒进化能力，与同行的卢泽（敖子逸 饰）、马瑟（张雅钦 饰）成为好友，三人结伴前往绿洲救助站，却在副本中得罪了强大进化者人偶师（尹昉 饰）。人偶师追杀林三酒，意外发现复仇目标潜藏绿洲，林三酒与同伴也因异化者阴谋陷入重重危机。 改编自作家须尾俱全的小说《末日乐园》。
+描述：音乐天才方浩声突然遭遇听障的人生低谷，他与貌合神离的女友陈雨分手，独自承受音乐梦破灭的痛苦，最终选择回国教书。他在迷茫中遇见语言治疗师韩涵，她以温暖的关爱弥合了浩声心中冰冷的裂缝，两人感情开始萌芽。然而好景不长，他们遭到方父的强烈反对，父子几近决裂之时，方父遭遇创业伙伴的黑手，被逼退总裁之位，方家巨厦岌岌可危，几经波折辗转，方浩声和父亲最终和解，挽救了家族产业，他和韩涵亦得到了父亲的认可。然而，陈雨为夺回失去的爱情，一直对方浩声穷追不舍，甚至以耳疾为筹码意图毁掉他的事业，逼迫方韩两人分手，韩涵黯然离开。方浩声最终悟出韩涵才是自己不能错过的女孩，他主动公开耳疾的秘密，勇敢面对自己的人生，找回真爱。
 
-夸克网盘：https://pan.quark.cn/s/2c1628981a4f
+夸克网盘：https://pan.quark.cn/s/609efef82585
 
-百度网盘：https://pan.baidu.com/s/160fz74VFimshss89dBQjqQ?pwd=Yu88
+📁 大小：40.51 GB
 
-迅雷网盘：https://pan.xunlei.com/s/VP9dj5Q6AqrvQtZP1nNvDi_jA1?pwd=352i
+🏷 标签：#听见你的爱 #剧情 #爱情 #4K
 
-光鸭云盘：https://www.guangyapan.com/s/1983295182704926781_aeWw8Ru726g3wcPx
 
-UC网盘：https://drive.uc.cn/s/90aa40ab1a1b4 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+## 隐瞒之事
+[2026-12-26 13:21]
 
-百度网盘：https://pan.baidu.com/s/1WfSC5gtENOmTZggybjSVkw?pwd=8iff 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+名称：隐瞒之事（2026）4k HQ WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第15集
 
-夸克网盘：https://pan.quark.cn/s/e7555f67acab 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+描述：以爱为由隐匿故事真相，敌对博弈试探真情假意，暗潮涌动中如何窥见真心？
 
-迅雷网盘：https://pan.xunlei.com/s/VP9cua33BhcUJTONVhRdliW1A1?pwd=ib42 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+夸克网盘：https://pan.quark.cn/s/fdb8942ab2a4
 
-光鸭云盘：https://www.guangyapan.com/s/1983238293271007257_ao--TrOR7sKiY7EK 名称：明日乐园 (2026) 更至06集 [4K][悬疑/末日/奇幻][钟楚曦/尹昉]
+百度网盘：https://pan.baidu.com/s/1eg3ZjGIAAuy2bGzcWdMuKw?pwd=Qiye
 
-百度网盘：https://pan.baidu.com/s/1p-CPeoY3kO1g_S2mZ-jg7g?pwd=Yu88 名称：明日乐园(2026)【更05集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+光鸭云盘：https://www.guangyapan.com/s/1980558111862140986_aeWYeSwV3ZOZlzEy
 
-夸克网盘：https://pan.quark.cn/s/c285df99994b 名称：明日乐园(2026)【更05集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+百度网盘：https://pan.baidu.com/s/1RWy__ePnfpu3UKW3TgbK4g?pwd=7rm8 名称：隐瞒之事（2026）4K 60FPS S01E01 - E15
 
-迅雷网盘：https://pan.xunlei.com/s/VP9c4noQsIhO3VnlMGOBWcbmA1?pwd=5z3q 名称：明日乐园(2026)【更05集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+百度网盘：https://pan.baidu.com/s/1Hu1Hy6COP547vaEFkKVBrw?pwd=6666 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新15集
 
-光鸭云盘：https://www.guangyapan.com/s/1983180497183752235_aeWw8Ru726g3wcPx 名称：明日乐园(2026)【更05集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+夸克网盘：https://pan.quark.cn/s/7e851e8a7084 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新15集
 
-📁 大小：2.3GB/集
+迅雷网盘：https://pan.xunlei.com/s/VP9kWjfH-G7Sv_IUmo_V1AsNA1?pwd=s88r 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新15集
 
-🏷 标签：#明日乐园 #4K #HDR #60FPS #钟楚曦
+夸克网盘：https://pan.quark.cn/s/91708c5ad4fa 名称：隐瞒之事 (2026) 4K HDR SDR DV杜比视界 高码率 AAC 中字【5GB/集】更15集，陈晓/杨子姗
+
+百度网盘：https://pan.baidu.com/s/10gbWuzJ8_MMkQ31LbRL5VQ?pwd=1111 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至15集]
+
+夸克网盘：https://pan.quark.cn/s/fe56bb2e1261 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至15集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP91Cgi7ZV5YG-RokK_OsBjbA1?pwd=cprm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至15集]
+
+光鸭云盘：https://www.guangyapan.com/s/1980514204805738524_aeWiyJwocgzRgCVm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至15集]
+
+📁 大小：19.86GB
+
+🏷 标签：#隐瞒之事
+
+
+## 紫色大丽花
+[2026-12-26 13:17]
+
+名称：紫色大丽花（2026）4k HQ WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第5集
+
+描述：中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。
+
+夸克网盘：https://pan.quark.cn/s/c69318a68bf4
+
+百度网盘：https://pan.baidu.com/s/1-3R_dFRBJCOlApkkG2A56Q?pwd=Qiye
+
+光鸭云盘：https://www.guangyapan.com/s/1983110082096549898_aeWYeSwV3ZOZlzEy
+
+百度网盘：https://pan.baidu.com/s/1STkupuvlyz2eatVPqbM1OQ?pwd=54df 名称：紫色大丽花（2026）4K 60FPS S01E01 - E05
+
+百度网盘：https://pan.baidu.com/s/1AE0B1Y5vhwR0q1pHQN5RaQ?pwd=6666 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新05集
+
+夸克网盘：https://pan.quark.cn/s/c2167e5dd0f3 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新05集
+
+迅雷网盘：https://pan.xunlei.com/s/VP9kWi-dr66kVgvHb8Ky0OKOA1?pwd=xyff 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新05集
+
+夸克网盘：https://pan.quark.cn/s/a59539895ae3 名称：紫色大丽花 (2026) 4K HDR SDR DV杜比视界 高码率 AAC 中字【3.7GB/集】更05集，贾静雯/陈靖可
+
+百度网盘：https://pan.baidu.com/s/14h5hsZjfZgPLWzoowi1sNw?pwd=1111 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至5集]
+
+夸克网盘：https://pan.quark.cn/s/c485415035f6 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至5集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP9a9qRQiTTUkIv0zcpoThtaA1?pwd=bsae 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至5集]
+
+光鸭云盘：https://www.guangyapan.com/s/1983044299282685997_aeWiyJwocgzRgCVm 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [更至5集]
+
+📁 大小：19.86GB
+
+🏷 标签：#紫色大丽花
+
+
+## 家在澳门
+[2026-12-26 13:13]
+
+名称：家在澳门 (2026)【更11集】【4K.SDR】【内嵌简中】【赵志伟/吴宣仪】【剧情/年代】
+
+描述：电视剧《澳门青年》
+
+简介：作为献礼澳门回.归25周年的重.点电视剧，也是“大湾区时代风貌三部曲”的压轴之作，《澳门青年》以“小人物”为切口，聚焦澳门及全国新时代青年的浪漫情怀和奋斗精神，关注内地和港澳的优秀人才的创业成长经历，以小见大地揭开中国社会的历史变革和勾勒新时代新青年精神风貌图景。
+
+夸克网盘：https://pan.quark.cn/s/d7c1822de5fd
+
+迅雷网盘：https://pan.xunlei.com/s/VP90UvUpX3VKONbTEOf87ZQMA1?pwd=4dri
+
+百度网盘：https://pan.baidu.com/s/1swALrdwf5_tRfFmIxks_CQ?pwd=2tie
+
+百度网盘：https://pan.baidu.com/s/143ABHT3dN-JwgWK0tG3s1A?pwd=1111 名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至11集]
+
+夸克网盘：https://pan.quark.cn/s/adee3b66fc20 名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至11集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP8x7xxNUMz_fIXMeOOuMfe6A1?pwd=3wja 名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至11集]
+
+光鸭云盘：https://www.guangyapan.com/s/1980156965708210252_aeWiyJwocgzRgCVm 名称：家在澳门 (2026) [WEB-4K] [国语中字] [更至11集]
+
+📁 大小：2G
+
+🏷 标签：#家在澳门 #内嵌简中 #赵志伟 #吴宣仪 #剧情 #年代 #quark #xunlei #baidu
+
+
+## 重返你的球场
+[2026-12-26 13:11]
+
+名称：重返你的球场 (2026) 持续更新
+
+1080p WEB-DL 中文字幕 H264 DDP 2.0
+
+描述：因一次挫折而停下脚步的棒球选手，在遇见律师出身的经纪人后，重新开启回归赛场旅程。
+
+夸克网盘：https://pan.quark.cn/s/66d03f593e26
+
+百度网盘：https://pan.baidu.com/s/1bYneoEgEHSWLmPXg0IDpLQ?pwd=Yu88
+
+迅雷网盘：https://pan.xunlei.com/s/VP9kkGJ8esI-Z2yGruFo6VWqA1?pwd=29xg
+
+百度网盘：https://pan.baidu.com/s/16MtZtH-Hh-nD5YBeYP9tFw?pwd=1111 名称：重返你的球场 너의 그라운드 (2026) [1080P] [内封简繁] [更至1集]
+
+夸克网盘：https://pan.quark.cn/s/e7c776667f59 名称：重返你的球场 너의 그라운드 (2026) [1080P] [内封简繁] [更至1集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP9kPh-xZStGjUhhnWJ9c10YA1?pwd=djdz 名称：重返你的球场 너의 그라운드 (2026) [1080P] [内封简繁] [更至1集]
+
+光鸭云盘：https://www.guangyapan.com/s/1983765314913062951_aeWiyJwocgzRgCVm 名称：重返你的球场 너의 그라운드 (2026) [1080P] [内封简繁] [更至1集]
+
+夸克网盘：https://pan.quark.cn/s/a5872fa0e457 名称：重返你的球场（2026）1080p S01E01 杜比音效 内封简繁
+
+百度网盘：https://pan.baidu.com/s/1Yv-kp3qqyp4wbqw6Yc7-iA?pwd=1B72 名称：重返你的球场 (2026) S01E01 1080P SDR 内封简繁字幕
+
+夸克网盘：https://pan.quark.cn/s/c3055639895a 名称：重返你的球场 (2026) S01E01 1080P SDR 内封简繁字幕
+
+📁 大小：NG
+
+🏷 标签：#重返你的球场 #quark #baidu #xunlei
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
