@@ -8,20 +8,72 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1530</td><td align="center">2026-12-27</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">1533</td><td align="center">2026-12-27</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
 <tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">314</td><td align="center">2026-12-26</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">611</td><td align="center">2026-12-27</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">615</td><td align="center">2026-12-27</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">6</td><td align="center">2026-12-22</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
 <tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">61</td><td align="center">2026-12-27</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">25</td><td align="center">2026-12-26</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">166</td><td align="center">2026-12-27</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">729</td><td align="center">2026-12-27</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">170</td><td align="center">2026-12-27</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">731</td><td align="center">2026-12-27</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">10</td><td align="center">2026-12-25</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
 ## 综合分类最新收录（前 10 个 · 完整信息）
 
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
+
+
+## 爱情来了
+[2026-12-27 07:01]
+
+名称：爱情来了（2026）1080P 简中字幕 更新42集
+
+描述：该剧讲述收集破碎的家庭碎片，准备世界上最温暖的人生一桌的两位男女的家庭剧。
+
+链接：
+
+夸克网盘：https://pan.quark.cn/s/5888b5d316a3
+
+UC网盘：https://drive.uc.cn/s/04e8f5774a9a4
+
+📁 大小：1.6GB
+
+🏷 标签：#韩剧 #爱情来了
+
+
+## 哈利波特与魔法石
+[2026-12-27 06:58]
+
+名称：哈利·波特与魔法石 (2026) 4K.内封简中.首更2集
+
+描述：哈利·波特一直被姨妈佩妮告知自己并无特别之处。然而，一封来自霍格沃茨魔法学校的神秘录取通知书，为他打开了通往魔法、友谊与冒险的隐秘世界的大门。在霍格沃茨的魔法城堡背后，还隐藏着黑暗的秘密。哈利必须鼓起勇气，证明自己有能力对抗最黑暗的巫师。
+
+夸克网盘：https://pan.quark.cn/s/18fc0884340a
+
+📁 大小：n
+
+🏷 标签：#奇幻 #August #哈利·波特与魔法石 #内封简中 #quark
+
+
+## 明日乐园
+[2026-12-27 04:44]
+
+名称：明日乐园(2026)【更07集】【4K.HDR.Vivid.60FPS】【内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
+
+描述：在过分炎热的糟糕夏天，挑战人类生存极限的极端高温在全球范围爆发。林三酒（钟楚曦 饰）在挣扎求生中得知，高温带来基因突变，人类分化成普通人、能够适应高温的进化者和靠攫取高温进化能力而活的异化者。林三酒在险境中觉醒进化能力，与同行的卢泽（敖子逸 饰）、马瑟（张雅钦 饰）成为好友，三人结伴前往绿洲救助站，却在副本中得罪了强大进化者人偶师（尹昉 饰）。人偶师追杀林三酒，意外发现复仇目标潜藏绿洲，林三酒与同伴也因异化者阴谋陷入重重危机。 改编自作家须尾俱全的小说《末日乐园》。
+
+夸克网盘：https://pan.quark.cn/s/2c1628981a4f
+
+百度网盘：https://pan.baidu.com/s/1IEGIjCb8E8ZXfJMGTfJJNA?pwd=Yu88
+
+迅雷网盘：https://pan.xunlei.com/s/VP9dj5Q6AqrvQtZP1nNvDi_jA1?pwd=352i
+
+光鸭云盘：https://www.guangyapan.com/s/1983295182704926781_aeWw8Ru726g3wcPx
+
+📁 大小：2.3GB/集
+
+🏷 标签：#明日乐园
 
 
 ## 行尸之惧
@@ -164,80 +216,6 @@
 迅雷网盘：https://pan.xunlei.com/s/VP9OQnRVORp6mik7wPVbjn-iA1?pwd=wkzt
 
 🏷 标签：#她的引力 #多多影音 #ucquark #baidu #xunlei
-
-📢 频道：@ucquark  防失联 @yydsys
-
-资源搜索：@yydsysbot
-
-反馈合作：@yydsys_bot
-
-
-## 巫师的忏悔
-[2026-12-27 01:20]
-
-名称：巫师的忏悔(2026)【WEB-DL.1080p】【内封简繁英】【杜比全景声】【惊悚/恐怖】
-
-描述：托尔的母亲惨死，父亲负债酗酒，叔叔又是暴力恶霸。他认定母亲之死是父亲和叔叔一手造成，求助法力高强的萨满蒂安，愿以继承禁忌黑魔法为代价复仇。蒂安应下，条件是他成为下一任萨满。签约不久，父亲与叔叔相继意外身亡，恐怖事件缠上托尔。力量越长越大，他才看清真相：这场谋杀本就是萨满一手策划，只为养出一个继承者。
-
-夸克网盘：https://pan.quark.cn/s/2a85c7bed749
-
-百度网盘：https://pan.baidu.com/s/1MHrsaVIUF-67nOOh00CEZA?pwd=Yu88
-
-迅雷网盘：https://pan.xunlei.com/s/VP9nFtMi_o4rnmyQX6ck29_MA1?pwd=5hce
-
-光鸭云盘：https://www.guangyapan.com/s/1983972399030370350_aeWw8Ru726g3wcPx
-
-📁 大小：6.7GB
-
-🏷 标签：#巫师的忏悔 #1080p #惊悚 #恐怖 #杜比全景声
-
-
-## 晋公的君团
-[2026-12-27 01:20]
-
-名称：晋公的君团（2026）4K 更新至14集
-
-描述：春秋乱世，晋公子重耳遭构陷流亡，狐偃、赵衰、魏犨、颠颉组建君团生死相随。辗转列国间，君团历经十九年生死权谋，最终借兵归晋，诛暴君助重耳归晋称王，成就一代霸业！
-
-夸克网盘：https://pan.quark.cn/s/2832ba533c02
-
-百度网盘：https://pan.baidu.com/s/19A_zhvOoXX51LuakF8K0ww?pwd=9527
-
-迅雷网盘：https://pan.xunlei.com/s/VP9OOyaWUUkIpetrHwH_o0P4A1?pwd=am5j
-
-🏷 标签：#晋公的君团 #多多影音 #ucquark #baidu #xunlei
-
-📢 频道：@ucquark  防失联 @yydsys
-
-资源搜索：@yydsysbot
-
-反馈合作：@yydsys_bot
-
-
-## 听见你的爱
-[2026-12-27 01:15]
-
-名称：听见你的爱 （2026）4K HDR 更新至20集  又名：幸福的理由
-
-描述：音乐天才方浩声突然遭遇听障的人生低谷，他与貌合神离的女友陈雨分手，独自承受音乐梦破灭的痛苦，最终选择回国教书。他在迷茫中遇见语言治疗师韩涵，她以温暖的关爱弥合了浩声心中冰冷的裂缝，两人感情开始萌芽。然而好景不长，他们遭到方父的强烈反对，父子几近决裂之时，方父遭遇创业伙伴的黑手，被逼退总裁之位，方家巨厦岌岌可危，几经波折辗转，方浩声和父亲最终和解，挽救了家族产业，他和韩涵亦得到了父亲的认可。然而，陈雨为夺回失去的爱情，一直对方浩声穷追不舍，甚至以耳疾为筹码意图毁掉他的事业，逼迫方韩两人分手，韩涵黯然离开。方浩声最终悟出韩涵才是自己不能错过的女孩，他主动公开耳疾的秘密，勇敢面对自己的人生，找回真爱。
-
-夸克网盘：https://pan.quark.cn/s/dac17d7c96e0
-
-百度网盘：https://pan.baidu.com/s/1RF-dGi_SsPr-RTua2e51Uw?pwd=9527
-
-迅雷网盘：https://pan.xunlei.com/s/VP9d27np9r_w-qMTK0mP_TVVA1?pwd=5mx4
-
-UC网盘：https://drive.uc.cn/s/6662906085e84 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
-
-百度网盘：https://pan.baidu.com/s/1pFGq37OJHB-0SsQmqhHouQ?pwd=berm 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
-
-夸克网盘：https://pan.quark.cn/s/ad0574dc0606 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
-
-迅雷网盘：https://pan.xunlei.com/s/VP9h81s0AqrvQtZP1nNyQZThA1?pwd=bfvt 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
-
-光鸭云盘：https://www.guangyapan.com/s/1983534945668231183_ao--TrOR7sKiY7EK 名称：听见你的爱 (2026) 更至20集 [都市爱情][钟汉良/王晓晨/乔振宇]
-
-🏷 标签：#听见你的爱 #多多影音 #ucquark #baidu #xunlei
 
 📢 频道：@ucquark  防失联 @yydsys
 
