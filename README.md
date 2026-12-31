@@ -8,14 +8,14 @@
 
 <table>
 <tr><th width="5%">#</th><th width="50%">分类</th><th width="12%">收录条目</th><th width="15%">最近更新</th><th width="18%">文档</th></tr>
-<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">2087</td><td align="center">2026-12-31</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
-<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">434</td><td align="center">2026-12-30</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
-<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">832</td><td align="center">2026-12-31</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
+<tr><td align="center">1</td><td><b>综合</b><br>电影、剧集、游戏、软件等网盘资源（夸克/百度/迅雷/阿里/光鸭）</td><td align="center">2116</td><td align="center">2026-12-31</td><td><a href="01_综合.md">01_综合.md</a></td></tr>
+<tr><td align="center">2</td><td><b>综艺</b><br>热门综艺节目完整资源，持续更新</td><td align="center">442</td><td align="center">2026-12-31</td><td><a href="02_综艺.md">02_综艺.md</a></td></tr>
+<tr><td align="center">3</td><td><b>动漫</b><br>番剧、动画电影与二次元资源</td><td align="center">852</td><td align="center">2026-12-31</td><td><a href="03_动漫.md">03_动漫.md</a></td></tr>
 <tr><td align="center">4</td><td><b>软件游戏</b><br>Windows/PC 软件、单机游戏与 Steam 资源</td><td align="center">7</td><td align="center">2026-12-29</td><td><a href="04_软件游戏.md">04_软件游戏.md</a></td></tr>
 <tr><td align="center">5</td><td><b>纪录片</b><br>人文、美食、历史、自然与科普纪录片</td><td align="center">78</td><td align="center">2026-12-30</td><td><a href="05_纪录片.md">05_纪录片.md</a></td></tr>
 <tr><td align="center">6</td><td><b>音乐</b><br>无损音乐、专辑与 MV 资源</td><td align="center">36</td><td align="center">2026-12-30</td><td><a href="06_音乐.md">06_音乐.md</a></td></tr>
-<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">201</td><td align="center">2026-12-30</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
-<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">891</td><td align="center">2026-12-30</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
+<tr><td align="center">7</td><td><b>教程学习</b><br>课程、教程与学习资料合集</td><td align="center">205</td><td align="center">2026-12-31</td><td><a href="07_教程学习.md">07_教程学习.md</a></td></tr>
+<tr><td align="center">8</td><td><b>怀旧剧场</b><br>经典老剧、老电影与怀旧影视</td><td align="center">904</td><td align="center">2026-12-31</td><td><a href="08_怀旧剧场.md">08_怀旧剧场.md</a></td></tr>
 <tr><td align="center">9</td><td><b>海外剧场</b><br>美剧、日韩剧等海外剧集</td><td align="center">11</td><td align="center">2026-12-29</td><td><a href="09_海外剧场.md">09_海外剧场.md</a></td></tr>
 </table>
 
@@ -24,196 +24,254 @@
 以下内容节选自 [01_综合.md](01_综合.md) 中最新收录的资源，按标题去重取前 10 个（每个标题只保留第一条记录，含简介、网盘链接与封面图），完整列表请进入文档查看：
 
 
-## 哈利波特
-[2026-12-31 02:45]
+## 伟大的长征
+[2026-12-31 14:26]
 
-名称：哈利波特(2026)【更02集】【4K.高码率】【内封简繁英】【杜比全景声】
+名称：伟大的长征 (2026) 4K SDR HDR 60帧 高码率 FLAC2.0+DDP2.0+HiFi 中字【5.4GB/集】全60集，于和伟/曹磊
 
-描述：孤儿哈利·波特在11岁生日那天，收到一封来自霍格沃茨魔法学校的入学通知书，才得知自己是著名的“那个活下来的男孩”——曾幸存于黑魔头伏地魔的致命袭击。踏入霍格沃茨后，他结识了忠诚温暖的罗恩·韦斯莱和聪慧机警的赫敏·格兰杰，三人成为坚不可摧的朋友，也共同面对前所未有的挑战。
+描述： 该剧以全景式展现红军长征这一波澜壮阔的历史画卷，呈现一个个有血有肉有温度的革命故事，弘扬伟大的长征精神。 1934年，日本帝国主义加紧了对中国的侵略，而蒋介石不顾民族危亡，坚持“攘外必先安内”的政策，发动了规模最大的第五次“围剿”。生死存亡之际，中国工农红军主力被迫实行战略性转移，撤离长江南北各苏区。平均年龄不到30岁的红军队伍犹如一条条红色铁流，经过11个省，翻越18座大 山，跨过24条大河，走过荒草地，翻过雪山，行程二万五千里。直到1936年10月红军三大主力会师，红军长征胜利结束。
 
-夸克网盘：https://pan.quark.cn/s/343c971318ea
+夸克网盘：https://pan.quark.cn/s/daf795f7b0ab
 
-百度网盘：https://pan.baidu.com/s/1vj3K2EI2wyJSmWNz4zO7yA?pwd=Yu88
+📁 大小：5.4GB/集
 
-迅雷网盘：https://pan.xunlei.com/s/VPA7Fs7-_Ib3ADLfsj-pHhRHA1?pwd=35sr
-
-光鸭云盘：https://www.guangyapan.com/s/1983577774083928153_aeWw8Ru726g3wcPx
-
-📁 大小：3.4GB/集
-
-🏷 标签：哈利波特
+🏷 标签：#伟大的长征  #剧情 #历史 #战争
 
 
-## 哈利波特与魔法石
-[2026-12-31 02:44]
+## 广州风云
+[2026-12-31 14:25]
 
-名称：哈利·波特与魔法石/哈利·波特/哈利波特(2026)【更02集】【4K.高码率】【内封简繁英】【杜比全景声】
+名称：广州风云 (2026) 4K HDR EDR 高码率 50帧 10Bit DDP5.1+AAC5.1 中字【4.4GB/集】全36集，朱亚文/文咏珊
 
-描述：孤儿哈利·波特在11岁生日那天，收到一封来自霍格沃茨魔法学校的入学通知书，才得知自己是著名的“那个活下来的男孩”——曾幸存于黑魔头伏地魔的致命袭击。踏入霍格沃茨后，他结识了忠诚温暖的罗恩·韦斯莱和聪慧机警的赫敏·格兰杰，三人成为坚不可摧的朋友，也共同面对前所未有的挑战。 随着故事推进，哈利渐渐感受到自己在魔法界的特殊地位——不仅是偶然，更是一种责任。霍格沃茨的师资阵容星光熠熠：校长邓布利多、神秘严厉的斯内普教授、坚毅的麦格教授、忠诚的卡鲁斯·海格，以及神秘幽默的魁若教授、阴险的监护人菲尔奇等人各具魅力，共同构筑了一个生动又复杂的魔法世界。 该剧改编自J·K·罗琳的畅销小说。
+描述： 清代广州十三行是中国与世界贸易、文化交流的窗口，向世界各地传播着东方文明。以林炳元为首的粤商和粤海关监督佶善斗智斗勇，与东印度公司、美利坚合众国进行友好贸易来往，在内忧外患的时代中依然坚守自我、救世济民，扬中华独立风骨的故事。 又名： 广州十三行
 
-夸克网盘：https://pan.quark.cn/s/343c971318ea
+夸克网盘：https://pan.quark.cn/s/99de9389337d
 
-迅雷网盘：https://pan.xunlei.com/s/VPA7Fs7-_Ib3ADLfsj-pHhRHA1?pwd=35sr
+夸克网盘：https://pan.quark.cn/s/ffe58bbbc5f1 名称：广州风云 (2026) 4K SDR 更至EP34
 
-📁 大小：3.4GB/集
+光鸭云盘：https://www.guangyapan.com/s/1985612456523145276_ad5KFI8EdLN_2Dyr 名称：广州风云 (2026) 4K SDR 更至EP34
 
-🏷 标签：#哈利波特 #哈利·波特与魔法石 #高码率 #内封简繁英 #杜比全景声 #quark #xunlei
+百度网盘：https://pan.baidu.com/s/1OlvrolMSc4RpItTiV6pFQA?pwd=yptv 名称：广州风云 广州十三行（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【36集全】【剧情/古装】【朱亚文/俞灏明】
 
+夸克网盘：https://pan.quark.cn/s/988de3b16086 名称：广州风云 广州十三行（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【36集全】【剧情/古装】【朱亚文/俞灏明】
 
-## 信号
-[2026-12-31 02:34]
+迅雷网盘：https://pan.xunlei.com/s/VPA9WKMlFNlyE6vVoXTiFVQZA1?pwd=hbjd 名称：广州风云 广州十三行（2026）【4K.HDR.50fps】【杜比DDP5.1】【内封简中】【36集全】【剧情/古装】【朱亚文/俞灏明】
 
-名称：信号 第二季/第二个信号/信号2(2026)【8集全】【WEB-DL.1080p】【内封简繁英】【悬疑/犯罪】【李帝勋/金惠秀】
+📁 大小：4.4GB/集
 
-描述：豆瓣8.8高分
-
-延续无线电跨时空联手破案设定，讲述神秘信号再次响起后，侧写师与刑警跨越时空侦破悬案的故事。
-
-夸克网盘：https://pan.quark.cn/s/7eafb3767fd6
-
-百度网盘：https://pan.baidu.com/s/1ssCMt4Uy8YRAZP_QuIROwQ?pwd=Yu88
-
-迅雷网盘：https://pan.xunlei.com/s/VP8NZnLjn-jCH4gcEVvMExPTA1?pwd=mv3d
-
-光鸭云盘：https://www.guangyapan.com/s/1977584334424604728_aeWw8Ru726g3wcPx
-
-📁 大小：7.5GB
-
-🏷 标签：#信号
+🏷 标签：#广州风云  #剧情 #古装
 
 
-## 梦响年代
-[2026-12-31 02:27]
+## 新聊斋
+[2026-12-31 14:10]
 
-名称：梦响年代 (2026)【22集全】【4K.高码率】【内嵌简韩双语字幕】【爱情/历史】【宋慧乔/孔刘】
+名称：新聊斋 (2026) 4K SDR 更至EP33
 
-描述：1970年代光鲜亮丽的韩国演艺圈，出身平凡的一群好友要把握机会，将坚毅决心化为舞台荣耀，闯出自己的一片天。
+描述：市井民间，奇诡异现。人妖神鬼通世故，花木鸟兽皆有灵。人有妖性，妖生人心。东方怪谈经典再现，一卷《聊斋》，断阴阳善恶，绘世间百态。
 
-夸克网盘：https://pan.quark.cn/s/6eb24ac6ef83
+光鸭云盘：https://www.guangyapan.com/s/1980251379348643858_ad5KFI8EdLN_2Dyr
 
-百度网盘：https://pan.baidu.com/s/1gVYlBW2vWd985XdGo_92kw?pwd=Yu88
+百度网盘：https://pan.baidu.com/s/1_qWNELjhJPxBfSExxN0ypw?pwd=sbdr 名称：新聊斋(2026)4K 10bit 60FPS 杜比环绕声 更至EP33
 
-📁 大小：5GB/集
+夸克网盘：https://pan.quark.cn/s/9433a05fea07 名称：新聊斋(2026)4K 10bit 60FPS 杜比环绕声 更至EP33
 
-🏷 标签：#梦响年代
+夸克网盘：https://pan.quark.cn/s/15a4f6018fc2 名称：新聊斋 (2026) 4K SDR HDR DV杜比视界 高码率 DDP2.0+HiFi 中字【6.3GB/集】更33集，张淼怡/常华森
+
+📁 大小：38.7G
+
+🏷 标签：#新聊斋 (2026) #剧情
 
 
 ## 士兵荣耀
-[2026-12-31 02:21]
+[2026-12-31 14:04]
 
-名称：士兵荣耀 (2026)【更05集】【4K.HDR】【高码率】【内嵌简中】【陈永胜/李昀锐】
+名称：士兵荣耀 (2026) 4K SDR 更至EP06
 
-描述：2017年，坦克兵王韩甲亮与陆航飞行员陆一航在某国参加军事交流活动时遇到恐怖袭击，两人在战斗中相识，也因此产生了误会。回国后，两人奉命参与战场一体化指挥平台“孙武系统”项目实验，开始了共同训练。他们在坦克与直升机的对抗中反复较量，历经移防、地震救灾、一专多能跨兵种技术训练等种种考验，最终在新型合成实验营的演训场上淬火成钢，磨砺成长，并在演习中打败了老对手蓝军山猫旅，证明了“孙武系统”的先进。后来两人跟随合成营派驻海外执行维和任务，在生死考验中结下了深厚友谊，成长为多兵种合成作战的优秀指挥员。
+描述：本剧讲述了在陆军军事改革后，坦克兵韩甲亮和陆航飞行员陆一航，带领合成战斗群，浴火奋战，砥砺前行，成就新质战斗力的故事。
 
-夸克网盘：https://pan.quark.cn/s/9b46f065cf22
+夸克网盘：https://pan.quark.cn/s/a24c5a28393b
 
-百度网盘：https://pan.baidu.com/s/1g57GFbSxywGFT1AcodFptA?pwd=9999
+光鸭云盘：https://www.guangyapan.com/s/1985007465206820905_ad5KFI8EdLN_2Dyr
 
-迅雷网盘：https://pan.xunlei.com/s/VPA0j4w7IwQSA8Da7704DKMHA1?pwd=pfxr
+百度网盘：https://pan.baidu.com/s/1_uydGgVtM1c0bZd-899a-A?pwd=4r35 名称：士兵荣耀 (2026)【更06集】【4K.HDR】【内封简中】【陈永胜/李昀锐】【剧情】
 
-📁 大小：2.7GB/集
+夸克网盘：https://pan.quark.cn/s/0be94cb81c36 名称：士兵荣耀 (2026)【更06集】【4K.HDR】【内封简中】【陈永胜/李昀锐】【剧情】
 
-🏷 标签：#士兵荣耀
+迅雷网盘：https://pan.xunlei.com/s/VPA5kOyGllEZyny7mLofwQf7A1?pwd=dpuu 名称：士兵荣耀 (2026)【更06集】【4K.HDR】【内封简中】【陈永胜/李昀锐】【剧情】
 
+📁 大小：5.7G
 
-## 美顺与长生
-[2026-12-31 02:15]
-
-名称：美顺与长生(2026)【更08集】【4K.高码率】【内嵌简中】【爱情/年代】【黄轩/刘浩存】
-
-描述：1978年夏，北大荒知青点，一个名叫赵长生(黄轩 饰)的男孩奔跑在无边无际的麦田上，他的命运因为一把生锈的镰刀发生巨变。长生受伤感染，虽然挽回了生命，心智却永远停留在了孩童时代，只有一颗纯净的心伴随他继续生活。成年后，他与一名善良的农村姑娘刘美顺(刘浩存 饰)相识相知相守，共同走过了人生数十载。所谓傻人有傻福，美顺和长生在现实生活的百般锤炼下，相濡以沫努力经营着自己的小家，他们也一度痛失工作、家产、挚爱，历经着人生的大起大落，但他们却始终以不抱怨的态度面对人生，鲜少计较失去，珍惜现在拥有。二人的温暖和善良，也影响了在变故中走散的家人们，以及误入迷途的朋友们重新找回人生的真谛。
-
-夸克网盘：https://pan.quark.cn/s/d609f80fec7d
-
-百度网盘：https://pan.baidu.com/s/1efLhwurN4TuuzR7il678NA?pwd=9999
-
-迅雷网盘：https://pan.xunlei.com/s/VP9wIeZwYlfoeVjeFrGiafbJA1?pwd=yyig
-
-光鸭云盘：https://www.guangyapan.com/s/1984640678753501282_aeWw8Ru726g3wcPx
-
-📁 大小：2.8GB/集
-
-🏷 标签：#美顺与长生 #高码率 #内嵌简中 #爱情 #年代 #黄轩 #quark #baidu #xunlei #guangyapan
-
-
-## 大王别慌张2
-[2026-12-31 02:10]
-
-名称：大王别慌张2/大王别慌张 第二季(2026)【更20集】【4K.HDR】【内嵌简中】【喜剧/古装】【附第一季】
-
-描述：熊猫小仙玲玲（吕严饰演）误打误撞进入花脖子山被错认成大王，和鸡血军师鼹师（土豆饰演）共同带领妖寨做大做强的喜剧故事。
-
-夸克网盘：https://pan.quark.cn/s/0e3f594c0bc5
-
-百度网盘：https://pan.baidu.com/s/1-CZi0cNcU2ERhP128zgfAA?pwd=Yu88
-
-迅雷网盘：https://pan.xunlei.com/s/VP9iLw_B30imdBEUwiQhB5gyA1?pwd=ej6q
-
-光鸭云盘：https://www.guangyapan.com/s/1983834682602696766_aeWw8Ru726g3wcPx
-
-百度网盘：https://pan.baidu.com/s/1SfEkYyAndpmIEB6QHFkqEQ?pwd=9527 名称：大王别慌张2 （2026）4K HDR 全27集 已完结
-
-夸克网盘：https://pan.quark.cn/s/f366b2d45b29 名称：大王别慌张2 （2026）4K HDR 全27集 已完结
-
-迅雷网盘：https://pan.xunlei.com/s/VP9d3b1Lwlx8Ulfc8iK1EPHZA1?pwd=9gar 名称：大王别慌张2 （2026）4K HDR 全27集 已完结
-
-📁 大小：1.7GB/集
-
-🏷 标签：#大王别慌张
-
-
-## 明日乐园
-[2026-12-31 02:05]
-
-名称：明日乐园(2026)【更09集】【4K.HDR/4K】/内嵌简中】【悬疑/奇幻】【钟楚曦/尹昉】
-
-描述：在过分炎热的糟糕夏天，挑战人类生存极限的极端高温在全球范围爆发。林三酒（钟楚曦 饰）在挣扎求生中得知，高温带来基因突变，人类分化成普通人、能够适应高温的进化者和靠攫取高温进化能力而活的异化者。林三酒在险境中觉醒进化能力，与同行的卢泽（敖子逸 饰）、马瑟（张雅钦 饰）成为好友，三人结伴前往绿洲救助站，却在副本中得罪了强大进化者人偶师（尹昉 饰）。人偶师追杀林三酒，意外发现复仇目标潜藏绿洲，林三酒与同伴也因异化者阴谋陷入重重危机。 改编自作家须尾俱全的小说《末日乐园》。
-
-夸克网盘：https://pan.quark.cn/s/c3c5facb93af
-
-百度网盘：https://pan.baidu.com/s/1cZfjihJNYsduV0v6r45K6w?pwd=9999
-
-迅雷网盘：https://pan.xunlei.com/s/VPA76jobXT1L71EpIgtVMV60A1?pwd=ee4s
-
-光鸭云盘：https://www.guangyapan.com/s/1983180497183752235_aeWw8Ru726g3wcPx
-
-📁 大小：2.2GB/集
-
-🏷 标签：#明日乐园
+🏷 标签：#士兵荣耀 (2026) #剧情
 
 
 ## 紫色大丽花
-[2026-12-31 02:01]
+[2026-12-31 14:03]
 
-名称：紫色大丽花(2026)【更09集】【4K.HQ.HDR/4K】【高码率】【内嵌简中】【贾静雯/陈靖可】
+名称：紫色大丽花(2026)4k HQ WEB-DL SDR 2160p DoVi 杜比视界 简体字幕 第10集
 
-描述：中年美丽总裁辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。
+描述：中年美丽富婆辛丽花，在婚姻破裂与家庭阴谋中，与背负秘密的年下捞男邱越陷入情感与利益的纠葛，历经欺骗、背叛与重建，最终互相救赎，收获一场爱情美梦。
 
-百度网盘：https://pan.baidu.com/s/1bJWkIRKGZpMGY0yYmVGjIQ?pwd=Yu88
+夸克网盘：https://pan.quark.cn/s/853b471f6cba
 
-迅雷网盘：https://pan.xunlei.com/s/VP9baIZHWbp9xfemIQPfTroWA1?pwd=jd7m
+百度网盘：https://pan.baidu.com/s/1rQDKFsV6ecZ_2eYrbIAX4w?pwd=Qiye
 
-📁 大小：3.4GB/集
+光鸭云盘：https://www.guangyapan.com/s/1983110082096549898_aeWYeSwV3ZOZlzEy
 
-🏷 标签：#紫色大丽花
+百度网盘：https://pan.baidu.com/s/1STkupuvlyz2eatVPqbM1OQ?pwd=54df 名称：紫色大丽花（2026）4K 60FPS S01E01 - E10
+
+百度网盘：https://pan.baidu.com/s/1-K5C3AZuBa86hNO6z_FdfA?pwd=yptv 名称：紫色大丽花（2026）【4K.HDR.60fps】【内封简中】【12集全】【剧情】【贾静雯/陈靖可】
+
+夸克网盘：https://pan.quark.cn/s/ed04a34375ba 名称：紫色大丽花（2026）【4K.HDR.60fps】【内封简中】【12集全】【剧情】【贾静雯/陈靖可】
+
+迅雷网盘：https://pan.xunlei.com/s/VP9bSOkrWvN7VERjgS49eb7yA1?pwd=eg5y 名称：紫色大丽花（2026）【4K.HDR.60fps】【内封简中】【12集全】【剧情】【贾静雯/陈靖可】
+
+夸克网盘：https://pan.quark.cn/s/a78d7d3ce4aa 名称：紫色大丽花 (2026) 4K HDR SDR DV杜比视界 高码率 AAC 中字【3.7GB/集】全12集 完结，贾静雯/陈靖可
+
+百度网盘：https://pan.baidu.com/s/1AE0B1Y5vhwR0q1pHQN5RaQ?pwd=6666 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新10集
+
+夸克网盘：https://pan.quark.cn/s/51ab3a9a0873 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新10集
+
+迅雷网盘：https://pan.xunlei.com/s/VP9kWi-dr66kVgvHb8Ky0OKOA1?pwd=xyff 名称：紫色大丽花 (2026) 贾静雯 4KHQHDR60FPS 更新10集
+
+百度网盘：https://pan.baidu.com/s/14h5hsZjfZgPLWzoowi1sNw?pwd=1111 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [全12集]
+
+夸克网盘：https://pan.quark.cn/s/c485415035f6 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [全12集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP9a9qRQiTTUkIv0zcpoThtaA1?pwd=bsae 名称：紫色大丽花 (2026) [WEB-4K] [国语中字] [全12集]
+
+📁 大小：19.86GB
+
+🏷 标签：#紫色大丽花 #杜比视界 #简体字幕 #quark #baidu #guangyapan
+
+
+## 帝心难藏
+[2026-12-31 14:02]
+
+名称：帝心难藏 (2026) 4K SDR 更至EP16
+
+描述：妖妃苏清清意外听见暴君萧祁的心声，却没想到自己的心声也被萧祁听见！一个表面乖巧、内心疯狂吐槽，一个表面冷酷、心里另有盘算。两人凭借双向读心斗后宫、破阴谋，携手改写注定的结局，玩转荒诞后宫。
+
+夸克网盘：https://pan.quark.cn/s/60d33ddd49bf
+
+光鸭云盘：https://www.guangyapan.com/s/1983520139502338116_ad5KFI8EdLN_2Dyr
+
+📁 大小：8.3G
+
+🏷 标签：#帝心难藏 (2026) #剧情
+
+
+## 我们生活在南京
+[2026-12-31 14:01]
+
+名称：我们生活在南京 (2026)【持续更新中】【4K.】【内封简中】【张子枫/马嘉祺】【剧情/科幻】
+
+描述：改编自天瑞说符同名小说。
+
+普通南京高中生白杨通过一部电台连接到了二十年后人类已经灭绝的末日世界，与整个南京城最后一个存活着的人类——孤独少女半夏相识，通过这场跨越时空的交流，因为信念，因为相信，从一个人连接成一群人的力量，少年少女获知了人类灭亡的真相，携手完成了一场壮烈浪漫的人类自救行动。
+
+夸克网盘：https://pan.quark.cn/s/80046450b1b6
+
+迅雷网盘：https://pan.xunlei.com/s/VPA9cLv4h9JFoUeO25_j-AdGA1?pwd=x5zk
+
+百度网盘：https://pan.baidu.com/s/1ewIgjLhjJfc2gnGQ85UKIQ?pwd=3h66
+
+百度网盘：https://pan.baidu.com/s/1OwkpYVDCf75K4Py3zjG6Qg?pwd=633j 名称：我们生活在南京(2026)4K HQ 60FPS 高码率 DTS环绕声 首更03集
+
+夸克网盘：https://pan.quark.cn/s/d6fd072560cb 名称：我们生活在南京(2026)4K HQ 60FPS 高码率 DTS环绕声 首更03集
+
+百度网盘：https://pan.baidu.com/s/1mptlThhPi3yxRq3qhQu7eA?pwd=yptv 名称：我们生活在南京 我们生活在南京(剧版) （2026）【4K.HDR.60fps】【DTS环绕声】【内封简中】【更03集】【剧情/科幻】【张子枫/马嘉祺】
+
+夸克网盘：https://pan.quark.cn/s/c8178578d6ac 名称：我们生活在南京 我们生活在南京(剧版) （2026）【4K.HDR.60fps】【DTS环绕声】【内封简中】【更03集】【剧情/科幻】【张子枫/马嘉祺】
+
+迅雷网盘：https://pan.xunlei.com/s/VPA9Tfta1qNm6Hshu5NC_84yA1?pwd=sa5k 名称：我们生活在南京 我们生活在南京(剧版) （2026）【4K.HDR.60fps】【DTS环绕声】【内封简中】【更03集】【剧情/科幻】【张子枫/马嘉祺】
+
+百度网盘：https://pan.baidu.com/s/1cIKS3QvYfG97eJFW7GPX4A?pwd=6666 名称：我们生活在南京 (2026)剧情 科幻 张子枫 4KHQHDR60FPS 更新03集
+
+夸克网盘：https://pan.quark.cn/s/1f018ca2b261 名称：我们生活在南京 (2026)剧情 科幻 张子枫 4KHQHDR60FPS 更新03集
+
+迅雷网盘：https://pan.xunlei.com/s/VPA9Hiu1wXQH_4COl2CDeAPUA1?pwd=tbpb 名称：我们生活在南京 (2026)剧情 科幻 张子枫 4KHQHDR60FPS 更新03集
+
+百度网盘：https://pan.baidu.com/s/1n6Ry573jwiFVL3m8-SKVNA?pwd=1111 名称：我们生活在南京 (2026) [WEB-4K] [国语中字] [更至3集]
+
+夸克网盘：https://pan.quark.cn/s/464bba2ec4c2 名称：我们生活在南京 (2026) [WEB-4K] [国语中字] [更至3集]
+
+迅雷网盘：https://pan.xunlei.com/s/VPA9Kzmvh9JFoUeO25_ifTUMA1?pwd=ex43 名称：我们生活在南京 (2026) [WEB-4K] [国语中字] [更至3集]
+
+百度网盘：https://pan.baidu.com/s/1IFSO9WmDiauJifFNQblCgg?pwd=abmc 名称：我们生活在南京（2026）4K 60FPS DTS音轨
+
+夸克网盘：https://pan.quark.cn/s/f161f52fbb75 名称：我们生活在南京 (2026) 4K HDR SDR DV杜比视界 高码率 DTS5.1+DDP5.1 中字【6.6GB/集】更03集，张子枫/马嘉祺
+
+📁 大小：X
+
+🏷 标签：#我们生活在南京 #内封简中 #张子枫 #马嘉祺 #剧情 #科幻 #quark #xunlei #baidu
+
+
+## 三国第一部争洛阳
+[2026-12-31 13:54]
+
+名称：三国第一部：争洛阳(2026)4k WEB-DL.DoVi 2160p 杜比视界 简体字幕
+
+描述：东汉末年，危机四伏，宦官掌权，百姓困苦。黄巾军起，曹操、袁绍、袁术、吕布、孙坚、刘备等乱世英雄初露头角。各方势力争斗洛阳，惊涛骇浪中，曹操、袁绍如何应对？
+
+夸克网盘：https://pan.quark.cn/s/f3752f112301
+
+百度网盘：https://pan.baidu.com/s/1_ICIF8J72xv9R_FkHI3Rcw?pwd=Qiye
+
+📁 大小：16GB
+
+🏷 标签：#三国第一部：争洛阳
 
 
 ## 隐瞒之事
-[2026-12-31 01:55]
+[2026-12-31 13:29]
 
-名称：隐瞒之事(2026)【更19集】【4K.SDR】【内嵌简中】【爱情/悬疑】【陈晓/杨子姗】
+名称：隐瞒之事（2026）4K 60FPS S01E01 - E20
 
-描述：杜现（陈晓 饰）是众人眼中的好丈夫、好父亲，与刑警妻子池澜（杨子姗 饰）和女儿过着安稳生活，没人知道他隐瞒着另一重身份。一起新案牵出十七年前的同溪连环杀人案，所有线索都指向杜现的隐秘过往，他成了警方眼中的重点嫌疑人。池澜一边查案，一边察觉枕边人的谎言；杜现为守住家人，只能在暗处追查旧案真相。夫妻从试探走向对峙，也被迫在情感与法理之间抉择：他究竟藏着怎样的过去，又是不是隐藏多年的命案真凶？
+描述：池澜（杨子姗 饰）是鹭岛市刑警支队一名优秀的女刑警，与丈夫杜现（陈晓 饰）结婚十年，组成幸福的家庭。在恩爱的生活表面下，丈夫却是在用假身份掩盖自己的过往。但多年来池澜毫无保留的爱和信任，照亮了杜现本性中的善良。通过池澜不懈的追查和保护，杜现在隐瞒和坦白中反复挣扎。法不容情，但不外乎人情。最终，池澜真挚的感情和出色的能力，让困境中的杜现得到了救赎，也明白了只有相信法律和正义才能为自己沉冤昭雪。在警方严谨的侦查下，扑朔迷离的案情逐渐清晰起来，通过池澜和警队的同事们精密严谨的追查部署，找出了曾经掩埋的真相，真正的罪犯最终也受到了正义的惩罚。
 
-夸克网盘：https://pan.quark.cn/s/b645c19df19d
+百度网盘：https://pan.baidu.com/s/1RWy__ePnfpu3UKW3TgbK4g?pwd=7rm8
 
-百度网盘：https://pan.baidu.com/s/1Py33FVZU1zPIUc_tgCgUdA?pwd=Yu88
+百度网盘：https://pan.baidu.com/s/19Hu498B8t_vki-gJL7DfNA?pwd=3t2f 名称：隐瞒之事(2026)4K 10bit 60FPS 内封简中 更至EP20
 
-迅雷网盘：https://pan.xunlei.com/s/VP9g6-dWtI8cYjjn_Yy15u_NA1?pwd=aa5g
+夸克网盘：https://pan.quark.cn/s/77410fac29c6 名称：隐瞒之事(2026)4K 10bit 60FPS 内封简中 更至EP20
 
-📁 大小：0.5GB/集
+百度网盘：https://pan.baidu.com/s/1vnc-ohIV7kU3M5x63fPVEA?pwd=yptv 名称：隐瞒之事（2026）【4K.HDR.60fps】【内封简中】【更20集】【爱情/犯罪】【陈晓/杨子姗】
 
-🏷 标签：#隐瞒之事
+夸克网盘：https://pan.quark.cn/s/15506a43a261 名称：隐瞒之事（2026）【4K.HDR.60fps】【内封简中】【更20集】【爱情/犯罪】【陈晓/杨子姗】
+
+迅雷网盘：https://pan.xunlei.com/s/VP96053uy4V1cmvzBPkzIP2ZA1?pwd=qjkt 名称：隐瞒之事（2026）【4K.HDR.60fps】【内封简中】【更20集】【爱情/犯罪】【陈晓/杨子姗】
+
+百度网盘：https://pan.baidu.com/s/1Hu1Hy6COP547vaEFkKVBrw?pwd=6666 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新20集
+
+夸克网盘：https://pan.quark.cn/s/7e851e8a7084 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新20集
+
+迅雷网盘：https://pan.xunlei.com/s/VP9kWjfH-G7Sv_IUmo_V1AsNA1?pwd=s88r 名称：隐瞒之事 (2026)爱情 悬疑 犯罪 杨子姗 4KHQHDR60FPS 更新20集
+
+百度网盘：https://pan.baidu.com/s/10gbWuzJ8_MMkQ31LbRL5VQ?pwd=1111 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至20集]
+
+夸克网盘：https://pan.quark.cn/s/fe56bb2e1261 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至20集]
+
+迅雷网盘：https://pan.xunlei.com/s/VP91Cgi7ZV5YG-RokK_OsBjbA1?pwd=cprm 名称：隐瞒之事 (2026) [WEB-4K] [国语中字] [更至20集]
+
+夸克网盘：https://pan.quark.cn/s/91708c5ad4fa 名称：隐瞒之事 (2026) 4K HDR SDR DV杜比视界 高码率 AAC 中字【5GB/集】更20集，陈晓/杨子姗
+
+📁 大小：2.4GB
+
+🏷 标签：#剧情 #隐瞒之事
+
+
+## 一念永恒
+[2026-12-31 13:15]
+
+名称：​一念永恒 完结季​ (2026) 4K臻彩 10Bit DDP2.0+AAC2.0 中字【0.9GB/集】更26集
+
+描述： 为苍生大义，白小纯不得不与通天道人展开决战。随着旧世界破碎，众人流落天外的永恒大陆。而在这里白小纯将面对更严峻的挑战，更强大的敌人…… 又名： 一念永恒 第4季 / 一念永恒 第四季 / A Will Eternal Ⅳ
+
+夸克网盘：https://pan.quark.cn/s/4c434d5a6d27
+
+📁 大小：0.9GB/集
+
+🏷 标签：#​一念永恒  #剧情 #喜剧 #动作
 
 
 > 使用方法：点击上表“文档”中的链接进入对应分类，找到需要的资源，复制其中的网盘链接即可转存或下载；若链接失效，可关注后续更新的新条目。
